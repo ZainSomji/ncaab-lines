@@ -333,7 +333,7 @@ tbody tr.g.open td{background:var(--bg)}
 .two div{white-space:nowrap}
 .two div+div{margin-top:4px}
 .team{font-weight:600}
-.rk{color:var(--muted);font-size:12px;font-weight:500;margin-right:3px}
+.rk{display:inline-block;margin-right:5px;font-size:11px;font-weight:700;color:#a16207;border:1px solid #eab308;border-radius:4px;padding:0 4px;vertical-align:1px;white-space:nowrap}
 .conf{color:var(--muted);font-size:12px;margin-left:4px}
 .px{color:var(--muted);font-size:12px;margin-left:4px}
 .dim{color:var(--muted)}
@@ -490,15 +490,19 @@ var DATA = __DATA__;
   function teamLabel(g,s){var n=g[s+"_name"],a=g[s],c=g[s+"_conf"]||"";return "<span class='team'>"+esc(n||a)+"</span><span class='conf'>"+(n&&n!==a?esc(a)+(c?" \u00b7 ":""):"")+esc(c)+"</span>"}
   function tags(t){return String(t||"").split(/\s*[;,]\s*/).filter(Boolean)}
   function tagBadge(t){return tags(t).map(function(x){var c={"HACK":"tg-hack","NO HACK":"tg-nohack","MIXED":"tg-mixed","DO NOT BET":"tg-dnb","REVERSE HACK":"tg-rev"}[x]||"tg-mixed";return "<span class='tg "+c+"'>"+esc(x)+"</span>"}).join("")}
-  function rank(r){return r&&+r>0&&+r<=25?"<span class='rk'>#"+(+r)+"</span>":""}
+  function rank(r){return r&&+r>0&&+r<=25?"<span class='rk' title='AP Top 25 poll rank'>AP "+(+r)+"</span>":""}
+  function ord(n){var t=n%100,u=n%10;return n+((t>10&&t<14)?"th":u===1?"st":u===2?"nd":u===3?"rd":"th")}
+  function rkTxt(r){var m=String(r||"").match(/(\d+)/);return m?ord(+m[1]):""}
+  function rkTie(r){return /^T/i.test(String(r||""))}
   var TS=[["ppg","PPG",""],["pace","Pace",""],["ft","FT","%"],["drtg","DRtg",""]];
   var TSFULL={ppg:"Points per game",pace:"Pace (possessions per 40 min)",ft:"Free-throw %",drtg:"Defensive rating (points allowed per 100 possessions, lower is better)",ortg:"Offensive rating"};
   function teamStats(t,full){
     if(!t)return "";
     var p=[];
     TS.forEach(function(x){var s=t[x[0]];if(!s||s.v==null)return;
-      p.push(full?"<span>"+TSFULL[x[0]]+" <b>"+(+s.v).toFixed(1)+x[2]+"</b>"+(s.rank?" ("+esc(s.rank)+")":"")+"</span>"
-        :"<span title='"+TSFULL[x[0]]+" · D-I rank "+esc(s.rank||"")+"'>"+x[1]+" <b>"+(+s.v).toFixed(1)+x[2]+"</b>"+(s.rank?"<i>"+esc(s.rank)+"</i>":"")+"</span>")});
+      var rk=rkTxt(s.rank),tie=rkTie(s.rank);
+      p.push(full?"<span>"+TSFULL[x[0]]+" <b>"+(+s.v).toFixed(1)+x[2]+"</b>"+(rk?" ("+rk+(tie?", tied":"")+")":"")+"</span>"
+        :"<span title='"+TSFULL[x[0]]+(rk?" · "+rk+" in D-I"+(tie?" (tied)":""):"")+"'>"+x[1]+" <b>"+(+s.v).toFixed(1)+x[2]+"</b>"+(rk?"<i>"+rk+"</i>":"")+"</span>")});
     if(!p.length)return "";
     return full?"<div class='bpiline'>"+p.join(" · ")+" <span class='src'>· theScore</span></div>":"<span class='tst'>"+p.join("")+"</span>";
   }
@@ -652,7 +656,7 @@ var DATA = __DATA__;
       var icons=function(side){return (g[side+"_notes"]?"<span class='ico' title='Has notes'>notes</span>":"")+(g[side+"_habit"]?"<span class='ico f' title='Has fouling data'>foul</span>":"")};
       var row="<tr class='g"+(isOpen?" open":"")+(g.dnb?" dnb":"")+"' data-id='"+esc(id)+"'>"+
         "<td>"+tipLabel(g.tip_et)+"</td>"+
-        "<td class='two'><div>"+rank(g.away_rank)+bpiBadge(g.away_bpi)+teamLabel(g,"away")+tagBadge(g.away_tag)+underBadge(g.away_utag,g.away_under)+icons("away")+teamStats(g.away_ts)+"</div><div>"+rank(g.home_rank)+bpiBadge(g.home_bpi)+teamLabel(g,"home")+tagBadge(g.home_tag)+underBadge(g.home_utag,g.home_under)+icons("home")+teamStats(g.home_ts)+"</div></td>"+
+        "<td class='two'><div>"+bpiBadge(g.away_bpi)+rank(g.away_rank)+teamLabel(g,"away")+tagBadge(g.away_tag)+underBadge(g.away_utag,g.away_under)+icons("away")+teamStats(g.away_ts)+"</div><div>"+bpiBadge(g.home_bpi)+rank(g.home_rank)+teamLabel(g,"home")+tagBadge(g.home_tag)+underBadge(g.home_utag,g.home_under)+icons("home")+teamStats(g.home_ts)+"</div></td>"+
         "<td class='two dim'><div>"+sg(g.open_away_spread)+"</div><div>"+sg(g.open_home_spread)+"</div></td>"+
         "<td class='two'><div><strong>"+sg(g.close_away_spread)+"</strong>"+px(g.close_away_spread_price)+"</div><div><strong>"+sg(g.close_home_spread)+"</strong>"+px(g.close_home_spread_price)+"</div></td>"+
         "<td class='dim'>"+pl(g.open_total)+"</td>"+
