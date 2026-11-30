@@ -253,6 +253,26 @@ def build_dashboard(open_browser: bool = True) -> Path:
             b = ncaab_espn.bpi_for(bpi, espn_ids.get(k), full_names.get(k) or r[f"{side}_name"], schools.get(k)) if bpi else None
             r[f"{side}_bpi"] = {x: b[x] for x in ("id", "rank", "bpi", "off", "def", "w", "l")} if b else None
 
+    # ---- season FT% (ESPN) and defensive rating (Barttorvik), looked up by ESPN team id
+    ft, drtg = {}, {}
+    try:
+        drtg = ncaab_espn.torvik_by_espn(ncaab_espn.load_torvik(), bpi) if bpi else {}
+    except Exception as e:  # noqa: BLE001
+        ncaab_odds.log(f"[warn] defensive ratings skipped: {e}")
+    try:
+        today = ncaab_odds.slate_date(datetime.now(ET).isoformat())
+        soon = sorted((r for r in rows if (r.get("game_date") or "") >= today), key=lambda r: r["game_date"])
+        needed = [(r.get(f"{s}_bpi") or {}).get("id") for r in soon for s in ("away", "home")]  # today first
+        ft = ncaab_espn.load_ft(needed)
+    except Exception as e:  # noqa: BLE001
+        ncaab_odds.log(f"[warn] free-throw % skipped: {e}")
+    for r in rows:
+        for side in ("away", "home"):
+            i = (r.get(f"{side}_bpi") or {}).get("id")
+            f = ft.get(i) if i else None
+            r[f"{side}_ft"] = {"pct": f["pct"], "ftm": f.get("ftm"), "fta": f.get("fta")} if f else None
+            r[f"{side}_drtg"] = drtg.get(i) if i else None
+
     teams = []
     for row in note_rows:
         is_conf = "conference" in (row.get("aliases") or "").lower()
@@ -396,6 +416,8 @@ button.rf{background:var(--accent);color:#fff;border:0;border-radius:8px;padding
 .res .w{color:var(--up)}.res .l{color:var(--down)}.res .p{color:var(--muted)}
 .t-final{color:var(--text)}
 .bpiline{font-size:12px;color:var(--muted);margin:-4px 0 8px}
+.tst{display:block;font-size:11px;color:var(--muted);margin:1px 0 3px;white-space:nowrap}
+.tst b{font-weight:600;color:var(--text)}
 @media (max-width:600px){.stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.stat{padding:8px 10px}.stat .l{font-size:11px}.stat .v{font-size:18px}.stat .v.sm{font-size:12px}}
 </style>
 </head>
@@ -472,6 +494,13 @@ var DATA = __DATA__;
   function tags(t){return String(t||"").split(/\s*[;,]\s*/).filter(Boolean)}
   function tagBadge(t){return tags(t).map(function(x){var c={"HACK":"tg-hack","NO HACK":"tg-nohack","MIXED":"tg-mixed","DO NOT BET":"tg-dnb","REVERSE HACK":"tg-rev"}[x]||"tg-mixed";return "<span class='tg "+c+"'>"+esc(x)+"</span>"}).join("")}
   function rank(r){return r&&+r>0&&+r<=25?"<span class='rk'>#"+(+r)+"</span>":""}
+  function ftTxt(f){return f&&f.pct!=null?(+f.pct).toFixed(1)+"%":""}
+  function teamStats(f,d){
+    var p=[];
+    if(f&&f.pct!=null)p.push("<span title='Season free-throw %"+(f.fta?" ("+f.ftm+"/"+f.fta+")":"")+"'>FT <b>"+ftTxt(f)+"</b></span>");
+    if(d&&d.de!=null)p.push("<span title='Defensive rating: points allowed per 100 possessions, adjusted for opponents (Barttorvik). Lower is better.'>DRtg <b>"+(+d.de).toFixed(1)+"</b>"+(d.rank?" (#"+(+d.rank)+")":"")+"</span>");
+    return p.length?"<span class='tst'>"+p.join(" · ")+"</span>":"";
+  }
   function bpiBadge(b){return b&&b.rank?"<span class='bpi' title='ESPN BPI rank'>BPI "+(+b.rank)+"</span>":""}
   function d1(v){if(v==null||v==="")return "–";var n=Math.round(+v*10)/10;return (n>0?"+":"")+n.toFixed(1)}
   function resCell(g){
@@ -622,7 +651,7 @@ var DATA = __DATA__;
       var icons=function(side){return (g[side+"_notes"]?"<span class='ico' title='Has notes'>notes</span>":"")+(g[side+"_habit"]?"<span class='ico f' title='Has fouling data'>foul</span>":"")};
       var row="<tr class='g"+(isOpen?" open":"")+(g.dnb?" dnb":"")+"' data-id='"+esc(id)+"'>"+
         "<td>"+tipLabel(g.tip_et)+"</td>"+
-        "<td class='two'><div>"+rank(g.away_rank)+bpiBadge(g.away_bpi)+teamLabel(g,"away")+tagBadge(g.away_tag)+underBadge(g.away_utag,g.away_under)+icons("away")+"</div><div>"+rank(g.home_rank)+bpiBadge(g.home_bpi)+teamLabel(g,"home")+tagBadge(g.home_tag)+underBadge(g.home_utag,g.home_under)+icons("home")+"</div></td>"+
+        "<td class='two'><div>"+rank(g.away_rank)+bpiBadge(g.away_bpi)+teamLabel(g,"away")+tagBadge(g.away_tag)+underBadge(g.away_utag,g.away_under)+icons("away")+teamStats(g.away_ft,g.away_drtg)+"</div><div>"+rank(g.home_rank)+bpiBadge(g.home_bpi)+teamLabel(g,"home")+tagBadge(g.home_tag)+underBadge(g.home_utag,g.home_under)+icons("home")+teamStats(g.home_ft,g.home_drtg)+"</div></td>"+
         "<td class='two dim'><div>"+sg(g.open_away_spread)+"</div><div>"+sg(g.open_home_spread)+"</div></td>"+
         "<td class='two'><div><strong>"+sg(g.close_away_spread)+"</strong>"+px(g.close_away_spread_price)+"</div><div><strong>"+sg(g.close_home_spread)+"</strong>"+px(g.close_home_spread_price)+"</div></td>"+
         "<td class='dim'>"+pl(g.open_total)+"</td>"+
@@ -633,7 +662,7 @@ var DATA = __DATA__;
         "<td>"+resCell(g)+"</td>"+
         "<td>"+(g.close_source==="missed"?"<span class='tag t-missed' title='Covers added this game after tip-off, or tracking started late'>Missed close</span>":"<span class='tag t-"+status(g)+"'>"+({closed:"Closed",final:"Final",upcoming:"Upcoming"})[status(g)]+"</span>")+(staleMin(g)?"<div class='stale' title='The tracker was not running at tip-off, so this is the last line it saw.'>Last line "+ago(staleMin(g))+" before tip</div>":"")+(g.dnb?"<div class='dnbnote'>DO NOT BET: "+esc(g.dnb)+"</div>":"")+"</td></tr>";
       if(isOpen){
-        row+="<tr class='detail'><td colspan='11'><div class='dgrid'>"+teamCard(g.away,g.away_name,g.away_rank,g.away_conf,g.away_habit,g.away_notes,g.away_tag,g.away_under,g.away_utag,g.away_bpi)+teamCard(g.home,g.home_name,g.home_rank,g.home_conf,g.home_habit,g.home_notes,g.home_tag,g.home_under,g.home_utag,g.home_bpi)+"</div>"+
+        row+="<tr class='detail'><td colspan='11'><div class='dgrid'>"+teamCard(g.away,g.away_name,g.away_rank,g.away_conf,g.away_habit,g.away_notes,g.away_tag,g.away_under,g.away_utag,g.away_bpi,g.away_ft,g.away_drtg)+teamCard(g.home,g.home_name,g.home_rank,g.home_conf,g.home_habit,g.home_notes,g.home_tag,g.home_under,g.home_utag,g.home_bpi,g.home_ft,g.home_drtg)+"</div>"+
           "<div class='small' style='margin-top:8px'>"+(g.close_source==="missed"?"No closing line: this game first showed up on Covers after tip-off (or tracking started late), so only the opening line was saved.</div></td></tr>":"Closing line from: "+esc(g.close_source||"\u2013")+" \u00b7 last pre-game line saved "+esc(String(g.last_pregame_at||"").slice(11,16))+" ET"+(staleMin(g)?" ("+ago(staleMin(g))+" before tip \u2013 the tracker wasn't running at tip-off)":"")+"</div></td></tr>");
       }
       return row;
@@ -681,10 +710,14 @@ var DATA = __DATA__;
     return out;
   }
   function underBadge(utag,under){if(!utag&&!under)return "";return "<span class='tg tg-under' title='Notes for betting unders'>"+esc(utag||"UNDER NOTE")+"</span>"}
-  function teamCard(abbr,name,rk,cf,h,notes,tag,under,utag,b){
+  function teamCard(abbr,name,rk,cf,h,notes,tag,under,utag,b,ft,dr){
     var title=name&&abbr&&name!==abbr?name+" ("+abbr+")":(name||abbr);
     var hackPart=(notes||h)?((h?habBlock(h):"<p class='none' style='margin:0 0 8px'>No fouling data logged.</p>")+noteList(notes)):(under?"":"<p class='none' style='margin:0 0 8px'>No fouling data logged.</p>");
     var bl=b&&b.rank?"<div class='bpiline'>ESPN BPI #"+(+b.rank)+" · "+d1(b.bpi)+" (off "+d1(b.off)+", def "+d1(b.def)+")"+(b.w!=null?" · "+b.w+"–"+b.l:"")+"</div>":"";
+    var sx=[];
+    if(ft&&ft.pct!=null)sx.push("Season FT "+ftTxt(ft)+(ft.fta?" ("+ft.ftm+"/"+ft.fta+")":""));
+    if(dr&&dr.de!=null)sx.push("Defensive rating "+(+dr.de).toFixed(1)+(dr.rank?" (#"+(+dr.rank)+" of 365)":""));
+    if(sx.length)bl+="<div class='bpiline'>"+sx.join(" · ")+"</div>";
     return "<div class='tcard'><h3>"+rank(rk)+esc(title)+"<span class='conf'>"+esc(cf||"")+"</span>"+tagBadge(tag)+underBadge(utag,under)+"</h3>"+bl+
       hackPart+(under?"<div class='under-h'>Unders</div>"+noteList(under):"")+"</div>";
   }
