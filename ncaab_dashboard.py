@@ -253,25 +253,23 @@ def build_dashboard(open_browser: bool = True) -> Path:
             b = ncaab_espn.bpi_for(bpi, espn_ids.get(k), full_names.get(k) or r[f"{side}_name"], schools.get(k)) if bpi else None
             r[f"{side}_bpi"] = {x: b[x] for x in ("id", "rank", "bpi", "off", "def", "w", "l")} if b else None
 
-    # ---- season FT% (ESPN) and defensive rating (Barttorvik), looked up by ESPN team id
-    ft, drtg = {}, {}
-    try:
-        drtg = ncaab_espn.torvik_by_espn(ncaab_espn.load_torvik(), bpi) if bpi else {}
-    except Exception as e:  # noqa: BLE001
-        ncaab_odds.log(f"[warn] defensive ratings skipped: {e}")
+    # ---- season FT% and defensive rating (ESPN), looked up by ESPN team id
+    ts = {}
     try:
         today = ncaab_odds.slate_date(datetime.now(ET).isoformat())
         soon = sorted((r for r in rows if (r.get("game_date") or "") >= today), key=lambda r: r["game_date"])
         needed = [(r.get(f"{s}_bpi") or {}).get("id") for r in soon for s in ("away", "home")]  # today first
-        ft = ncaab_espn.load_ft(needed)
+        ts = ncaab_espn.load_team_stats(needed, [t["id"] for t in bpi])
     except Exception as e:  # noqa: BLE001
-        ncaab_odds.log(f"[warn] free-throw % skipped: {e}")
+        ncaab_odds.log(f"[warn] team stats skipped: {e}")
+    rated = ts.pop("_rated", 0)
     for r in rows:
         for side in ("away", "home"):
             i = (r.get(f"{side}_bpi") or {}).get("id")
-            f = ft.get(i) if i else None
-            r[f"{side}_ft"] = {"pct": f["pct"], "ftm": f.get("ftm"), "fta": f.get("fta")} if f else None
-            r[f"{side}_drtg"] = drtg.get(i) if i else None
+            t = ts.get(i) if i else None
+            r[f"{side}_ft"] = {"pct": t["pct"], "ftm": t.get("ftm"), "fta": t.get("fta")} if t else None
+            r[f"{side}_drtg"] = ({"de": t["drtg"], "rank": t.get("drank") if rated >= 300 else None, "of": rated}
+                                 if t and t.get("drtg") is not None else None)
 
     teams = []
     for row in note_rows:
@@ -498,7 +496,7 @@ var DATA = __DATA__;
   function teamStats(f,d){
     var p=[];
     if(f&&f.pct!=null)p.push("<span title='Season free-throw %"+(f.fta?" ("+f.ftm+"/"+f.fta+")":"")+"'>FT <b>"+ftTxt(f)+"</b></span>");
-    if(d&&d.de!=null)p.push("<span title='Defensive rating: points allowed per 100 possessions, adjusted for opponents (Barttorvik). Lower is better.'>DRtg <b>"+(+d.de).toFixed(1)+"</b>"+(d.rank?" (#"+(+d.rank)+")":"")+"</span>");
+    if(d&&d.de!=null)p.push("<span title='Defensive rating: points allowed per 100 possessions this season. Lower is better.'>DRtg <b>"+(+d.de).toFixed(1)+"</b>"+(d.rank?" (#"+(+d.rank)+")":"")+"</span>");
     return p.length?"<span class='tst'>"+p.join(" · ")+"</span>":"";
   }
   function bpiBadge(b){return b&&b.rank?"<span class='bpi' title='ESPN BPI rank'>BPI "+(+b.rank)+"</span>":""}
@@ -716,7 +714,7 @@ var DATA = __DATA__;
     var bl=b&&b.rank?"<div class='bpiline'>ESPN BPI #"+(+b.rank)+" · "+d1(b.bpi)+" (off "+d1(b.off)+", def "+d1(b.def)+")"+(b.w!=null?" · "+b.w+"–"+b.l:"")+"</div>":"";
     var sx=[];
     if(ft&&ft.pct!=null)sx.push("Season FT "+ftTxt(ft)+(ft.fta?" ("+ft.ftm+"/"+ft.fta+")":""));
-    if(dr&&dr.de!=null)sx.push("Defensive rating "+(+dr.de).toFixed(1)+(dr.rank?" (#"+(+dr.rank)+" of 365)":""));
+    if(dr&&dr.de!=null)sx.push("Defensive rating "+(+dr.de).toFixed(1)+(dr.rank?" (#"+(+dr.rank)+" of "+(+dr.of)+")":""));
     if(sx.length)bl+="<div class='bpiline'>"+sx.join(" · ")+"</div>";
     return "<div class='tcard'><h3>"+rank(rk)+esc(title)+"<span class='conf'>"+esc(cf||"")+"</span>"+tagBadge(tag)+underBadge(utag,under)+"</h3>"+bl+
       hackPart+(under?"<div class='under-h'>Unders</div>"+noteList(under):"")+"</div>";

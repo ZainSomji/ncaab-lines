@@ -5,19 +5,17 @@ Both come from ESPN's public JSON feeds (the same ones LSB already uses for scor
   BPI         https://site.web.api.espn.com/apis/fitt/v3/sports/basketball/mens-college-basketball/powerindex
 
   team stats  https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/{id}/statistics
-Defensive rating is Barttorvik's adjusted defensive efficiency (points allowed per 100 possessions,
-adjusted for opponents; lower is better), from https://barttorvik.com/{season}_team_results.csv.
+  schedule    https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/{id}/schedule
+Defensive rating = points allowed per 100 possessions (lower is better). Possessions are estimated from the
+team's own stats (FGA - OREB + TO + 0.475 x FTA); points allowed come from its finished games.
 
 Everything is saved in ncaab_odds.db (which the cloud tracker keeps on the data branch), so old
 dates are read once and the page still shows scores and rankings if ESPN is down for a while.
 Covers and ESPN name teams differently, so games are matched on team names and mascots; each match
 also teaches us the team's ESPN id, which is then used to find that team in the BPI list.
 """
-import csv
-import io
 import json
 import re
-import unicodedata
 from datetime import datetime, timedelta
 
 import requests
@@ -33,20 +31,10 @@ DATES_PER_RUN = 15      # older dates are read once each; this caps a first-time
 BPI_EVERY_HOURS = 3     # ESPN updates BPI about once a day
 TEAM_STATS = ("https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/"
               "teams/{}/statistics")
-FT_EVERY_HOURS = 12     # season free-throw % only moves after a game
-FT_PER_RUN = 100        # team pages read per run (a busy Saturday fills in over a couple of runs)
-TORVIK_URL = "https://barttorvik.com/{}_team_results.csv"
-TORVIK_EVERY_HOURS = 3
-# Barttorvik name -> ESPN short name, where the two don't line up on their own
-TORVIK_ALIAS = {
-    "Connecticut": "UConn", "Miami FL": "Miami", "Mississippi": "Ole Miss", "McNeese St.": "McNeese",
-    "Seattle": "Seattle U", "Sam Houston St.": "Sam Houston", "Illinois Chicago": "UIC",
-    "San Jose St.": "San Jose St", "Appalachian St.": "App State", "Tennessee Martin": "UT Martin",
-    "Texas A&M Corpus Chris": "Texas A&M-CC", "UMKC": "Kansas City", "LIU": "Long Island",
-    "Southeastern Louisiana": "SE Louisiana", "New Orleans": "LSU N Orleans", "Grambling St.": "Grambling",
-    "Nebraska Omaha": "Omaha", "Nicholls St.": "Nicholls", "Cal Baptist": "CA Baptist",
-    "Louisiana Monroe": "UL Monroe", "Albany": "UAlbany", "USC Upstate": "SC Upstate",
-}
+STATS_EVERY_HOURS = 12  # season FT% and defensive rating only move after a game
+STATS_PER_RUN = 100     # teams read per run (2 pages each); all of D-I fills in over a few runs
+SCHEDULE = ("https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/"
+            "teams/{}/schedule")
 
 
 def _setup(con):
@@ -257,34 +245,50 @@ def bpi_for(teams, known_id, full, school):
     return hits[0] if len(hits) == 1 else None
 
 
-# ---------- season free-throw % (ESPN team stats) ----------
+# ---------- season free-throw % and defensive rating (ESPN team stats + schedule) ----------
 
-def _ft_fetch(espn_id):
+def _team_fetch(espn_id):
     data = _get(TEAM_STATS.format(espn_id))
     cats = ((data.get("results") or {}).get("stats") or {}).get("categories") or []
-    st = {s.get("name"): s.get("value") for c in cats for s in c.get("stats") or []}
-    pct = _f(st.get("freeThrowPct"))
-    if pct is None:
+    st = {x.get("name"): _f(x.get("value")) for c in cats for x in c.get("stats") or []}
+    if st.get("freeThrowPct") is None:
         raise ValueError("no freeThrowPct")
-    return {"pct": round(pct, 1), "ftm": _int(st.get("freeThrowsMade")),
-            "fta": _int(st.get("freeThrowsAttempted")), "gp": _int(st.get("gamesPlayed"))}
+    gp = _int(st.get("gamesPlayed")) or 0
+    out = {"pct": round(st["freeThrowPct"], 1), "ftm": _int(st.get("freeThrowsMade")),
+           "fta": _int(st.get("freeThrowsAttempted")), "gp": gp, "drtg": None}
+    need = ("fieldGoalsAttempted", "offensiveRebounds", "turnovers", "freeThrowsAttempted")
+    if gp and all(st.get(k) is not None for k in need):
+        poss = st["fieldGoalsAttempted"] - st["offensiveRebounds"] + st["turnovers"] + 0.475 * st["freeThrowsAttempted"]
+        allowed, games = 0, 0
+        for ev in _get(SCHEDULE.format(espn_id)).get("events") or []:
+            comp = (ev.get("competitions") or [{}])[0]
+            if ((comp.get("status") or {}).get("type") or {}).get("state") != "post":
+                continue
+            opp = [c for c in comp.get("competitors") or [] if str(c.get("id")) != str(espn_id)]
+            sc = (opp[0].get("score") or {}) if opp else {}
+            pts = _f(sc.get("value") if isinstance(sc, dict) else sc)
+            if pts is not None:
+                allowed, games = allowed + pts, games + 1
+        if games and poss > 0:
+            out["drtg"] = round(100 * (allowed / games) / (poss / gp), 1)
+    return out
 
 
-def load_ft(needed):
-    """Season FT% by ESPN team id. Teams in `needed` (playing today or later) are refreshed when stale;
-    everything already saved is returned, so past days keep showing what we had."""
+def load_team_stats(needed, all_ids=()):
+    """Season FT% and defensive rating by ESPN team id. Teams in `needed` (playing today or later,
+    today first) are refreshed first, then the rest of D-I so defensive ratings can be ranked."""
     con = db()
     _setup(con)
-    con.execute("CREATE TABLE IF NOT EXISTS team_ft (espn_id TEXT PRIMARY KEY, v TEXT, at TEXT)")
-    have = {r[0]: (r[1], r[2]) for r in con.execute("SELECT espn_id, v, at FROM team_ft")}
+    con.execute("CREATE TABLE IF NOT EXISTS team_stats (espn_id TEXT PRIMARY KEY, v TEXT, at TEXT)")
+    have = {r[0]: (r[1], r[2]) for r in con.execute("SELECT espn_id, v, at FROM team_stats")}
     now = datetime.now(ET)
-    stale = (now - timedelta(hours=FT_EVERY_HOURS)).isoformat()
-    todo = [i for i in dict.fromkeys(needed) if i and (i not in have or have[i][1] < stale)]
-    todo.sort(key=lambda i: i in have)          # never-read teams first (stable: today's games lead)
+    stale = (now - timedelta(hours=STATS_EVERY_HOURS)).isoformat()
+    order = list(dict.fromkeys([i for i in needed if i] + [i for i in all_ids if i]))
+    todo = [i for i in order if i not in have or have[i][1] < stale]
     fails = 0
-    for i in todo[:FT_PER_RUN]:
+    for i in todo[:STATS_PER_RUN]:
         try:
-            v = json.dumps(_ft_fetch(i))
+            v = json.dumps(_team_fetch(i))
         except Exception as e:  # noqa: BLE001
             fails += 1
             if fails >= 5:
@@ -292,80 +296,15 @@ def load_ft(needed):
                 break
             continue
         at = now.isoformat(timespec="minutes")
-        con.execute("INSERT OR REPLACE INTO team_ft VALUES (?, ?, ?)", (i, v, at))
+        con.execute("INSERT OR REPLACE INTO team_stats VALUES (?, ?, ?)", (i, v, at))
         have[i] = (v, at)
     con.commit()
     con.close()
-    return {i: json.loads(v) for i, (v, _) in have.items()}
-
-
-# ---------- defensive rating (Barttorvik adjusted defensive efficiency) ----------
-
-def _season_year(now):
-    return now.year + 1 if now.month >= 8 else now.year
-
-
-def _torvik_fetch(year):
-    r = requests.get(TORVIK_URL.format(year), headers=HEADERS, timeout=25)
-    r.raise_for_status()
-    rows = list(csv.reader(io.StringIO(r.text)))
-    head = [h.strip().lower() for h in rows[0]] if rows else []
-    if "adjde" not in head or "team" not in head:
-        raise ValueError("Barttorvik didn't send the team table (it may be asking for a browser check)")
-    ti, di = head.index("team"), head.index("adjde")
-    ri = di + 1 if di + 1 < len(head) and "rank" in head[di + 1] else None
-    out = []
-    for row in rows[1:]:
-        if len(row) <= di:
-            continue
-        de = _f(row[di])
-        if de is None:
-            continue
-        rk = _int(row[ri]) if ri is not None else None
-        out.append({"team": row[ti], "de": round(de, 1), "rank": rk})
-    if len(out) < 300:
-        raise ValueError(f"only {len(out)} teams came back")
-    if out[0]["rank"] is None:                  # no rank column: rank them ourselves (lower = better)
-        for n, t in enumerate(sorted(out, key=lambda t: t["de"]), 1):
-            t["rank"] = n
-    return out
-
-
-def load_torvik():
-    con = db()
-    _setup(con)
-    hit = con.execute("SELECT v, at FROM kv WHERE k='torvik'").fetchone()
-    now = datetime.now(ET)
-    if not hit or hit[1] < (now - timedelta(hours=TORVIK_EVERY_HOURS)).isoformat():
-        try:
-            teams = _torvik_fetch(_season_year(now))
-            hit = (json.dumps(teams), now.isoformat(timespec="minutes"))
-            con.execute("INSERT OR REPLACE INTO kv VALUES ('torvik', ?, ?)", hit)
-            con.commit()
-        except Exception as e:  # noqa: BLE001
-            ncaab_odds.log(f"[warn] Barttorvik: {e}")
-    con.close()
-    return json.loads(hit[0]) if hit else []
-
-
-def _plain(s):
-    return _norm(unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode())
-
-
-def torvik_by_espn(torvik, bpi):
-    """Barttorvik rows keyed by ESPN team id, matched through the BPI list (all D-I teams)."""
-    idx = {}
-    for t in bpi:
-        ks = {_plain(t.get("short")), _plain(t.get("nickname"))}
-        if t.get("mascot") and (t.get("name") or "").endswith(t["mascot"]):
-            ks.add(_plain(t["name"][:-len(t["mascot"])]))
-        for k in ks - {""}:
-            idx.setdefault(k, set()).add(t["id"])
-    out = {}
-    for row in torvik:
-        ids = idx.get(_plain(TORVIK_ALIAS.get(row["team"], row["team"])), set())
-        if len(ids) == 1:
-            out[next(iter(ids))] = {"de": row["de"], "rank": row["rank"]}
+    out = {i: json.loads(v) for i, (v, _) in have.items()}
+    rated = sorted((t["drtg"], i) for i, t in out.items() if t.get("drtg") is not None)
+    for n, (_, i) in enumerate(rated, 1):
+        out[i]["drank"] = n
+    out["_rated"] = len(rated)
     return out
 
 
