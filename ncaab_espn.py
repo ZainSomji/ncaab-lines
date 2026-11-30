@@ -4,10 +4,8 @@ Both come from ESPN's public JSON feeds (the same ones LSB already uses for scor
   scoreboard  https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard
   BPI         https://site.web.api.espn.com/apis/fitt/v3/sports/basketball/mens-college-basketball/powerindex
 
-  team stats  https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/{id}/statistics
-  schedule    https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/{id}/schedule
-Defensive rating = points allowed per 100 possessions (lower is better). Possessions are estimated from the
-team's own stats (FGA - OREB + TO + 0.475 x FTA); points allowed come from its finished games.
+Team stats (PPG, pace, FT%, defensive rating, each with its D-I rank) come from theScore's team pages:
+  https://www.thescore.com/ncaab/teams/{id}/stats   (team ids from https://api.thescore.com/ncaab/teams)
 
 Everything is saved in ncaab_odds.db (which the cloud tracker keeps on the data branch), so old
 dates are read once and the page still shows scores and rankings if ESPN is down for a while.
@@ -29,12 +27,17 @@ BPI_URL = ("https://site.web.api.espn.com/apis/fitt/v3/sports/basketball/mens-co
            "powerindex?region=us&lang=en&limit=100&page={}")
 DATES_PER_RUN = 15      # older dates are read once each; this caps a first-time backfill per run
 BPI_EVERY_HOURS = 3     # ESPN updates BPI about once a day
-TEAM_STATS = ("https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/"
-              "teams/{}/statistics")
-STATS_EVERY_HOURS = 12  # season FT% and defensive rating only move after a game
-STATS_PER_RUN = 100     # teams read per run (2 pages each); all of D-I fills in over a few runs
-SCHEDULE = ("https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/"
-            "teams/{}/schedule")
+SCORE_TEAMS = "https://api.thescore.com/ncaab/teams"
+SCORE_STATS = "https://www.thescore.com/ncaab/teams/{}/stats"
+STATS_EVERY_HOURS = 6   # theScore's numbers and ranks move after each night's games
+STATS_PER_RUN = 100     # team pages read per run; only teams playing today or later
+# theScore team id -> ESPN team id, where the names don't line up on their own
+SCORE_ALIAS = {"47": "399", "67": "2026", "170": "2934", "216": "2115", "242": "2643", "426": "2755",
+               "644": "2377", "657": "2390", "750": "2447", "932": "2547", "1034": "2900"}
+# theScore label -> our key
+SCORE_LABELS = {"PPG": "ppg", "Pace": "pace", "FT (%)": "ft", "Defensive Rating": "drtg",
+                "Offensive Rating": "ortg", "3PT FG (%)": "tp", "FG (%)": "fg", "Rebounds": "reb",
+                "Turnovers": "to"}
 
 
 def _setup(con):
@@ -245,67 +248,101 @@ def bpi_for(teams, known_id, full, school):
     return hits[0] if len(hits) == 1 else None
 
 
-# ---------- season free-throw % and defensive rating (ESPN team stats + schedule) ----------
+# ---------- team stats with ranks (theScore) ----------
 
-def _team_fetch(espn_id):
-    data = _get(TEAM_STATS.format(espn_id))
-    cats = ((data.get("results") or {}).get("stats") or {}).get("categories") or []
-    st = {x.get("name"): _f(x.get("value")) for c in cats for x in c.get("stats") or []}
-    if st.get("freeThrowPct") is None:
-        raise ValueError("no freeThrowPct")
-    gp = _int(st.get("gamesPlayed")) or 0
-    out = {"pct": round(st["freeThrowPct"], 1), "ftm": _int(st.get("freeThrowsMade")),
-           "fta": _int(st.get("freeThrowsAttempted")), "gp": gp, "drtg": None}
-    need = ("fieldGoalsAttempted", "offensiveRebounds", "turnovers", "freeThrowsAttempted")
-    if gp and all(st.get(k) is not None for k in need):
-        poss = st["fieldGoalsAttempted"] - st["offensiveRebounds"] + st["turnovers"] + 0.475 * st["freeThrowsAttempted"]
-        allowed, games = 0, 0
-        for ev in _get(SCHEDULE.format(espn_id)).get("events") or []:
-            comp = (ev.get("competitions") or [{}])[0]
-            if ((comp.get("status") or {}).get("type") or {}).get("state") != "post":
-                continue
-            opp = [c for c in comp.get("competitors") or [] if str(c.get("id")) != str(espn_id)]
-            sc = (opp[0].get("score") or {}) if opp else {}
-            pts = _f(sc.get("value") if isinstance(sc, dict) else sc)
-            if pts is not None:
-                allowed, games = allowed + pts, games + 1
-        if games and poss > 0:
-            out["drtg"] = round(100 * (allowed / games) / (poss / gp), 1)
+def _plain(s):
+    import unicodedata
+    return _norm(unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode())
+
+
+def score_ids(bpi):
+    """ESPN team id -> theScore team id for every D-I team (theScore's list is re-read daily)."""
+    con = db()
+    _setup(con)
+    hit = con.execute("SELECT v, at FROM kv WHERE k='score_teams'").fetchone()
+    now = datetime.now(ET)
+    if not hit or hit[1] < (now - timedelta(hours=24)).isoformat():
+        try:
+            teams = [[str(t["id"]), t.get("full_name") or "", t.get("name") or "", t.get("medium_name") or ""]
+                     for t in _get(SCORE_TEAMS) if t.get("division") == "NCAA Division I"]
+            if len(teams) < 300:
+                raise ValueError(f"only {len(teams)} teams came back")
+            hit = (json.dumps(teams), now.isoformat(timespec="minutes"))
+            con.execute("INSERT OR REPLACE INTO kv VALUES ('score_teams', ?, ?)", hit)
+            con.commit()
+        except Exception as e:  # noqa: BLE001
+            ncaab_odds.log(f"[warn] theScore team list: {e}")
+    con.close()
+    if not hit:
+        return {}
+    idx = {}
+    for t in bpi:
+        ks = {_plain(t.get("name")), _plain(t.get("short")), _plain(t.get("nickname"))}
+        if t.get("mascot") and (t.get("name") or "").endswith(t["mascot"]):
+            ks.add(_plain(t["name"][:-len(t["mascot"])]))
+        for k in ks - {""}:
+            idx.setdefault(k, set()).add(t["id"])
+    out = {}
+    for sid, *names in json.loads(hit[0]):
+        eid = SCORE_ALIAS.get(sid)
+        if not eid:
+            for n in names:
+                ids = idx.get(_plain(n), set())
+                if len(ids) == 1:
+                    eid = next(iter(ids))
+                    break
+        if eid:
+            out[eid] = sid
     return out
 
 
-def load_team_stats(needed, all_ids=()):
-    """Season FT% and defensive rating by ESPN team id. Teams in `needed` (playing today or later,
-    today first) are refreshed first, then the rest of D-I so defensive ratings can be ranked."""
+_STAT_RE = re.compile(r'"div","([^"]+)",\{"className":"w-full pt-\[15px\][^\]]*?.*?'
+                      r'"children":\["\(","([^"]+)","\)"\]\}\],(-?[\d.]+)\]', re.S)
+
+
+def _score_fetch(score_id):
+    r = requests.get(SCORE_STATS.format(score_id), headers=HEADERS, timeout=25)
+    r.raise_for_status()
+    page = r.text.replace('\\"', '"')
+    out = {}
+    for label, rank, val in _STAT_RE.findall(page):
+        k = SCORE_LABELS.get(label)
+        if k and k not in out:
+            out[k] = {"v": float(val), "rank": rank}
+    if "ppg" not in out:
+        raise ValueError("no stats on the page")
+    return out
+
+
+def load_team_stats(needed, espn_to_score):
+    """theScore stats by ESPN team id for teams playing today or later (today first), refreshed every
+    few hours; everything saved earlier is returned too, so past days keep what we had."""
     con = db()
     _setup(con)
-    con.execute("CREATE TABLE IF NOT EXISTS team_stats (espn_id TEXT PRIMARY KEY, v TEXT, at TEXT)")
-    have = {r[0]: (r[1], r[2]) for r in con.execute("SELECT espn_id, v, at FROM team_stats")}
+    con.execute("DROP TABLE IF EXISTS team_ft")
+    con.execute("DROP TABLE IF EXISTS team_stats")
+    con.execute("CREATE TABLE IF NOT EXISTS score_stats (espn_id TEXT PRIMARY KEY, v TEXT, at TEXT)")
+    have = {r[0]: (r[1], r[2]) for r in con.execute("SELECT espn_id, v, at FROM score_stats")}
     now = datetime.now(ET)
     stale = (now - timedelta(hours=STATS_EVERY_HOURS)).isoformat()
-    order = list(dict.fromkeys([i for i in needed if i] + [i for i in all_ids if i]))
-    todo = [i for i in order if i not in have or have[i][1] < stale]
+    todo = [i for i in dict.fromkeys(needed) if i in espn_to_score and (i not in have or have[i][1] < stale)]
+    todo.sort(key=lambda i: i in have)          # never-read teams first (stable: today's games lead)
     fails = 0
     for i in todo[:STATS_PER_RUN]:
         try:
-            v = json.dumps(_team_fetch(i))
+            v = json.dumps(_score_fetch(espn_to_score[i]))
         except Exception as e:  # noqa: BLE001
             fails += 1
             if fails >= 5:
-                ncaab_odds.log(f"[warn] ESPN team stats: {e} (stopping for this run)")
+                ncaab_odds.log(f"[warn] theScore team stats: {e} (stopping for this run)")
                 break
             continue
         at = now.isoformat(timespec="minutes")
-        con.execute("INSERT OR REPLACE INTO team_stats VALUES (?, ?, ?)", (i, v, at))
+        con.execute("INSERT OR REPLACE INTO score_stats VALUES (?, ?, ?)", (i, v, at))
         have[i] = (v, at)
     con.commit()
     con.close()
-    out = {i: json.loads(v) for i, (v, _) in have.items()}
-    rated = sorted((t["drtg"], i) for i, t in out.items() if t.get("drtg") is not None)
-    for n, (_, i) in enumerate(rated, 1):
-        out[i]["drank"] = n
-    out["_rated"] = len(rated)
-    return out
+    return {i: json.loads(v) for i, (v, _) in have.items()}
 
 
 # ---------- results against the closing line ----------
