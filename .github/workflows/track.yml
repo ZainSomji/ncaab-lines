@@ -1,4 +1,4 @@
-name: Track NCAAB lines
+name: Track NCAAB and NBA lines
 
 on:
   schedule:
@@ -38,7 +38,7 @@ jobs:
       - name: Load saved data (data branch)
         run: |
           if git fetch --depth 1 origin data 2>/dev/null; then
-            for f in ncaab_odds.db tracker_log.txt notes_cache.csv habits_cache.csv; do
+            for f in ncaab_odds.db nba_odds.db tracker_log.txt notes_cache.csv habits_cache.csv; do
               git show "FETCH_HEAD:$f" > "$f" 2>/dev/null || rm -f "$f"
             done
           fi
@@ -52,7 +52,7 @@ jobs:
       - name: Save data (data branch)
         run: |
           mkdir -p /tmp/data
-          for f in ncaab_odds.db tracker_log.txt notes_cache.csv habits_cache.csv last_board.json last_board_sample.html last_rejected.json; do
+          for f in ncaab_odds.db nba_odds.db tracker_log.txt notes_cache.csv habits_cache.csv last_board.json last_board_sample.html last_rejected.json nba_last_board.json nba_last_board_sample.html nba_last_rejected.json; do
             [ -f "$f" ] && cp "$f" /tmp/data/
           done
           cd /tmp/data
@@ -64,6 +64,7 @@ jobs:
           git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" data
 
       # livesportsbetting.vercel.app reads raw.githubusercontent.com/ZainSomji/ncaab-lines/main/index.html
+      # (old NCAAB tool) and main/lines/ncaab.json + main/lines/nba.json (Live Dashboard)
       - name: Publish index.html on main (for the LSB site)
         continue-on-error: true
         run: |
@@ -73,9 +74,10 @@ jobs:
           for attempt in 1 2 3; do
             git fetch -q origin main && git reset -q --hard origin/main
             cp site/index.html index.html
-            git add index.html
+            mkdir -p lines && cp site/lines/*.json lines/ 2>/dev/null || true
+            git add index.html lines
             git diff --cached --quiet && break
-            git commit -qm "Update dashboard"
+            git commit -qm "Update dashboard and lines"
             git push -q origin HEAD:main && break
             sleep 5
           done

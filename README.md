@@ -18,3 +18,7 @@ games first. theScore and ESPN names are matched through the BPI list; the few t
 `SCORE_ALIAS` in `ncaab_espn.py`.
 Scores are saved in `ncaab_odds.db` once a game is final; each team's BPI rank (shown next to its name) is re-read every 3 hours. Games ESPN
 couldn't be matched to are listed in `tracker_log.txt` ("couldn't match").
+
+## NBA and the LSB Live Dashboard
+
+The same tracker also follows Covers' NBA board (`nba_odds.db`, same opening/closing-line rules). Each run writes `site/lines/ncaab.json` and `site/lines/nba.json` (a few days back plus upcoming games, with lines, results, and for NCAAB notes, BPI and team stats); the workflow publishes them as `lines/*.json` on main for the LSB site's Live Dashboard. Code: `lines_export.py`.

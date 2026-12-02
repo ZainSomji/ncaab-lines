@@ -283,6 +283,7 @@ def build_dashboard(open_browser: bool = True) -> Path:
         "games": rows,
         "teams": sorted(teams, key=lambda t: t["team"].lower()),
     }
+    build_dashboard.last_data = data  # lines_export.py writes the site's JSON from this
     payload = json.dumps(data).replace("</", "<\\/")
     DASHBOARD_PATH.write_text(DASHBOARD_HTML.replace("__DATA__", payload), encoding="utf-8")
     try:  # live link (only if "Set Up Live Link" has been run)

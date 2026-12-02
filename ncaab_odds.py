@@ -77,6 +77,26 @@ from bs4 import BeautifulSoup  # noqa: E402
 URL = "https://www.covers.com/sport/basketball/ncaab/odds"
 ET = ZoneInfo("America/New_York")
 DB_PATH = Path(__file__).with_name("ncaab_odds.db")
+
+# The same tracker runs for each league: Covers' NBA board has the same layout as NCAAB's.
+LEAGUES = {
+    "ncaab": ("https://www.covers.com/sport/basketball/ncaab/odds", "ncaab_odds.db"),
+    "nba": ("https://www.covers.com/sport/basketball/nba/odds", "nba_odds.db"),
+}
+LEAGUE = "ncaab"
+
+
+def use_league(league: str) -> None:
+    """Point the tracker (page, database, side files) at one league."""
+    global URL, DB_PATH, LEAGUE
+    URL, name = LEAGUES[league]
+    DB_PATH = Path(__file__).with_name(name)
+    LEAGUE = league
+
+
+def side_file(name: str) -> Path:
+    """last_board.json etc.: NCAAB keeps the old names, other leagues get a prefix."""
+    return Path(DB_PATH).with_name(name if LEAGUE == "ncaab" else f"{LEAGUE}_{name}")
 HEADERS = {
     "User-Agent": (
         "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
@@ -824,22 +844,22 @@ def snapshot(sharp: list[str], use_browser: bool) -> None:
         log(f"[warn] ignored {len(REJECTED)} impossible quotes (e.g. {REJECTED[0]['book']} "
             f"{REJECTED[0]['market']} {REJECTED[0]['away']}/{REJECTED[0]['home']})")
         try:
-            Path(DB_PATH).with_name("last_rejected.json").write_text(
+            side_file("last_rejected.json").write_text(
                 json.dumps(REJECTED[:40], indent=1), encoding="utf-8")
         except Exception:
             pass
     try:  # keep the latest per-book quotes so odd numbers can be checked later
-        Path(DB_PATH).with_name("last_board.json").write_text(
+        side_file("last_board.json").write_text(
             json.dumps(games, indent=1, default=str), encoding="utf-8")
         i = html.find('id="spread-table"')
         k = html.find("data-book=", i)
-        Path(DB_PATH).with_name("last_board_sample.html").write_text(html[k:k + 6000], encoding="utf-8")
+        side_file("last_board_sample.html").write_text(html[k:k + 6000], encoding="utf-8")
     except Exception:
         pass
     up, cl = record(games, sharp)
     ms = getattr(record, "missed", 0)
     ts = datetime.now(ET).strftime("%H:%M:%S ET")
-    log(f"[{ts}] {len(games)} games on board | {up} pre-game lines updated | {cl} newly closed"
+    log(f"[{ts}] {'' if LEAGUE == 'ncaab' else LEAGUE.upper() + ': '}{len(games)} games on board | {up} pre-game lines updated | {cl} newly closed"
         + (f" | {ms} added already live (missed close)" if ms else ""))
 
 
