@@ -8,3 +8,5 @@ NCAAB Dashboard.html
 publish_config.json
 publish_state.json
 nba_odds.db
+nba_notes_cache.csv
+nba_habits_cache.csv

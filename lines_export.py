@@ -8,7 +8,10 @@ can show yesterday / today / tomorrow without the 3 MB dashboard page.
 """
 from __future__ import annotations
 
+import csv
+import io
 import json
+import re
 import sqlite3
 from datetime import datetime, timedelta
 from pathlib import Path
@@ -110,6 +113,66 @@ def _nba_scores(rows: list[dict], today: str) -> dict:
     return saved
 
 
+# NBA team notes: the "NBA Notes" and "NBA Team Habits" tabs of the notes sheet (filled from #nba-notes in Discord)
+_GVIZ = "https://docs.google.com/spreadsheets/d/{}/gviz/tq?tqx=out:csv&sheet={}"
+
+
+def _sheet_rows(tab: str, cache: Path) -> list[dict]:
+    import requests
+    text = None
+    try:
+        r = requests.get(_GVIZ.format(n.NOTES_SHEET_ID, tab.replace(" ", "%20")), headers=n.HEADERS, timeout=20)
+        if r.status_code == 200 and not r.text.lstrip().startswith("<"):
+            text = r.content.decode("utf-8-sig")
+            cache.write_text(text, encoding="utf-8")
+    except Exception as e:  # noqa: BLE001
+        n.log(f"[warn] {tab} unreachable ({e}); using last saved copy")
+    if text is None and cache.exists():
+        text = cache.read_text(encoding="utf-8")
+    return list(csv.DictReader(io.StringIO(text))) if text else []
+
+
+def _nkey(s) -> str:
+    return re.sub(r"[^a-z0-9]+", " ", str(s or "").lower()).strip()
+
+
+def _nba_notes_index() -> tuple[dict, dict]:
+    here = Path(__file__).parent
+    notes, habits = {}, {}
+    for row in _sheet_rows("NBA Notes", here / "nba_notes_cache.csv"):
+        for k in [row.get("team"), row.get("covers_abbr")] + (row.get("aliases") or "").split(";"):
+            if _nkey(k):
+                notes.setdefault(_nkey(k), row)
+    for row in _sheet_rows("NBA Team Habits", here / "nba_habits_cache.csv"):
+        for k in (row.get("team"), row.get("covers_abbr")):
+            if _nkey(k):
+                habits.setdefault(_nkey(k), row)
+    return notes, habits
+
+
+def _num(v) -> float:
+    try:
+        return float(v)
+    except (TypeError, ValueError):
+        return 0.0
+
+
+def _attach_nba_notes(g: dict, side: str, abbr: str, notes: dict, habits: dict) -> None:
+    full, espn = (NBA_TEAMS.get(abbr) or (abbr, abbr))
+    keys = [_nkey(x) for x in (full, espn, abbr) if x]
+    note = next((notes[k] for k in keys if k in notes), None) or {}
+    g[f"{side}_notes"] = (note.get("notes") or "").strip()
+    g[f"{side}_tag"] = (note.get("tag") or "").strip().upper()
+    g[f"{side}_under"] = (note.get("under_notes") or "").strip()
+    g[f"{side}_utag"] = (note.get("under_tag") or "").strip().upper()
+    h = next((habits[k] for k in keys if k in habits), None)
+    if h and (_num(h.get("games_logged")) or _num(h.get("no_foul_logged"))):
+        g[f"{side}_habit"] = {k: h.get(k) for k in ("games_logged", "avg_time_left_sec", "avg_down_by", "earliest_start_sec",
+                                                     "sec_left_per_point_down", "no_foul_logged")}
+    else:
+        g[f"{side}_habit"] = None
+
+
 def export_nba() -> Path:
     import ncaab_espn
     today = _today()
@@ -126,11 +189,17 @@ def export_nba() -> Path:
     except Exception as e:  # noqa: BLE001
         n.log(f"[warn] NBA scores skipped: {e}")
         scores = {}
+    try:
+        notes, habits = _nba_notes_index()
+    except Exception as e:  # noqa: BLE001
+        n.log(f"[warn] NBA notes skipped: {e}")
+        notes, habits = {}, {}
     games = []
     for r in rows:
         g = {k: r.get(k) for k in BASE_COLS}
         for side in ("away", "home"):
             g[f"{side}_name"] = (NBA_TEAMS.get(r[side]) or (r[side],))[0]
+            _attach_nba_notes(g, side, r[side], notes, habits)
         sc = scores.get(r["game_id"]) or {}
         g["state"] = sc.get("state") or ""
         g["result"] = ncaab_espn.grade(r, sc)
