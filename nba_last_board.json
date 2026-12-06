@@ -1,0 +1,1491 @@
+{
+ "396493": {
+  "game_id": "396493",
+  "books": {
+   "BetMGM": {
+    "moneyline": {
+     "line": null,
+     "away": 340,
+     "home": -450
+    },
+    "spread": {
+     "line": 9.5,
+     "away": -105,
+     "home": -112
+    },
+    "total": {
+     "line": 221.5,
+     "away": -108,
+     "home": -110
+    }
+   },
+   "bet365": {
+    "moneyline": {
+     "line": null,
+     "away": 355,
+     "home": -460
+    },
+    "spread": {
+     "line": 9.5,
+     "away": -106,
+     "home": -114
+    },
+    "total": {
+     "line": 221.5,
+     "away": -106,
+     "home": -114
+    }
+   },
+   "DraftKings": {
+    "moneyline": {
+     "line": null,
+     "away": 341,
+     "home": -438
+    },
+    "spread": {
+     "line": 9.5,
+     "away": -105,
+     "home": -115
+    },
+    "total": {
+     "line": 220.5,
+     "away": -110,
+     "home": -110
+    }
+   },
+   "FanDuel": {
+    "moneyline": {
+     "line": null,
+     "away": 350,
+     "home": -450
+    },
+    "spread": {
+     "line": 9.5,
+     "away": -106,
+     "home": -114
+    },
+    "total": {
+     "line": 221.5,
+     "away": -108,
+     "home": -112
+    }
+   },
+   "Fanatics Sportsbook": {
+    "moneyline": {
+     "line": null,
+     "away": 340,
+     "home": -450
+    },
+    "spread": {
+     "line": 9.5,
+     "away": -105,
+     "home": -115
+    },
+    "total": {
+     "line": 221.0,
+     "away": -110,
+     "home": -110
+    }
+   },
+   "BetRivers": {
+    "moneyline": {
+     "line": null,
+     "away": 325,
+     "home": -435
+    },
+    "spread": {
+     "line": 9.5,
+     "away": -108,
+     "home": -114
+    },
+    "total": {
+     "line": 221.5,
+     "away": -110,
+     "home": -112
+    }
+   },
+   "Caesars Odds": {
+    "moneyline": {
+     "line": null,
+     "away": 320,
+     "home": -420
+    },
+    "spread": {
+     "line": 9.5,
+     "away": -105,
+     "home": -115
+    },
+    "total": {
+     "line": 221.5,
+     "away": -110,
+     "home": -110
+    }
+   },
+   "theScore Bet": {
+    "moneyline": {
+     "line": null,
+     "away": 340,
+     "home": -450
+    },
+    "spread": {
+     "line": 9.5,
+     "away": -105,
+     "home": -115
+    },
+    "total": {
+     "line": 220.5,
+     "away": -115,
+     "home": -105
+    }
+   },
+   "Hard Rock Bet": {
+    "moneyline": {
+     "line": null,
+     "away": 350,
+     "home": -475
+    },
+    "spread": {
+     "line": 9.5,
+     "away": -110,
+     "home": -110
+    },
+    "total": {
+     "line": 221.5,
+     "away": -110,
+     "home": -110
+    }
+   }
+  },
+  "open": {
+   "away_ml": 345,
+   "home_ml": -435,
+   "away_spread": 9.5,
+   "home_spread": -9.5,
+   "total": 220.5
+  },
+  "away": "PHO",
+  "home": "HOU",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "WESTERN CONFERENCE",
+  "home_conf": "WESTERN CONFERENCE",
+  "status": "pre",
+  "tip_et": "2026-12-06T15:30:00-05:00"
+ },
+ "396494": {
+  "game_id": "396494",
+  "books": {
+   "BetMGM": {
+    "moneyline": {
+     "line": null,
+     "away": 130,
+     "home": -145
+    },
+    "spread": {
+     "line": 3.5,
+     "away": -120,
+     "home": -108
+    },
+    "total": {
+     "line": 230.5,
+     "away": -108,
+     "home": -110
+    }
+   },
+   "bet365": {
+    "moneyline": {
+     "line": null,
+     "away": 128,
+     "home": -153
+    },
+    "spread": {
+     "line": 3.5,
+     "away": -117,
+     "home": -103
+    },
+    "total": {
+     "line": 230.5,
+     "away": -110,
+     "home": -110
+    }
+   },
+   "DraftKings": {
+    "moneyline": {
+     "line": null,
+     "away": 130,
+     "home": -154
+    },
+    "spread": {
+     "line": 3.5,
+     "away": -115,
+     "home": -105
+    },
+    "total": {
+     "line": 231.5,
+     "away": -107,
+     "home": -113
+    }
+   },
+   "FanDuel": {
+    "moneyline": {
+     "line": null,
+     "away": 126,
+     "home": -148
+    },
+    "spread": {
+     "line": 2.5,
+     "away": -108,
+     "home": -112
+    },
+    "total": {
+     "line": 230.5,
+     "away": -110,
+     "home": -110
+    }
+   },
+   "Fanatics Sportsbook": {
+    "moneyline": {
+     "line": null,
+     "away": 130,
+     "home": -155
+    },
+    "spread": {
+     "line": 3.5,
+     "away": -115,
+     "home": -105
+    },
+    "total": {
+     "line": 230.5,
+     "away": -110,
+     "home": -110
+    }
+   },
+   "BetRivers": {
+    "moneyline": {
+     "line": null,
+     "away": 132,
+     "home": -159
+    },
+    "spread": {
+     "line": 4.5,
+     "away": -127,
+     "home": 102
+    },
+    "total": {
+     "line": 229.5,
+     "away": -113,
+     "home": -110
+    }
+   },
+   "Caesars Odds": {
+    "moneyline": {
+     "line": null,
+     "away": 126,
+     "home": -150
+    },
+    "spread": {
+     "line": 1.5,
+     "away": 105,
+     "home": -135
+    },
+    "total": {
+     "line": 230.5,
+     "away": -110,
+     "home": -110
+    }
+   },
+   "theScore Bet": {
+    "moneyline": {
+     "line": null,
+     "away": 130,
+     "home": -150
+    },
+    "spread": {
+     "line": 3.5,
+     "away": -115,
+     "home": -105
+    },
+    "total": {
+     "line": 230.5,
+     "away": -115,
+     "home": -105
+    }
+   },
+   "Hard Rock Bet": {
+    "moneyline": {
+     "line": null,
+     "away": 125,
+     "home": -145
+    },
+    "spread": {
+     "line": 2.5,
+     "away": -105,
+     "home": -115
+    },
+    "total": {
+     "line": 230.5,
+     "away": -110,
+     "home": -110
+    }
+   }
+  },
+  "open": {
+   "away_ml": 132,
+   "home_ml": -149,
+   "away_spread": 3.5,
+   "home_spread": -3.5,
+   "total": 229.5
+  },
+  "away": "MIL",
+  "home": "UTA",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "EASTERN CONFERENCE",
+  "home_conf": "WESTERN CONFERENCE",
+  "status": "pre",
+  "tip_et": "2026-12-06T17:00:00-05:00"
+ },
+ "396495": {
+  "game_id": "396495",
+  "books": {
+   "BetMGM": {
+    "moneyline": {
+     "line": null,
+     "away": 360,
+     "home": -450
+    },
+    "spread": {
+     "line": 10.5,
+     "away": -110,
+     "home": -108
+    },
+    "total": {
+     "line": 216.5,
+     "away": -110,
+     "home": -108
+    }
+   },
+   "bet365": {
+    "moneyline": {
+     "line": null,
+     "away": 360,
+     "home": -470
+    },
+    "spread": {
+     "line": 10.5,
+     "away": -113,
+     "home": -107
+    },
+    "total": {
+     "line": 216.5,
+     "away": -113,
+     "home": -107
+    }
+   },
+   "DraftKings": {
+    "moneyline": {
+     "line": null,
+     "away": 361,
+     "home": -468
+    },
+    "spread": {
+     "line": 10.5,
+     "away": -113,
+     "home": -107
+    },
+    "total": {
+     "line": 216.5,
+     "away": -113,
+     "home": -107
+    }
+   },
+   "FanDuel": {
+    "moneyline": {
+     "line": null,
+     "away": 370,
+     "home": -480
+    },
+    "spread": {
+     "line": 10.5,
+     "away": -110,
+     "home": -110
+    },
+    "total": {
+     "line": 217.5,
+     "away": -108,
+     "home": -112
+    }
+   },
+   "Fanatics Sportsbook": {
+    "moneyline": {
+     "line": null,
+     "away": 360,
+     "home": -475
+    },
+    "spread": {
+     "line": 10.5,
+     "away": -115,
+     "home": -105
+    },
+    "total": {
+     "line": 216.5,
+     "away": -110,
+     "home": -110
+    }
+   },
+   "BetRivers": {
+    "moneyline": {
+     "line": null,
+     "away": 360,
+     "home": -481
+    },
+    "spread": {
+     "line": 10.5,
+     "away": -109,
+     "home": -113
+    },
+    "total": {
+     "line": 216.5,
+     "away": -113,
+     "home": -110
+    }
+   },
+   "Caesars Odds": {
+    "moneyline": {
+     "line": null,
+     "away": 360,
+     "home": -481
+    },
+    "spread": {
+     "line": 10.5,
+     "away": -105,
+     "home": -115
+    },
+    "total": {
+     "line": 217.0,
+     "away": -110,
+     "home": -110
+    }
+   },
+   "theScore Bet": {
+    "moneyline": {
+     "line": null,
+     "away": 360,
+     "home": -500
+    },
+    "spread": {
+     "line": 9.5,
+     "away": 100,
+     "home": -125
+    },
+    "total": {
+     "line": 216.5,
+     "away": -115,
+     "home": -105
+    }
+   },
+   "Hard Rock Bet": {
+    "moneyline": {
+     "line": null,
+     "away": 375,
+     "home": -500
+    },
+    "spread": {
+     "line": 10.5,
+     "away": -115,
+     "home": -105
+    },
+    "total": {
+     "line": 216.5,
+     "away": -115,
+     "home": -105
+    }
+   }
+  },
+  "open": {
+   "away_ml": 465,
+   "home_ml": -625,
+   "away_spread": 11.5,
+   "home_spread": -11.5,
+   "total": 217.0
+  },
+  "away": "WAS",
+  "home": "NY",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "EASTERN CONFERENCE",
+  "home_conf": "EASTERN CONFERENCE",
+  "status": "pre",
+  "tip_et": "2026-12-06T18:00:00-05:00"
+ },
+ "396496": {
+  "game_id": "396496",
+  "books": {
+   "BetMGM": {
+    "moneyline": {
+     "line": null,
+     "away": -108,
+     "home": -110
+    },
+    "spread": {
+     "line": 1.5,
+     "away": -120,
+     "home": 100
+    },
+    "total": {
+     "line": 220.5,
+     "away": -110,
+     "home": -108
+    }
+   },
+   "bet365": {
+    "moneyline": {
+     "line": null,
+     "away": -109,
+     "home": -111
+    },
+    "spread": {
+     "line": 1.5,
+     "away": -117,
+     "home": -103
+    },
+    "total": {
+     "line": 221.5,
+     "away": -103,
+     "home": -117
+    }
+   },
+   "DraftKings": {
+    "moneyline": {
+     "line": null,
+     "away": -111,
+     "home": -107
+    },
+    "spread": {
+     "line": 1.5,
+     "away": -118,
+     "home": -103
+    },
+    "total": {
+     "line": 221.5,
+     "away": -110,
+     "home": -110
+    }
+   },
+   "FanDuel": {
+    "moneyline": {
+     "line": null,
+     "away": -106,
+     "home": -110
+    },
+    "spread": {
+     "line": 1.5,
+     "away": -118,
+     "home": -104
+    },
+    "total": {
+     "line": 220.5,
+     "away": -114,
+     "home": -106
+    }
+   },
+   "Fanatics Sportsbook": {
+    "moneyline": {
+     "line": null,
+     "away": -110,
+     "home": -110
+    },
+    "spread": {
+     "line": 1.5,
+     "away": -120,
+     "home": 100
+    },
+    "total": {
+     "line": 220.5,
+     "away": -110,
+     "home": -110
+    }
+   },
+   "BetRivers": {
+    "moneyline": {
+     "line": null,
+     "away": 100,
+     "home": -122
+    },
+    "spread": {
+     "line": 1.5,
+     "away": -114,
+     "home": -109
+    },
+    "total": {
+     "line": 221.5,
+     "away": -113,
+     "home": -110
+    }
+   },
+   "Caesars Odds": {
+    "moneyline": {
+     "line": null,
+     "away": -110,
+     "home": -110
+    },
+    "spread": {
+     "line": 1.0,
+     "away": -115,
+     "home": -105
+    },
+    "total": {
+     "line": 220.0,
+     "away": -110,
+     "home": -110
+    }
+   },
+   "theScore Bet": {
+    "moneyline": {
+     "line": null,
+     "away": -115,
+     "home": -105
+    },
+    "spread": {
+     "line": 1.5,
+     "away": -120,
+     "home": 100
+    },
+    "total": {
+     "line": 220.5,
+     "away": -115,
+     "home": -105
+    }
+   },
+   "Hard Rock Bet": {
+    "moneyline": {
+     "line": null,
+     "away": -105,
+     "home": -115
+    },
+    "spread": {
+     "line": 1.5,
+     "away": -115,
+     "home": -105
+    },
+    "total": {
+     "line": 221.5,
+     "away": -105,
+     "home": -115
+    }
+   }
+  },
+  "open": {
+   "away_ml": 112,
+   "home_ml": -126,
+   "away_spread": 2.5,
+   "home_spread": -2.5,
+   "total": 221.5
+  },
+  "away": "ORL",
+  "home": "CLE",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "EASTERN CONFERENCE",
+  "home_conf": "EASTERN CONFERENCE",
+  "status": "pre",
+  "tip_et": "2026-12-06T18:00:00-05:00"
+ },
+ "396497": {
+  "game_id": "396497",
+  "books": {
+   "BetMGM": {
+    "moneyline": {
+     "line": null,
+     "away": 100,
+     "home": -120
+    },
+    "spread": {
+     "line": 1.5,
+     "away": -112,
+     "home": -105
+    },
+    "total": {
+     "line": 223.5,
+     "away": -108,
+     "home": -110
+    }
+   },
+   "bet365": {
+    "moneyline": {
+     "line": null,
+     "away": -101,
+     "home": -119
+    },
+    "spread": {
+     "line": 1.5,
+     "away": -111,
+     "home": -109
+    },
+    "total": {
+     "line": 223.5,
+     "away": -110,
+     "home": -110
+    }
+   },
+   "DraftKings": {
+    "moneyline": {
+     "line": null,
+     "away": 103,
+     "home": -121
+    },
+    "spread": {
+     "line": 1.5,
+     "away": -108,
+     "home": -112
+    },
+    "total": {
+     "line": 224.5,
+     "away": -107,
+     "home": -113
+    }
+   },
+   "FanDuel": {
+    "moneyline": {
+     "line": null,
+     "away": -102,
+     "home": -116
+    },
+    "spread": {
+     "line": 1.5,
+     "away": -115,
+     "home": -105
+    },
+    "total": {
+     "line": 223.5,
+     "away": -108,
+     "home": -114
+    }
+   },
+   "Fanatics Sportsbook": {
+    "moneyline": {
+     "line": null,
+     "away": 100,
+     "home": -120
+    },
+    "spread": {
+     "line": 1.5,
+     "away": -110,
+     "home": -110
+    },
+    "total": {
+     "line": 223.5,
+     "away": -110,
+     "home": -110
+    }
+   },
+   "BetRivers": {
+    "moneyline": {
+     "line": null,
+     "away": -107,
+     "home": -114
+    },
+    "spread": {
+     "line": 1.5,
+     "away": -122,
+     "home": 100
+    },
+    "total": {
+     "line": 222.5,
+     "away": -113,
+     "home": -110
+    }
+   },
+   "Caesars Odds": {
+    "moneyline": {
+     "line": null,
+     "away": 100,
+     "home": -120
+    },
+    "spread": {
+     "line": -1.5,
+     "away": 105,
+     "home": -135
+    },
+    "total": {
+     "line": 223.0,
+     "away": -110,
+     "home": -110
+    }
+   },
+   "theScore Bet": {
+    "moneyline": {
+     "line": null,
+     "away": 105,
+     "home": -125
+    },
+    "spread": {
+     "line": 1.5,
+     "away": -110,
+     "home": -110
+    },
+    "total": {
+     "line": 223.5,
+     "away": -115,
+     "home": -105
+    }
+   },
+   "Hard Rock Bet": {
+    "moneyline": {
+     "line": null,
+     "away": -105,
+     "home": -115
+    },
+    "spread": {
+     "line": 1.5,
+     "away": -115,
+     "home": -105
+    },
+    "total": {
+     "line": 223.5,
+     "away": -110,
+     "home": -110
+    }
+   }
+  },
+  "open": {
+   "away_ml": -134,
+   "home_ml": 119,
+   "away_spread": -2.5,
+   "home_spread": 2.5,
+   "total": 224.5
+  },
+  "away": "LAL",
+  "home": "OKC",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "WESTERN CONFERENCE",
+  "home_conf": "WESTERN CONFERENCE",
+  "status": "pre",
+  "tip_et": "2026-12-06T19:00:00-05:00"
+ },
+ "396498": {
+  "game_id": "396498",
+  "books": {
+   "BetMGM": {
+    "moneyline": {
+     "line": null,
+     "away": 280,
+     "home": -350
+    },
+    "spread": {
+     "line": 8.5,
+     "away": -108,
+     "home": -112
+    },
+    "total": {
+     "line": 217.5,
+     "away": -105,
+     "home": -112
+    }
+   },
+   "bet365": {
+    "moneyline": {
+     "line": null,
+     "away": 300,
+     "home": -380
+    },
+    "spread": {
+     "line": 8.5,
+     "away": -109,
+     "home": -111
+    },
+    "total": {
+     "line": 216.5,
+     "away": -114,
+     "home": -106
+    }
+   },
+   "DraftKings": {
+    "moneyline": {
+     "line": null,
+     "away": 286,
+     "home": -358
+    },
+    "spread": {
+     "line": 8.5,
+     "away": -108,
+     "home": -112
+    },
+    "total": {
+     "line": 217.5,
+     "away": -107,
+     "home": -113
+    }
+   },
+   "FanDuel": {
+    "moneyline": {
+     "line": null,
+     "away": 295,
+     "home": -370
+    },
+    "spread": {
+     "line": 8.5,
+     "away": -110,
+     "home": -110
+    },
+    "total": {
+     "line": 216.5,
+     "away": -108,
+     "home": -112
+    }
+   },
+   "Fanatics Sportsbook": {
+    "moneyline": {
+     "line": null,
+     "away": 290,
+     "home": -375
+    },
+    "spread": {
+     "line": 8.5,
+     "away": -105,
+     "home": -115
+    }
+   },
+   "BetRivers": {
+    "moneyline": {
+     "line": null,
+     "away": 300,
+     "home": -400
+    },
+    "spread": {
+     "line": 9.5,
+     "away": -112,
+     "home": -110
+    },
+    "total": {
+     "line": 216.5,
+     "away": -110,
+     "home": -112
+    }
+   },
+   "Caesars Odds": {
+    "moneyline": {
+     "line": null,
+     "away": 278,
+     "home": -355
+    },
+    "spread": {
+     "line": 7.5,
+     "away": 110,
+     "home": -140
+    },
+    "total": {
+     "line": 217.0,
+     "away": -115,
+     "home": -105
+    }
+   },
+   "theScore Bet": {
+    "moneyline": {
+     "line": null,
+     "away": 280,
+     "home": -360
+    },
+    "spread": {
+     "line": 8.5,
+     "away": -110,
+     "home": -110
+    },
+    "total": {
+     "line": 217.5,
+     "away": -105,
+     "home": -115
+    }
+   },
+   "Hard Rock Bet": {
+    "moneyline": {
+     "line": null,
+     "away": 275,
+     "home": -350
+    },
+    "spread": {
+     "line": 8.5,
+     "away": -105,
+     "home": -115
+    },
+    "total": {
+     "line": 216.5,
+     "away": -110,
+     "home": -110
+    }
+   }
+  },
+  "open": {
+   "away_ml": 256,
+   "home_ml": -309,
+   "away_spread": 7.5,
+   "home_spread": -7.5,
+   "total": 219.0
+  },
+  "away": "LAC",
+  "home": "MIN",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "WESTERN CONFERENCE",
+  "home_conf": "WESTERN CONFERENCE",
+  "status": "pre",
+  "tip_et": "2026-12-06T19:00:00-05:00"
+ },
+ "396499": {
+  "game_id": "396499",
+  "books": {
+   "BetMGM": {
+    "moneyline": {
+     "line": null,
+     "away": 675,
+     "home": -1000
+    },
+    "spread": {
+     "line": 14.5,
+     "away": -110,
+     "home": -108
+    },
+    "total": {
+     "line": 230.5,
+     "away": -108,
+     "home": -112
+    }
+   },
+   "bet365": {
+    "moneyline": {
+     "line": null,
+     "away": 625,
+     "home": -950
+    },
+    "spread": {
+     "line": 14.5,
+     "away": -114,
+     "home": -106
+    },
+    "total": {
+     "line": 230.5,
+     "away": -109,
+     "home": -111
+    }
+   },
+   "DraftKings": {
+    "moneyline": {
+     "line": null,
+     "away": 600,
+     "home": -890
+    },
+    "spread": {
+     "line": 14.5,
+     "away": -113,
+     "home": -107
+    },
+    "total": {
+     "line": 230.5,
+     "away": -108,
+     "home": -112
+    }
+   },
+   "FanDuel": {
+    "moneyline": {
+     "line": null,
+     "away": 610,
+     "home": -900
+    },
+    "spread": {
+     "line": 13.5,
+     "away": -104,
+     "home": -118
+    },
+    "total": {
+     "line": 229.5,
+     "away": -115,
+     "home": -105
+    }
+   },
+   "Fanatics Sportsbook": {
+    "moneyline": {
+     "line": null,
+     "away": 600,
+     "home": -900
+    },
+    "spread": {
+     "line": 14.5,
+     "away": -115,
+     "home": -105
+    },
+    "total": {
+     "line": 230.5,
+     "away": -110,
+     "home": -110
+    }
+   },
+   "BetRivers": {
+    "moneyline": {
+     "line": null,
+     "away": 550,
+     "home": -833
+    },
+    "spread": {
+     "line": 14.5,
+     "away": -105,
+     "home": -118
+    },
+    "total": {
+     "line": 230.5,
+     "away": -114,
+     "home": -108
+    }
+   },
+   "Caesars Odds": {
+    "moneyline": {
+     "line": null,
+     "away": 600,
+     "home": -901
+    },
+    "spread": {
+     "line": 14.5,
+     "away": -110,
+     "home": -110
+    },
+    "total": {
+     "line": 230.5,
+     "away": -110,
+     "home": -110
+    }
+   },
+   "theScore Bet": {
+    "moneyline": {
+     "line": null,
+     "away": 600,
+     "home": -1000
+    },
+    "spread": {
+     "line": 14.5,
+     "away": -115,
+     "home": -105
+    },
+    "total": {
+     "line": 230.5,
+     "away": -110,
+     "home": -110
+    }
+   },
+   "Hard Rock Bet": {
+    "moneyline": {
+     "line": null,
+     "away": 600,
+     "home": -950
+    },
+    "spread": {
+     "line": 14.5,
+     "away": -115,
+     "home": -105
+    },
+    "total": {
+     "line": 229.5,
+     "away": -115,
+     "home": -105
+    }
+   }
+  },
+  "open": {
+   "away_ml": 660,
+   "home_ml": -971,
+   "away_spread": 13.5,
+   "home_spread": -13.5,
+   "total": 229.5
+  },
+  "away": "SAC",
+  "home": "DEN",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "WESTERN CONFERENCE",
+  "home_conf": "WESTERN CONFERENCE",
+  "status": "pre",
+  "tip_et": "2026-12-06T21:00:00-05:00"
+ },
+ "396689": {
+  "game_id": "396689",
+  "books": {
+   "BetMGM": {
+    "moneyline": {
+     "line": null,
+     "away": -155,
+     "home": 130
+    },
+    "spread": {
+     "line": -3.5,
+     "away": -105,
+     "home": -112
+    },
+    "total": {
+     "line": 213.5,
+     "away": -110,
+     "home": -108
+    }
+   },
+   "bet365": {
+    "moneyline": {
+     "line": null,
+     "away": -153,
+     "home": 128
+    },
+    "spread": {
+     "line": -3.5,
+     "away": -108,
+     "home": -112
+    },
+    "total": {
+     "line": 213.5,
+     "away": -110,
+     "home": -110
+    }
+   },
+   "DraftKings": {
+    "moneyline": {
+     "line": null,
+     "away": -147,
+     "home": 124
+    },
+    "spread": {
+     "line": -3.5,
+     "away": -105,
+     "home": -115
+    },
+    "total": {
+     "line": 213.5,
+     "away": -110,
+     "home": -110
+    }
+   },
+   "FanDuel": {
+    "moneyline": {
+     "line": null,
+     "away": -158,
+     "home": 134
+    },
+    "spread": {
+     "line": -3.5,
+     "away": -110,
+     "home": -110
+    },
+    "total": {
+     "line": 213.5,
+     "away": -110,
+     "home": -110
+    }
+   },
+   "BetRivers": {
+    "moneyline": {
+     "line": null,
+     "away": -165,
+     "home": 133
+    },
+    "spread": {
+     "line": -3.5,
+     "away": -110,
+     "home": -113
+    },
+    "total": {
+     "line": 212.5,
+     "away": -117,
+     "home": -107
+    }
+   },
+   "theScore Bet": {
+    "moneyline": {
+     "line": null,
+     "away": -145,
+     "home": 125
+    },
+    "spread": {
+     "line": -3.5,
+     "away": -105,
+     "home": -115
+    },
+    "total": {
+     "line": 213.5,
+     "away": -115,
+     "home": -105
+    }
+   },
+   "Hard Rock Bet": {
+    "moneyline": {
+     "line": null,
+     "away": -155,
+     "home": 125
+    },
+    "spread": {
+     "line": -3.5,
+     "away": -105,
+     "home": -115
+    },
+    "total": {
+     "line": 213.5,
+     "away": -110,
+     "home": -110
+    }
+   }
+  },
+  "open": {},
+  "away": "BOS",
+  "home": "ATL",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "EASTERN CONFERENCE",
+  "home_conf": "EASTERN CONFERENCE",
+  "status": "pre",
+  "tip_et": "2026-12-08T19:00:00-05:00"
+ },
+ "396690": {
+  "game_id": "396690",
+  "books": {
+   "BetMGM": {
+    "moneyline": {
+     "line": null,
+     "away": -285,
+     "home": 230
+    },
+    "spread": {
+     "line": -7.5,
+     "away": 100,
+     "home": -118
+    },
+    "total": {
+     "line": 220.5,
+     "away": -108,
+     "home": -112
+    }
+   },
+   "bet365": {
+    "moneyline": {
+     "line": null,
+     "away": -300,
+     "home": 240
+    },
+    "spread": {
+     "line": -7.5,
+     "away": -110,
+     "home": -110
+    },
+    "total": {
+     "line": 219.5,
+     "away": -110,
+     "home": -110
+    }
+   },
+   "DraftKings": {
+    "moneyline": {
+     "line": null,
+     "away": -287,
+     "home": 234
+    },
+    "spread": {
+     "line": -6.5,
+     "away": -114,
+     "home": -106
+    },
+    "total": {
+     "line": 220.5,
+     "away": -110,
+     "home": -110
+    }
+   },
+   "FanDuel": {
+    "moneyline": {
+     "line": null,
+     "away": -310,
+     "home": 250
+    },
+    "spread": {
+     "line": -7.5,
+     "away": -110,
+     "home": -110
+    },
+    "total": {
+     "line": 219.5,
+     "away": -110,
+     "home": -110
+    }
+   },
+   "BetRivers": {
+    "moneyline": {
+     "line": null,
+     "away": -286,
+     "home": 220
+    },
+    "spread": {
+     "line": -7.5,
+     "away": -110,
+     "home": -112
+    },
+    "total": {
+     "line": 216.5,
+     "away": -143,
+     "home": 116
+    }
+   },
+   "Caesars Odds": {
+    "moneyline": {
+     "line": null,
+     "away": -305,
+     "home": 240
+    },
+    "spread": {
+     "line": -7.0,
+     "away": -115,
+     "home": -105
+    },
+    "total": {
+     "line": 220.5,
+     "away": -110,
+     "home": -110
+    }
+   },
+   "theScore Bet": {
+    "moneyline": {
+     "line": null,
+     "away": -280,
+     "home": 230
+    },
+    "spread": {
+     "line": -7.5,
+     "away": -110,
+     "home": -110
+    },
+    "total": {
+     "line": 219.5,
+     "away": -110,
+     "home": -110
+    }
+   },
+   "Hard Rock Bet": {
+    "moneyline": {
+     "line": null,
+     "away": -300,
+     "home": 240
+    },
+    "spread": {
+     "line": -7.5,
+     "away": -110,
+     "home": -110
+    },
+    "total": {
+     "line": 219.5,
+     "away": -110,
+     "home": -110
+    }
+   }
+  },
+  "open": {},
+  "away": "SA",
+  "home": "MEM",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "WESTERN CONFERENCE",
+  "home_conf": "WESTERN CONFERENCE",
+  "status": "pre",
+  "tip_et": "2026-12-08T21:30:00-05:00"
+ }
+}
