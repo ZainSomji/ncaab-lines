@@ -111,7 +111,12 @@ jobs:
         run: |
           wait=$(( 570 - ($(date +%s) - START) ))
           if [ "$wait" -gt 0 ]; then sleep "$wait"; fi
-          gh api -X POST "repos/${{ github.repository }}/actions/workflows/track.yml/dispatches" -f ref=main
+          # GitHub's API sometimes errors once ("unexpected end of JSON input", 2026-12-10), which broke the chain for 14 h
+          for i in 1 2 3 4 5; do
+            gh api -X POST "repos/${{ github.repository }}/actions/workflows/track.yml/dispatches" -f ref=main && exit 0
+            sleep 15
+          done
+          exit 1
 
       - name: Fail if the update failed
         if: steps.run.outcome == 'failure'
