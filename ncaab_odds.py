@@ -417,6 +417,35 @@ def _diff(a, b):
     return round(a - b, 1) if a is not None and b is not None else None
 
 
+# A full-game total outside these bounds is a bad Covers quote, not a real line (2026-12-13 one
+# book posted MIN-UTA at +2.5 / 134.5 for 7 hours, which became the game's "opening" line).
+TOTAL_RANGE = {"ncaab": (100, 200), "nba": (180, 280)}
+
+
+def _bad_total(t) -> bool:
+    lo, hi = TOTAL_RANGE.get(LEAGUE, (0, 1000))
+    return t is not None and not lo <= t <= hi
+
+
+def clean_bad_totals() -> str | None:
+    """One-time repair: drop saved snapshots whose total is impossible for the league, then
+    recalculate opening lines from what's left."""
+    con = db()
+    con.execute("CREATE TABLE IF NOT EXISTS migrations (name TEXT PRIMARY KEY, done_at TEXT)")
+    if con.execute("SELECT 1 FROM migrations WHERE name='bad_totals_v1'").fetchone():
+        con.close()
+        return None
+    lo, hi = TOTAL_RANGE.get(LEAGUE, (0, 1000))
+    n = con.execute("DELETE FROM line_history WHERE total IS NOT NULL AND total NOT BETWEEN ? AND ?",
+                    (lo, hi)).rowcount
+    con.execute("INSERT INTO migrations VALUES ('bad_totals_v1', ?)",
+                (datetime.now(ET).isoformat(timespec="seconds"),))
+    con.commit()
+    con.close()
+    rebuild_opens()
+    return f"Removed {n} snapshot rows with impossible totals; opening lines recalculated." if n else None
+
+
 def first_line(con, game_id):
     """Opening line = the first line the tracker saved for this game (Covers' own
     'opening' column is unreliable). Each part uses its first non-empty value."""
@@ -634,6 +663,9 @@ def record(games: dict[str, dict], sharp: list[str]) -> tuple[int, int]:
         c = closing_from_board(g, sharp)
         if not c.get("close_source"):
             continue  # no odds posted yet
+        if _bad_total(c.get("close_total")):
+            log(f"[warn] {g['away']}@{g['home']}: ignored impossible total {c['close_total']}")
+            continue  # junk quote: keep the last good line (and don't let it become the opener)
         old_src = con.execute("SELECT close_source FROM games WHERE game_id=?",
                               (g["game_id"],)).fetchone()
         sharp_l = {b.lower() for b in sharp}

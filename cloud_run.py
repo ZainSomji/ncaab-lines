@@ -9,7 +9,7 @@ import ncaab_odds as n
 HERE = Path(__file__).parent
 ok = True
 try:
-    for fix in (n.clean_bad_history, n.clean_kalshi_history, n.fix_slate_dates):
+    for fix in (n.clean_bad_history, n.clean_kalshi_history, n.fix_slate_dates, n.clean_bad_totals):
         msg = fix()
         if msg:
             n.log(msg)
@@ -41,7 +41,7 @@ except Exception as e:  # noqa: BLE001
     n.log(f"[warn] NCAAB export failed: {e}")
 try:
     n.use_league("nba")
-    for fix in (n.clean_bad_history, n.clean_kalshi_history, n.fix_slate_dates):
+    for fix in (n.clean_bad_history, n.clean_kalshi_history, n.fix_slate_dates, n.clean_bad_totals):
         msg = fix()
         if msg:
             n.log("NBA: " + msg)
