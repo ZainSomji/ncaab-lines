@@ -909,6 +909,11 @@ def snapshot(sharp: list[str], use_browser: bool) -> None:
         side_file("last_board_sample.html").write_text(html[k:k + 6000], encoding="utf-8")
     except Exception:
         pass
+    if games and not any(g["books"] for g in games.values()):
+        # Covers picks the books by the visitor's location; some GitHub runners get a page
+        # with only prediction markets. The workflow queues the next run sooner on this flag.
+        log("[warn] Covers sent the board without sportsbooks (runner location); next run comes sooner")
+        Path(__file__).with_name("no_books").touch()
     up, cl = record(games, sharp)
     ms = getattr(record, "missed", 0)
     ts = datetime.now(ET).strftime("%H:%M:%S ET")
