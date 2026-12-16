@@ -109,7 +109,9 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          wait=$(( 570 - ($(date +%s) - START) ))
+          # Covers gave this runner a page without sportsbooks (it goes by location): try another runner now
+          if [ -f no_books ]; then gap=60; else gap=570; fi
+          wait=$(( gap - ($(date +%s) - START) ))
           if [ "$wait" -gt 0 ]; then sleep "$wait"; fi
           # GitHub's API sometimes errors once ("unexpected end of JSON input", 2026-12-10), which broke the chain for 14 h
           for i in 1 2 3 4 5; do
