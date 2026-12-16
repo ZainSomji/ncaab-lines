@@ -619,6 +619,22 @@ def rebuild_opens() -> int:
     return n
 
 
+RESCHEDULE_HOURS = 6
+
+
+def _rescheduled(prev, g: dict, now: datetime) -> bool:
+    """Covers moved a not-yet-final game's tip by 6+ hours (postponed / moved).
+    A game we locked as 'started' only counts after 6 AM ET: before that Covers can still
+    label last night's games "Today", which reads as +24 h but isn't a reschedule."""
+    status, old_tip = prev[0], prev[1]
+    if g["status"] != "pre" or not g.get("tip_et") or status not in ("pre", "started"):
+        return False
+    if status == "started" and now.hour < SLATE_CUTOFF_HOUR:
+        return False
+    new = datetime.fromisoformat(g["tip_et"])
+    return new > now and abs(new - datetime.fromisoformat(old_tip)) >= timedelta(hours=RESCHEDULE_HOURS)
+
+
 def record(games: dict[str, dict], sharp: list[str]) -> tuple[int, int]:
     con = db()
     now = datetime.now(ET).isoformat(timespec="seconds")
@@ -627,6 +643,11 @@ def record(games: dict[str, dict], sharp: list[str]) -> tuple[int, int]:
     for g in games.values():
         prev = con.execute("SELECT status, tip_et, game_date FROM games WHERE game_id=?",
                            (g["game_id"],)).fetchone()
+        if prev and prev[1] and _rescheduled(prev, g, now_dt):
+            log(f"{g['away']}@{g['home']}: rescheduled {prev[1]} -> {g['tip_et']}")
+            con.execute("UPDATE games SET status='pre', closed_at=NULL, tip_et=?, game_date=? "
+                        "WHERE game_id=?", (g["tip_et"], slate_date(g["tip_et"]), g["game_id"]))
+            prev = ('pre', g["tip_et"], slate_date(g["tip_et"]))
         if prev and prev[1]:
             # Keep the date/tip time saved when the game was first seen: after midnight
             # Covers still labels last night's games "Today", which would read as tonight.
