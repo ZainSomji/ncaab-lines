@@ -1,0 +1,435 @@
+2026-12-18 16:47:19 Removed 0 bad snapshot rows (0 bad page loads); repaired the closing line of 0 games.
+2026-12-18 16:47:19 Kalshi cleanup: removed 0 snapshot rows from 0 Kalshi page loads; repaired 0 games.
+2026-12-18 16:47:23 [16:47:23 ET] 114 games on board | 108 pre-game lines updated | 0 newly closed | 1 added already live (missed close)
+2026-12-18 16:47:37 [info] ESPN scores: couldn't match 27 game(s): MIZZ @ IND, GC @ FLA, BING @ NIAG, NHC @ STON, CAMP @ ECU, DAV @ DRKE, FDU @ L-MD, GAST @ PITT, LMC @ SPC, SDST @ EKY, SIUE @ VALP, UNCO @ COFC
+2026-12-18 16:48:24 NBA: Removed 0 bad snapshot rows (0 bad page loads); repaired the closing line of 0 games.
+2026-12-18 16:48:24 NBA: Kalshi cleanup: removed 0 snapshot rows from 0 Kalshi page loads; repaired 0 games.
+2026-12-18 16:48:26 [16:48:26 ET] NBA: 12 games on board | 12 pre-game lines updated | 0 newly closed
+2026-12-18 16:52:05 [16:52:05 ET] 114 games on board | 108 pre-game lines updated | 0 newly closed
+2026-12-18 16:52:56 [16:52:56 ET] NBA: 12 games on board | 12 pre-game lines updated | 0 newly closed
+2026-12-18 17:01:51 [17:01:51 ET] 114 games on board | 107 pre-game lines updated | 1 newly closed
+2026-12-18 17:01:58 [17:01:58 ET] NBA: 12 games on board | 12 pre-game lines updated | 0 newly closed
+2026-12-18 17:11:36 [17:11:36 ET] 114 games on board | 107 pre-game lines updated | 0 newly closed
+2026-12-18 17:11:39 [17:11:39 ET] NBA: 12 games on board | 12 pre-game lines updated | 0 newly closed
+2026-12-18 17:21:21 [17:21:21 ET] 114 games on board | 107 pre-game lines updated | 0 newly closed
+2026-12-18 17:21:25 [17:21:25 ET] NBA: 12 games on board | 12 pre-game lines updated | 0 newly closed
+2026-12-18 17:31:10 [17:31:10 ET] 114 games on board | 106 pre-game lines updated | 1 newly closed
+2026-12-18 17:31:13 [17:31:13 ET] NBA: 12 games on board | 12 pre-game lines updated | 0 newly closed
+2026-12-18 17:40:55 [17:40:55 ET] 114 games on board | 106 pre-game lines updated | 0 newly closed
+2026-12-18 17:40:58 [17:40:58 ET] NBA: 12 games on board | 12 pre-game lines updated | 0 newly closed
+2026-12-18 17:50:39 [17:50:39 ET] 114 games on board | 105 pre-game lines updated | 0 newly closed
+2026-12-18 17:50:42 [17:50:42 ET] NBA: 12 games on board | 12 pre-game lines updated | 0 newly closed
+2026-12-18 18:00:29 [18:00:29 ET] 114 games on board | 104 pre-game lines updated | 1 newly closed
+2026-12-18 18:00:33 [18:00:33 ET] NBA: 12 games on board | 12 pre-game lines updated | 0 newly closed
+2026-12-18 18:10:13 [18:10:13 ET] 114 games on board | 103 pre-game lines updated | 0 newly closed
+2026-12-18 18:10:17 [18:10:17 ET] NBA: 12 games on board | 12 pre-game lines updated | 0 newly closed
+2026-12-18 18:20:21 [warn] ignored 211 impossible quotes (e.g. OG moneyline 40/65)
+2026-12-18 18:20:21 [18:20:21 ET] 148 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-18 18:20:24 [warn] ignored 50 impossible quotes (e.g. OG moneyline 77/27)
+2026-12-18 18:20:24 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-18 18:20:24 [18:20:24 ET] NBA: 26 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-18 18:21:36 [18:21:36 ET] 114 games on board | 102 pre-game lines updated | 0 newly closed
+2026-12-18 18:21:39 [18:21:39 ET] NBA: 12 games on board | 12 pre-game lines updated | 0 newly closed
+2026-12-18 18:31:33 [warn] ignored 209 impossible quotes (e.g. OG moneyline 40/65)
+2026-12-18 18:31:33 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-18 18:31:33 [18:31:33 ET] 148 games on board | 0 pre-game lines updated | 2 newly closed
+2026-12-18 18:31:36 [warn] ignored 50 impossible quotes (e.g. OG moneyline 77/27)
+2026-12-18 18:31:36 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-18 18:31:36 [18:31:36 ET] NBA: 26 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-18 18:32:47 [warn] ignored 209 impossible quotes (e.g. OG moneyline 40/65)
+2026-12-18 18:32:47 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-18 18:32:47 [18:32:47 ET] 148 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-18 18:32:50 [warn] ignored 50 impossible quotes (e.g. OG moneyline 77/27)
+2026-12-18 18:32:50 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-18 18:32:50 [18:32:50 ET] NBA: 26 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-18 18:34:24 [warn] ignored 209 impossible quotes (e.g. OG moneyline 40/65)
+2026-12-18 18:34:24 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-18 18:34:24 [18:34:24 ET] 148 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-18 18:34:27 [warn] ignored 50 impossible quotes (e.g. OG moneyline 77/27)
+2026-12-18 18:34:27 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-18 18:34:27 [18:34:27 ET] NBA: 26 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-18 18:35:39 [warn] ignored 208 impossible quotes (e.g. OG moneyline 32/73)
+2026-12-18 18:35:39 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-18 18:35:39 [18:35:39 ET] 148 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-18 18:35:41 [warn] ignored 50 impossible quotes (e.g. OG moneyline 77/27)
+2026-12-18 18:35:41 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-18 18:35:41 [18:35:41 ET] NBA: 26 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-18 18:36:54 [18:36:54 ET] 114 games on board | 100 pre-game lines updated | 0 newly closed
+2026-12-18 18:36:57 [18:36:57 ET] NBA: 12 games on board | 12 pre-game lines updated | 0 newly closed
+2026-12-18 18:46:37 [18:46:37 ET] 114 games on board | 101 pre-game lines updated | 0 newly closed
+2026-12-18 18:46:41 [18:46:41 ET] NBA: 12 games on board | 12 pre-game lines updated | 0 newly closed
+2026-12-18 18:56:43 [warn] ignored 209 impossible quotes (e.g. OG moneyline 32/73)
+2026-12-18 18:56:43 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-18 18:56:43 [18:56:43 ET] 148 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-18 18:56:46 [warn] ignored 50 impossible quotes (e.g. OG moneyline 77/27)
+2026-12-18 18:56:46 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-18 18:56:46 [18:56:46 ET] NBA: 26 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-18 18:57:58 [18:57:58 ET] 114 games on board | 100 pre-game lines updated | 0 newly closed
+2026-12-18 18:58:02 [18:58:02 ET] NBA: 12 games on board | 12 pre-game lines updated | 0 newly closed
+2026-12-18 19:07:41 [warn] ignored 212 impossible quotes (e.g. OG moneyline 63/42)
+2026-12-18 19:07:41 [19:07:41 ET] 148 games on board | 0 pre-game lines updated | 9 newly closed
+2026-12-18 19:07:45 [warn] ignored 50 impossible quotes (e.g. OG moneyline 77/27)
+2026-12-18 19:07:45 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-18 19:07:45 [19:07:45 ET] NBA: 26 games on board | 0 pre-game lines updated | 3 newly closed
+2026-12-18 19:08:58 [19:08:58 ET] 114 games on board | 91 pre-game lines updated | 0 newly closed
+2026-12-18 19:09:00 [19:09:00 ET] NBA: 12 games on board | 9 pre-game lines updated | 0 newly closed
+2026-12-18 19:18:43 [19:18:43 ET] 114 games on board | 93 pre-game lines updated | 0 newly closed
+2026-12-18 19:18:48 [19:18:48 ET] NBA: 12 games on board | 9 pre-game lines updated | 0 newly closed
+2026-12-18 19:28:37 [19:28:37 ET] 115 games on board | 95 pre-game lines updated | 0 newly closed
+2026-12-18 19:28:41 [19:28:41 ET] NBA: 12 games on board | 9 pre-game lines updated | 0 newly closed
+2026-12-18 19:38:22 [19:38:22 ET] 115 games on board | 93 pre-game lines updated | 2 newly closed
+2026-12-18 19:38:31 [19:38:31 ET] NBA: 12 games on board | 6 pre-game lines updated | 3 newly closed
+2026-12-18 19:48:09 [19:48:09 ET] 115 games on board | 93 pre-game lines updated | 0 newly closed
+2026-12-18 19:48:12 [19:48:12 ET] NBA: 12 games on board | 6 pre-game lines updated | 0 newly closed
+2026-12-18 19:57:50 [19:57:50 ET] 115 games on board | 95 pre-game lines updated | 0 newly closed
+2026-12-18 19:57:55 [19:57:55 ET] NBA: 12 games on board | 6 pre-game lines updated | 0 newly closed
+2026-12-18 20:07:40 [20:07:40 ET] 115 games on board | 91 pre-game lines updated | 5 newly closed
+2026-12-18 20:07:44 [20:07:44 ET] NBA: 12 games on board | 0 pre-game lines updated | 6 newly closed
+2026-12-18 20:17:26 [20:17:26 ET] 115 games on board | 91 pre-game lines updated | 0 newly closed
+2026-12-18 20:17:29 [20:17:29 ET] NBA: 13 games on board | 1 pre-game lines updated | 0 newly closed
+2026-12-18 20:27:08 [20:27:08 ET] 115 games on board | 91 pre-game lines updated | 0 newly closed
+2026-12-18 20:27:11 [20:27:11 ET] NBA: 13 games on board | 1 pre-game lines updated | 0 newly closed
+2026-12-18 20:36:55 [20:36:55 ET] 115 games on board | 90 pre-game lines updated | 1 newly closed
+2026-12-18 20:36:58 [20:36:58 ET] NBA: 13 games on board | 1 pre-game lines updated | 0 newly closed
+2026-12-18 20:46:40 [20:46:40 ET] 115 games on board | 90 pre-game lines updated | 0 newly closed
+2026-12-18 20:46:44 [20:46:44 ET] NBA: 13 games on board | 1 pre-game lines updated | 0 newly closed
+2026-12-18 20:56:24 [20:56:24 ET] 115 games on board | 90 pre-game lines updated | 0 newly closed
+2026-12-18 20:56:27 [20:56:27 ET] NBA: 14 games on board | 2 pre-game lines updated | 0 newly closed
+2026-12-18 21:06:10 [warn] ignored 275 impossible quotes (e.g. OG moneyline 17/88)
+2026-12-18 21:06:10 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-18 21:06:10 [21:06:10 ET] 148 games on board | 0 pre-game lines updated | 2 newly closed
+2026-12-18 21:06:14 [warn] ignored 52 impossible quotes (e.g. OG moneyline 60/45)
+2026-12-18 21:06:14 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-18 21:06:14 [21:06:14 ET] NBA: 26 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-18 21:07:24 [21:07:24 ET] 115 games on board | 88 pre-game lines updated | 0 newly closed
+2026-12-18 21:07:27 [21:07:27 ET] NBA: 14 games on board | 2 pre-game lines updated | 0 newly closed
+2026-12-18 21:17:22 [warn] ignored 214 impossible quotes (e.g. OG moneyline 17/88)
+2026-12-18 21:17:22 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-18 21:17:22 [21:17:22 ET] 148 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-18 21:17:26 [warn] ignored 52 impossible quotes (e.g. OG moneyline 60/45)
+2026-12-18 21:17:26 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-18 21:17:26 [21:17:26 ET] NBA: 26 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-18 21:18:50 [21:18:50 ET] 115 games on board | 88 pre-game lines updated | 0 newly closed
+2026-12-18 21:18:53 [21:18:53 ET] NBA: 14 games on board | 2 pre-game lines updated | 0 newly closed
+2026-12-18 21:28:36 [21:28:36 ET] 115 games on board | 88 pre-game lines updated | 0 newly closed
+2026-12-18 21:28:40 [21:28:40 ET] NBA: 14 games on board | 2 pre-game lines updated | 0 newly closed
+2026-12-18 21:38:16 [warn] ignored 322 impossible quotes (e.g. OG moneyline 17/88)
+2026-12-18 21:38:16 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-18 21:38:16 [21:38:16 ET] 148 games on board | 0 pre-game lines updated | 1 newly closed
+2026-12-18 21:38:19 [warn] ignored 52 impossible quotes (e.g. OG moneyline 61/44)
+2026-12-18 21:38:19 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-18 21:38:19 [21:38:19 ET] NBA: 26 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-18 21:39:51 [21:39:51 ET] 115 games on board | 87 pre-game lines updated | 0 newly closed
+2026-12-18 21:39:53 [21:39:53 ET] NBA: 14 games on board | 2 pre-game lines updated | 0 newly closed
+2026-12-18 21:49:34 [21:49:34 ET] 115 games on board | 87 pre-game lines updated | 0 newly closed
+2026-12-18 21:49:38 [21:49:38 ET] NBA: 14 games on board | 2 pre-game lines updated | 0 newly closed
+2026-12-18 21:59:17 [21:59:17 ET] 115 games on board | 87 pre-game lines updated | 0 newly closed
+2026-12-18 21:59:21 [21:59:21 ET] NBA: 14 games on board | 2 pre-game lines updated | 0 newly closed
+2026-12-18 22:09:23 [warn] ignored 336 impossible quotes (e.g. OG moneyline 12/93)
+2026-12-18 22:09:23 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-18 22:09:23 [22:09:23 ET] 148 games on board | 0 pre-game lines updated | 3 newly closed
+2026-12-18 22:09:27 [warn] ignored 54 impossible quotes (e.g. OG moneyline 61/44)
+2026-12-18 22:09:27 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-18 22:09:27 [22:09:27 ET] NBA: 26 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-18 22:10:47 [22:10:47 ET] 115 games on board | 84 pre-game lines updated | 0 newly closed
+2026-12-18 22:10:50 [22:10:50 ET] NBA: 14 games on board | 2 pre-game lines updated | 0 newly closed
+2026-12-18 22:20:41 [warn] ignored 338 impossible quotes (e.g. OG moneyline 12/93)
+2026-12-18 22:20:41 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-18 22:20:41 [22:20:41 ET] 148 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-18 22:20:44 [warn] ignored 54 impossible quotes (e.g. OG moneyline 61/44)
+2026-12-18 22:20:44 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-18 22:20:44 [22:20:44 ET] NBA: 26 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-18 22:21:55 [warn] ignored 339 impossible quotes (e.g. OG moneyline 12/93)
+2026-12-18 22:21:55 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-18 22:21:55 [22:21:55 ET] 148 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-18 22:21:57 [warn] ignored 54 impossible quotes (e.g. OG moneyline 61/44)
+2026-12-18 22:21:57 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-18 22:21:57 [22:21:57 ET] NBA: 26 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-18 22:23:08 [22:23:08 ET] 115 games on board | 84 pre-game lines updated | 0 newly closed
+2026-12-18 22:23:11 [22:23:11 ET] NBA: 14 games on board | 2 pre-game lines updated | 0 newly closed
+2026-12-18 22:33:15 [22:33:15 ET] 115 games on board | 84 pre-game lines updated | 0 newly closed
+2026-12-18 22:33:17 [22:33:17 ET] NBA: 2 games on board | 2 pre-game lines updated | 0 newly closed
+2026-12-18 22:42:56 [22:42:56 ET] 115 games on board | 84 pre-game lines updated | 0 newly closed
+2026-12-18 22:42:59 [22:42:59 ET] NBA: 2 games on board | 2 pre-game lines updated | 0 newly closed
+2026-12-18 22:52:42 [22:52:42 ET] 115 games on board | 84 pre-game lines updated | 0 newly closed
+2026-12-18 22:53:32 [22:53:32 ET] NBA: 2 games on board | 2 pre-game lines updated | 0 newly closed
+2026-12-18 23:02:29 [23:02:29 ET] 115 games on board | 83 pre-game lines updated | 1 newly closed
+2026-12-18 23:03:24 [23:03:24 ET] NBA: 2 games on board | 2 pre-game lines updated | 0 newly closed
+2026-12-18 23:12:11 [23:12:11 ET] 115 games on board | 83 pre-game lines updated | 0 newly closed
+2026-12-18 23:12:17 [23:12:17 ET] NBA: 3 games on board | 3 pre-game lines updated | 0 newly closed
+2026-12-18 23:21:55 [23:21:55 ET] 115 games on board | 81 pre-game lines updated | 0 newly closed
+2026-12-18 23:21:59 [23:21:59 ET] NBA: 4 games on board | 3 pre-game lines updated | 0 newly closed
+2026-12-18 23:31:40 [warn] ignored 348 impossible quotes (e.g. OG moneyline 9/96)
+2026-12-18 23:31:40 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-18 23:31:40 [23:31:40 ET] 148 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-18 23:31:44 [warn] ignored 28 impossible quotes (e.g. OG moneyline 63/42)
+2026-12-18 23:31:44 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-18 23:31:44 [23:31:44 ET] NBA: 24 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-18 23:32:56 [23:32:56 ET] 115 games on board | 83 pre-game lines updated | 0 newly closed
+2026-12-18 23:32:59 [23:32:59 ET] NBA: 4 games on board | 4 pre-game lines updated | 0 newly closed
+2026-12-18 23:42:56 [warn] ignored 348 impossible quotes (e.g. OG moneyline 9/96)
+2026-12-18 23:42:56 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-18 23:42:56 [23:42:56 ET] 148 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-18 23:42:59 [warn] ignored 28 impossible quotes (e.g. OG moneyline 64/41)
+2026-12-18 23:42:59 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-18 23:42:59 [23:42:59 ET] NBA: 24 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-18 23:44:22 [warn] ignored 348 impossible quotes (e.g. OG moneyline 9/96)
+2026-12-18 23:44:22 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-18 23:44:22 [23:44:22 ET] 148 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-18 23:44:24 [warn] ignored 28 impossible quotes (e.g. OG moneyline 64/41)
+2026-12-18 23:44:24 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-18 23:44:24 [23:44:24 ET] NBA: 24 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-18 23:45:39 [warn] ignored 349 impossible quotes (e.g. OG moneyline 9/96)
+2026-12-18 23:45:39 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-18 23:45:39 [23:45:39 ET] 148 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-18 23:45:41 [warn] ignored 28 impossible quotes (e.g. OG moneyline 64/40)
+2026-12-18 23:45:41 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-18 23:45:41 [23:45:41 ET] NBA: 24 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-18 23:46:50 [23:46:50 ET] 115 games on board | 83 pre-game lines updated | 0 newly closed
+2026-12-18 23:46:54 [23:46:54 ET] NBA: 4 games on board | 4 pre-game lines updated | 0 newly closed
+2026-12-18 23:56:37 [23:56:37 ET] 115 games on board | 83 pre-game lines updated | 0 newly closed
+2026-12-18 23:56:40 [23:56:40 ET] NBA: 4 games on board | 4 pre-game lines updated | 0 newly closed
+2026-12-19 00:06:21 [00:06:21 ET] 83 games on board | 83 pre-game lines updated | 0 newly closed
+2026-12-19 00:06:24 [00:06:24 ET] NBA: 4 games on board | 4 pre-game lines updated | 0 newly closed
+2026-12-19 00:16:09 [warn] ignored 257 impossible quotes (e.g. OG moneyline 9/96)
+2026-12-19 00:16:09 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-19 00:16:09 [00:16:09 ET] 162 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-19 00:16:13 [warn] ignored 32 impossible quotes (e.g. OG moneyline 65/40)
+2026-12-19 00:16:13 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-19 00:16:13 [00:16:13 ET] NBA: 24 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-19 00:17:23 [00:17:23 ET] 83 games on board | 83 pre-game lines updated | 0 newly closed
+2026-12-19 00:17:26 [00:17:26 ET] NBA: 4 games on board | 4 pre-game lines updated | 0 newly closed
+2026-12-19 00:27:24 [warn] ignored 258 impossible quotes (e.g. OG moneyline 9/96)
+2026-12-19 00:27:24 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-19 00:27:24 [00:27:24 ET] 162 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-19 00:27:27 [warn] ignored 32 impossible quotes (e.g. OG moneyline 65/40)
+2026-12-19 00:27:27 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-19 00:27:27 [00:27:27 ET] NBA: 24 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-19 00:28:40 [00:28:40 ET] 83 games on board | 83 pre-game lines updated | 0 newly closed
+2026-12-19 00:28:43 [00:28:43 ET] NBA: 4 games on board | 4 pre-game lines updated | 0 newly closed
+2026-12-19 00:38:20 [warn] ignored 260 impossible quotes (e.g. OG moneyline 9/96)
+2026-12-19 00:38:20 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-19 00:38:20 [00:38:20 ET] 162 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-19 00:38:24 [warn] ignored 32 impossible quotes (e.g. OG moneyline 65/39)
+2026-12-19 00:38:24 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-19 00:38:24 [00:38:24 ET] NBA: 24 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-19 00:39:38 [warn] ignored 260 impossible quotes (e.g. OG moneyline 9/96)
+2026-12-19 00:39:38 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-19 00:39:38 [00:39:38 ET] 162 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-19 00:39:41 [warn] ignored 32 impossible quotes (e.g. OG moneyline 65/39)
+2026-12-19 00:39:41 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-19 00:39:41 [00:39:41 ET] NBA: 24 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-19 00:40:56 [warn] ignored 260 impossible quotes (e.g. OG moneyline 9/96)
+2026-12-19 00:40:56 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-19 00:40:56 [00:40:56 ET] 162 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-19 00:40:59 [warn] ignored 32 impossible quotes (e.g. OG moneyline 65/39)
+2026-12-19 00:40:59 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-19 00:40:59 [00:40:59 ET] NBA: 24 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-19 00:42:13 [00:42:13 ET] 83 games on board | 83 pre-game lines updated | 0 newly closed
+2026-12-19 00:42:16 [00:42:16 ET] NBA: 4 games on board | 4 pre-game lines updated | 0 newly closed
+2026-12-19 00:51:59 [00:51:59 ET] 83 games on board | 83 pre-game lines updated | 0 newly closed
+2026-12-19 00:52:01 [00:52:01 ET] NBA: 4 games on board | 4 pre-game lines updated | 0 newly closed
+2026-12-19 01:01:41 [01:01:41 ET] 83 games on board | 83 pre-game lines updated | 0 newly closed
+2026-12-19 01:01:44 [01:01:44 ET] NBA: 4 games on board | 4 pre-game lines updated | 0 newly closed
+2026-12-19 01:11:28 [01:11:28 ET] 83 games on board | 83 pre-game lines updated | 0 newly closed
+2026-12-19 01:11:31 [01:11:31 ET] NBA: 4 games on board | 4 pre-game lines updated | 0 newly closed
+2026-12-19 01:21:12 [01:21:12 ET] 83 games on board | 83 pre-game lines updated | 0 newly closed
+2026-12-19 01:21:16 [01:21:16 ET] NBA: 4 games on board | 4 pre-game lines updated | 0 newly closed
+2026-12-19 01:30:58 [01:30:58 ET] 83 games on board | 81 pre-game lines updated | 0 newly closed
+2026-12-19 01:31:02 [01:31:02 ET] NBA: 4 games on board | 4 pre-game lines updated | 0 newly closed
+2026-12-19 01:40:42 [01:40:42 ET] 83 games on board | 83 pre-game lines updated | 0 newly closed
+2026-12-19 01:40:45 [01:40:45 ET] NBA: 4 games on board | 4 pre-game lines updated | 0 newly closed
+2026-12-19 01:50:27 [01:50:27 ET] 83 games on board | 83 pre-game lines updated | 0 newly closed
+2026-12-19 01:50:30 [01:50:30 ET] NBA: 4 games on board | 4 pre-game lines updated | 0 newly closed
+2026-12-19 02:00:26 [warn] ignored 257 impossible quotes (e.g. OG moneyline 9/96)
+2026-12-19 02:00:26 [02:00:26 ET] 162 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-19 02:00:31 [warn] ignored 32 impossible quotes (e.g. OG moneyline 64/40)
+2026-12-19 02:00:31 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-19 02:00:31 [02:00:31 ET] NBA: 24 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-19 02:01:47 [02:01:47 ET] 83 games on board | 81 pre-game lines updated | 0 newly closed
+2026-12-19 02:01:49 [02:01:49 ET] NBA: 4 games on board | 4 pre-game lines updated | 0 newly closed
+2026-12-19 02:11:31 [warn] ignored 257 impossible quotes (e.g. OG moneyline 9/96)
+2026-12-19 02:11:31 [02:11:31 ET] 162 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-19 02:11:34 [warn] ignored 32 impossible quotes (e.g. OG moneyline 64/40)
+2026-12-19 02:11:34 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-19 02:11:34 [02:11:34 ET] NBA: 24 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-19 02:12:45 [02:12:45 ET] 83 games on board | 83 pre-game lines updated | 0 newly closed
+2026-12-19 02:12:47 [02:12:47 ET] NBA: 4 games on board | 4 pre-game lines updated | 0 newly closed
+2026-12-19 02:22:30 [02:22:30 ET] 83 games on board | 83 pre-game lines updated | 0 newly closed
+2026-12-19 02:22:33 [02:22:33 ET] NBA: 4 games on board | 4 pre-game lines updated | 0 newly closed
+2026-12-19 02:32:18 [warn] ignored 257 impossible quotes (e.g. OG moneyline 9/96)
+2026-12-19 02:32:18 [02:32:18 ET] 162 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-19 02:32:22 [warn] ignored 31 impossible quotes (e.g. OG moneyline 65/40)
+2026-12-19 02:32:22 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-19 02:32:22 [02:32:22 ET] NBA: 24 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-19 02:33:32 [02:33:32 ET] 83 games on board | 83 pre-game lines updated | 0 newly closed
+2026-12-19 02:33:34 [02:33:34 ET] NBA: 4 games on board | 4 pre-game lines updated | 0 newly closed
+2026-12-19 02:43:20 [warn] ignored 260 impossible quotes (e.g. OG moneyline 9/96)
+2026-12-19 02:43:20 [02:43:20 ET] 162 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-19 02:43:23 [warn] ignored 32 impossible quotes (e.g. OG moneyline 65/40)
+2026-12-19 02:43:23 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-19 02:43:23 [02:43:23 ET] NBA: 24 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-19 02:44:55 [warn] ignored 260 impossible quotes (e.g. OG moneyline 9/96)
+2026-12-19 02:44:55 [02:44:55 ET] 162 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-19 02:44:58 [warn] ignored 32 impossible quotes (e.g. OG moneyline 65/40)
+2026-12-19 02:44:58 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-19 02:44:58 [02:44:58 ET] NBA: 24 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-19 02:46:14 [warn] ignored 260 impossible quotes (e.g. OG moneyline 9/96)
+2026-12-19 02:46:14 [02:46:14 ET] 162 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-19 02:46:17 [warn] ignored 32 impossible quotes (e.g. OG moneyline 65/40)
+2026-12-19 02:46:17 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-19 02:46:17 [02:46:17 ET] NBA: 24 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-19 02:47:28 [02:47:28 ET] 83 games on board | 83 pre-game lines updated | 0 newly closed
+2026-12-19 02:47:29 [02:47:29 ET] NBA: 4 games on board | 4 pre-game lines updated | 0 newly closed
+2026-12-19 02:57:17 [warn] ignored 258 impossible quotes (e.g. OG moneyline 9/96)
+2026-12-19 02:57:17 [02:57:17 ET] 162 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-19 02:57:20 [warn] ignored 32 impossible quotes (e.g. OG moneyline 65/40)
+2026-12-19 02:57:20 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-19 02:57:20 [02:57:20 ET] NBA: 24 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-19 02:58:40 [warn] ignored 258 impossible quotes (e.g. OG moneyline 9/96)
+2026-12-19 02:58:40 [02:58:40 ET] 162 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-19 02:58:44 [warn] ignored 32 impossible quotes (e.g. OG moneyline 65/40)
+2026-12-19 02:58:44 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-19 02:58:44 [02:58:44 ET] NBA: 24 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-19 02:59:54 [warn] ignored 260 impossible quotes (e.g. OG moneyline 9/96)
+2026-12-19 02:59:54 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-19 02:59:54 [02:59:54 ET] 162 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-19 02:59:56 [warn] ignored 32 impossible quotes (e.g. OG moneyline 65/40)
+2026-12-19 02:59:56 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-19 02:59:56 [02:59:56 ET] NBA: 24 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-19 03:01:09 [warn] ignored 260 impossible quotes (e.g. OG moneyline 9/96)
+2026-12-19 03:01:09 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-19 03:01:09 [03:01:09 ET] 162 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-19 03:01:11 [warn] ignored 32 impossible quotes (e.g. OG moneyline 65/40)
+2026-12-19 03:01:11 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-19 03:01:11 [03:01:11 ET] NBA: 24 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-19 03:02:43 [warn] ignored 260 impossible quotes (e.g. OG moneyline 9/96)
+2026-12-19 03:02:43 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-19 03:02:43 [03:02:43 ET] 162 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-19 03:02:45 [warn] ignored 32 impossible quotes (e.g. OG moneyline 65/40)
+2026-12-19 03:02:45 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-19 03:02:45 [03:02:45 ET] NBA: 24 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-19 03:03:57 [03:03:57 ET] 83 games on board | 83 pre-game lines updated | 0 newly closed
+2026-12-19 03:04:00 [03:04:00 ET] NBA: 4 games on board | 4 pre-game lines updated | 0 newly closed
+2026-12-19 03:13:51 [03:13:51 ET] 83 games on board | 83 pre-game lines updated | 0 newly closed
+2026-12-19 03:13:54 [03:13:54 ET] NBA: 4 games on board | 4 pre-game lines updated | 0 newly closed
+2026-12-19 03:23:25 [03:23:25 ET] 83 games on board | 83 pre-game lines updated | 0 newly closed
+2026-12-19 03:23:28 [03:23:28 ET] NBA: 4 games on board | 4 pre-game lines updated | 0 newly closed
+2026-12-19 03:33:14 [03:33:14 ET] 83 games on board | 83 pre-game lines updated | 0 newly closed
+2026-12-19 03:33:16 [03:33:16 ET] NBA: 4 games on board | 4 pre-game lines updated | 0 newly closed
+2026-12-19 03:42:59 [03:42:59 ET] 83 games on board | 83 pre-game lines updated | 0 newly closed
+2026-12-19 03:43:02 [03:43:02 ET] NBA: 4 games on board | 4 pre-game lines updated | 0 newly closed
+2026-12-19 03:52:54 [warn] ignored 260 impossible quotes (e.g. OG moneyline 9/96)
+2026-12-19 03:52:54 [03:52:54 ET] 162 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-19 03:52:57 [warn] ignored 32 impossible quotes (e.g. OG moneyline 65/40)
+2026-12-19 03:52:57 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-19 03:52:57 [03:52:57 ET] NBA: 24 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-19 03:54:11 [warn] ignored 260 impossible quotes (e.g. OG moneyline 9/96)
+2026-12-19 03:54:11 [03:54:11 ET] 162 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-19 03:54:13 [warn] ignored 32 impossible quotes (e.g. OG moneyline 65/40)
+2026-12-19 03:54:13 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-19 03:54:13 [03:54:13 ET] NBA: 24 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-19 03:55:28 [03:55:28 ET] 83 games on board | 83 pre-game lines updated | 0 newly closed
+2026-12-19 03:55:30 [03:55:30 ET] NBA: 4 games on board | 4 pre-game lines updated | 0 newly closed
+2026-12-19 04:05:13 [04:05:13 ET] 83 games on board | 83 pre-game lines updated | 0 newly closed
+2026-12-19 04:05:16 [04:05:16 ET] NBA: 4 games on board | 4 pre-game lines updated | 0 newly closed
+2026-12-19 04:14:56 [04:14:56 ET] 83 games on board | 83 pre-game lines updated | 0 newly closed
+2026-12-19 04:14:59 [04:14:59 ET] NBA: 4 games on board | 4 pre-game lines updated | 0 newly closed
+2026-12-19 04:24:41 [04:24:41 ET] 83 games on board | 83 pre-game lines updated | 0 newly closed
+2026-12-19 04:24:44 [04:24:44 ET] NBA: 4 games on board | 4 pre-game lines updated | 0 newly closed
+2026-12-19 04:34:26 [04:34:26 ET] 83 games on board | 83 pre-game lines updated | 0 newly closed
+2026-12-19 04:34:29 [04:34:29 ET] NBA: 4 games on board | 4 pre-game lines updated | 0 newly closed
+2026-12-19 04:44:11 [04:44:11 ET] 83 games on board | 83 pre-game lines updated | 0 newly closed
+2026-12-19 04:44:13 [04:44:13 ET] NBA: 4 games on board | 4 pre-game lines updated | 0 newly closed
+2026-12-19 04:53:56 [04:53:56 ET] 83 games on board | 83 pre-game lines updated | 0 newly closed
+2026-12-19 04:54:40 [04:54:40 ET] NBA: 4 games on board | 4 pre-game lines updated | 0 newly closed
+2026-12-19 05:03:39 [05:03:39 ET] 83 games on board | 83 pre-game lines updated | 0 newly closed
+2026-12-19 05:04:28 [05:04:28 ET] NBA: 4 games on board | 4 pre-game lines updated | 0 newly closed
+2026-12-19 05:13:26 [05:13:26 ET] 83 games on board | 83 pre-game lines updated | 0 newly closed
+2026-12-19 05:13:34 [05:13:34 ET] NBA: 4 games on board | 4 pre-game lines updated | 0 newly closed
+2026-12-19 05:23:09 [05:23:09 ET] 83 games on board | 83 pre-game lines updated | 0 newly closed
+2026-12-19 05:23:11 [05:23:11 ET] NBA: 4 games on board | 4 pre-game lines updated | 0 newly closed
+2026-12-19 05:32:53 [05:32:53 ET] 83 games on board | 83 pre-game lines updated | 0 newly closed
+2026-12-19 05:32:56 [05:32:56 ET] NBA: 4 games on board | 4 pre-game lines updated | 0 newly closed
+2026-12-19 05:42:53 [warn] ignored 260 impossible quotes (e.g. OG moneyline 9/96)
+2026-12-19 05:42:53 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-19 05:42:53 [05:42:53 ET] 162 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-19 05:42:58 [warn] ignored 32 impossible quotes (e.g. OG moneyline 65/40)
+2026-12-19 05:42:58 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-19 05:42:58 [05:42:58 ET] NBA: 24 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-19 05:44:09 [warn] ignored 260 impossible quotes (e.g. OG moneyline 9/96)
+2026-12-19 05:44:09 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-19 05:44:09 [05:44:09 ET] 162 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-19 05:44:12 [warn] ignored 32 impossible quotes (e.g. OG moneyline 65/40)
+2026-12-19 05:44:12 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-19 05:44:12 [05:44:12 ET] NBA: 24 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-19 05:45:19 [05:45:19 ET] 83 games on board | 83 pre-game lines updated | 0 newly closed
+2026-12-19 05:45:21 [05:45:21 ET] NBA: 4 games on board | 4 pre-game lines updated | 0 newly closed
+2026-12-19 05:55:03 [05:55:03 ET] 83 games on board | 83 pre-game lines updated | 0 newly closed
+2026-12-19 05:55:06 [05:55:06 ET] NBA: 4 games on board | 4 pre-game lines updated | 0 newly closed
+2026-12-19 06:04:52 [warn] ignored 257 impossible quotes (e.g. OG moneyline 9/96)
+2026-12-19 06:04:52 [06:04:52 ET] 162 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-19 06:04:54 [info] ESPN scores: couldn't match 1 game(s): NCST @ MISS
+2026-12-19 06:04:58 [warn] ignored 32 impossible quotes (e.g. OG moneyline 65/40)
+2026-12-19 06:04:58 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-19 06:04:58 [06:04:58 ET] NBA: 24 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-19 06:06:08 [warn] ignored 257 impossible quotes (e.g. OG moneyline 9/96)
+2026-12-19 06:06:08 [06:06:08 ET] 162 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-19 06:06:09 [info] ESPN scores: couldn't match 1 game(s): NCST @ MISS
+2026-12-19 06:06:10 [warn] ignored 32 impossible quotes (e.g. OG moneyline 65/40)
+2026-12-19 06:06:10 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-19 06:06:10 [06:06:10 ET] NBA: 24 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-19 06:07:23 [warn] ignored 259 impossible quotes (e.g. OG moneyline 9/96)
+2026-12-19 06:07:23 [06:07:23 ET] 162 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-19 06:07:24 [info] ESPN scores: couldn't match 1 game(s): NCST @ MISS
+2026-12-19 06:07:25 [warn] ignored 32 impossible quotes (e.g. OG moneyline 65/40)
+2026-12-19 06:07:25 [warn] Covers sent the board without sportsbooks (runner location); next run comes sooner
+2026-12-19 06:07:25 [06:07:25 ET] NBA: 24 games on board | 0 pre-game lines updated | 0 newly closed
+2026-12-19 06:08:42 [06:08:42 ET] 83 games on board | 83 pre-game lines updated | 0 newly closed
+2026-12-19 06:08:44 [info] ESPN scores: couldn't match 1 game(s): NCST @ MISS
+2026-12-19 06:08:45 [06:08:45 ET] NBA: 4 games on board | 4 pre-game lines updated | 0 newly closed
+2026-12-19 06:18:26 [06:18:26 ET] 83 games on board | 83 pre-game lines updated | 0 newly closed
+2026-12-19 06:18:28 [info] ESPN scores: couldn't match 1 game(s): NCST @ MISS
+2026-12-19 06:18:28 [06:18:28 ET] NBA: 4 games on board | 4 pre-game lines updated | 0 newly closed
+2026-12-19 06:28:11 [06:28:11 ET] 83 games on board | 83 pre-game lines updated | 0 newly closed
+2026-12-19 06:28:13 [info] ESPN scores: couldn't match 1 game(s): NCST @ MISS
+2026-12-19 06:28:14 [06:28:14 ET] NBA: 4 games on board | 4 pre-game lines updated | 0 newly closed
+2026-12-19 06:37:51 [06:37:51 ET] 83 games on board | 81 pre-game lines updated | 0 newly closed
+2026-12-19 06:37:53 [info] ESPN scores: couldn't match 1 game(s): NCST @ MISS
+2026-12-19 06:37:53 [06:37:53 ET] NBA: 4 games on board | 4 pre-game lines updated | 0 newly closed
+2026-12-19 06:47:36 [06:47:36 ET] 83 games on board | 83 pre-game lines updated | 0 newly closed
+2026-12-19 06:47:38 [info] ESPN scores: couldn't match 1 game(s): NCST @ MISS
+2026-12-19 06:47:38 [06:47:38 ET] NBA: 4 games on board | 4 pre-game lines updated | 0 newly closed
+2026-12-19 06:57:19 [06:57:19 ET] 83 games on board | 83 pre-game lines updated | 0 newly closed
+2026-12-19 06:57:20 [info] ESPN scores: couldn't match 1 game(s): NCST @ MISS
+2026-12-19 06:57:21 [06:57:21 ET] NBA: 4 games on board | 4 pre-game lines updated | 0 newly closed
+2026-12-19 07:07:09 [07:07:09 ET] 83 games on board | 83 pre-game lines updated | 0 newly closed
+2026-12-19 07:07:11 [info] ESPN scores: couldn't match 1 game(s): NCST @ MISS
+2026-12-19 07:07:12 [07:07:12 ET] NBA: 4 games on board | 4 pre-game lines updated | 0 newly closed
+2026-12-19 07:16:55 [07:16:55 ET] 83 games on board | 83 pre-game lines updated | 0 newly closed
+2026-12-19 07:16:57 [info] ESPN scores: couldn't match 1 game(s): NCST @ MISS
+2026-12-19 07:16:58 [07:16:58 ET] NBA: 4 games on board | 4 pre-game lines updated | 0 newly closed
+2026-12-19 07:26:39 [07:26:39 ET] 83 games on board | 83 pre-game lines updated | 0 newly closed
+2026-12-19 07:26:40 [info] ESPN scores: couldn't match 1 game(s): NCST @ MISS
+2026-12-19 07:26:43 [07:26:43 ET] NBA: 4 games on board | 4 pre-game lines updated | 0 newly closed
+2026-12-19 07:36:24 [07:36:24 ET] 83 games on board | 83 pre-game lines updated | 0 newly closed
+2026-12-19 07:36:26 [info] ESPN scores: couldn't match 1 game(s): NCST @ MISS
+2026-12-19 07:36:30 [07:36:30 ET] NBA: 4 games on board | 4 pre-game lines updated | 0 newly closed
+2026-12-19 07:46:03 [07:46:03 ET] 83 games on board | 83 pre-game lines updated | 0 newly closed
+2026-12-19 07:46:05 [info] ESPN scores: couldn't match 1 game(s): NCST @ MISS
+2026-12-19 07:46:05 [07:46:05 ET] NBA: 4 games on board | 4 pre-game lines updated | 0 newly closed
+2026-12-19 07:55:46 [07:55:46 ET] 83 games on board | 83 pre-game lines updated | 0 newly closed
+2026-12-19 07:55:48 [info] ESPN scores: couldn't match 1 game(s): NCST @ MISS
+2026-12-19 07:55:48 [07:55:48 ET] NBA: 4 games on board | 4 pre-game lines updated | 0 newly closed
+2026-12-19 08:05:29 [08:05:29 ET] 83 games on board | 83 pre-game lines updated | 0 newly closed
+2026-12-19 08:05:31 [info] ESPN scores: couldn't match 1 game(s): NCST @ MISS
+2026-12-19 08:05:34 [08:05:34 ET] NBA: 4 games on board | 4 pre-game lines updated | 0 newly closed
+2026-12-19 08:15:16 [08:15:16 ET] 83 games on board | 83 pre-game lines updated | 0 newly closed
+2026-12-19 08:15:17 [info] ESPN scores: couldn't match 1 game(s): NCST @ MISS
+2026-12-19 08:15:18 [08:15:18 ET] NBA: 4 games on board | 4 pre-game lines updated | 0 newly closed
+2026-12-19 08:24:58 [08:24:58 ET] 83 games on board | 83 pre-game lines updated | 0 newly closed
+2026-12-19 08:24:59 [info] ESPN scores: couldn't match 1 game(s): NCST @ MISS
+2026-12-19 08:25:00 [08:25:00 ET] NBA: 4 games on board | 4 pre-game lines updated | 0 newly closed
+2026-12-19 08:34:38 [08:34:38 ET] 83 games on board | 83 pre-game lines updated | 0 newly closed
+2026-12-19 08:34:40 [info] ESPN scores: couldn't match 1 game(s): NCST @ MISS
+2026-12-19 08:34:41 [08:34:41 ET] NBA: 4 games on board | 4 pre-game lines updated | 0 newly closed
