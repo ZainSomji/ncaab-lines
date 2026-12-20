@@ -109,6 +109,15 @@ def _int(v):
         return None
 
 
+def _same_tip(ours, theirs, minutes=90):
+    try:
+        a = datetime.fromisoformat(ours)
+        b = datetime.fromisoformat(str(theirs).replace("Z", "+00:00"))
+        return abs((a - b).total_seconds()) <= minutes * 60
+    except (TypeError, ValueError):
+        return False
+
+
 def update_scores(rows, names, schools, team_key):
     """Read ESPN scoreboards for dates that still need scores and save the matches.
     Returns {game_id: score row}. Never raises: a failed read just keeps what was saved."""
@@ -158,7 +167,11 @@ def update_scores(rows, names, schools, team_key):
                 for flip in (False, True):  # neutral-site games can list the teams either way
                     x, y = (th, ta) if flip else (ta, th)
                     s1, s2 = _side_score(oa, x, known.get(ka)), _side_score(oh, y, known.get(kh))
-                    if min(s1, s2) < 1 or s1 + s2 < 3:
+                    if min(s1, s2) < 1:
+                        continue
+                    # mascots alone (Covers "North Carolina State Wolfpack" @ "Mississippi Rebels" vs ESPN
+                    # "NC State" @ "Ole Miss") only count when ESPN's tip is within 90 minutes of ours
+                    if s1 + s2 < 3 and not _same_tip(g.get("tip_et"), ev.get("date")):
                         continue
                     if s1 + s2 > best_s:
                         best, best_s, tie = (ev, a, h, st, x, y, flip), s1 + s2, False
