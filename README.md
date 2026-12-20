@@ -17,7 +17,7 @@ Each team in the game list also shows its **PPG, pace, free-throw % and defensiv
 games first. theScore and ESPN names are matched through the BPI list; the few that differ are in
 `SCORE_ALIAS` in `ncaab_espn.py`.
 Scores are saved in `ncaab_odds.db` once a game is final; each team's BPI rank (shown next to its name) is re-read every 3 hours. Games ESPN
-couldn't be matched to are listed in `tracker_log.txt` ("couldn't match").
+couldn't be matched to are listed in `tracker_log.txt` ("couldn't match"). Games are matched on names, or on both mascots when ESPN's tip is within 90 minutes of ours (NC State @ Ole Miss, 2026-12-19); self-check: `python test_espn_match.py`. An unmatched game exports with an empty `state`, which the LSB health check reports.
 
 ## NBA and the LSB Live Dashboard
 
