@@ -1,0 +1,247 @@
+{
+ "392596": {
+  "game_id": "392596",
+  "books": {
+   "BetRivers": {
+    "moneyline": {
+     "line": null,
+     "away": -833,
+     "home": 510
+    },
+    "spread": {
+     "line": -10.5,
+     "away": -113,
+     "home": -110
+    },
+    "total": {
+     "line": 140.5,
+     "away": -109,
+     "home": -114
+    }
+   },
+   "Hard Rock Bet": {
+    "moneyline": {
+     "line": null,
+     "away": -750,
+     "home": 500
+    },
+    "spread": {
+     "line": -10.5,
+     "away": -110,
+     "home": -110
+    },
+    "total": {
+     "line": 140.5,
+     "away": -110,
+     "home": -110
+    }
+   },
+   "DraftKings": {
+    "spread": {
+     "line": -10.5,
+     "away": -111,
+     "home": -109
+    },
+    "total": {
+     "line": 140.5,
+     "away": -107,
+     "home": -113
+    }
+   }
+  },
+  "open": {},
+  "away": "UVA",
+  "home": "CLEM",
+  "away_rank": "7",
+  "home_rank": "-1",
+  "away_conf": "ACC",
+  "home_conf": "ACC",
+  "status": "pre",
+  "tip_et": "2026-12-29T12:00:00-05:00"
+ },
+ "392594": {
+  "game_id": "392594",
+  "books": {
+   "DraftKings": {
+    "moneyline": {
+     "line": null,
+     "away": -106,
+     "home": -113
+    },
+    "spread": {
+     "line": 1.5,
+     "away": -118,
+     "home": -102
+    },
+    "total": {
+     "line": 160.5,
+     "away": -111,
+     "home": -109
+    }
+   },
+   "BetRivers": {
+    "moneyline": {
+     "line": null,
+     "away": -103,
+     "home": -121
+    },
+    "spread": {
+     "line": 1.5,
+     "away": -117,
+     "home": -107
+    },
+    "total": {
+     "line": 160.5,
+     "away": -112,
+     "home": -112
+    }
+   },
+   "Hard Rock Bet": {
+    "moneyline": {
+     "line": null,
+     "away": 100,
+     "home": -120
+    },
+    "spread": {
+     "line": 1.5,
+     "away": -115,
+     "home": -105
+    },
+    "total": {
+     "line": 160.5,
+     "away": -110,
+     "home": -110
+    }
+   }
+  },
+  "open": {},
+  "away": "SYR",
+  "home": "FSU",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "ACC",
+  "home_conf": "ACC",
+  "status": "pre",
+  "tip_et": "2026-12-29T18:00:00-05:00"
+ },
+ "392595": {
+  "game_id": "392595",
+  "books": {
+   "BetRivers": {
+    "moneyline": {
+     "line": null,
+     "away": 425,
+     "home": -625
+    },
+    "spread": {
+     "line": 10.5,
+     "away": -117,
+     "home": -107
+    },
+    "total": {
+     "line": 156.5,
+     "away": -115,
+     "home": -108
+    }
+   },
+   "Hard Rock Bet": {
+    "moneyline": {
+     "line": null,
+     "away": 425,
+     "home": -600
+    },
+    "spread": {
+     "line": 10.5,
+     "away": -115,
+     "home": -105
+    },
+    "total": {
+     "line": 156.5,
+     "away": -115,
+     "home": -105
+    }
+   },
+   "DraftKings": {
+    "spread": {
+     "line": 10.5,
+     "away": -119,
+     "home": -102
+    },
+    "total": {
+     "line": 156.5,
+     "away": -113,
+     "home": -107
+    }
+   }
+  },
+  "open": {},
+  "away": "NCST",
+  "home": "MIA",
+  "away_rank": "-1",
+  "home_rank": "18",
+  "away_conf": "ACC",
+  "home_conf": "ACC",
+  "status": "pre",
+  "tip_et": "2026-12-29T20:00:00-05:00"
+ },
+ "393692": {
+  "game_id": "393692",
+  "books": {
+   "BetRivers": {
+    "moneyline": {
+     "line": null,
+     "away": 400,
+     "home": -592
+    },
+    "spread": {
+     "line": 9.5,
+     "away": -113,
+     "home": -110
+    },
+    "total": {
+     "line": 148.5,
+     "away": -114,
+     "home": -109
+    }
+   },
+   "Hard Rock Bet": {
+    "moneyline": {
+     "line": null,
+     "away": 400,
+     "home": -550
+    },
+    "spread": {
+     "line": 9.5,
+     "away": -110,
+     "home": -110
+    },
+    "total": {
+     "line": 148.5,
+     "away": -110,
+     "home": -110
+    }
+   },
+   "DraftKings": {
+    "spread": {
+     "line": 9.5,
+     "away": -112,
+     "home": -108
+    },
+    "total": {
+     "line": 148.5,
+     "away": -113,
+     "home": -107
+    }
+   }
+  },
+  "open": {},
+  "away": "SDSU",
+  "home": "UCLA",
+  "away_rank": "-1",
+  "home_rank": "10",
+  "away_conf": "Pac-12",
+  "home_conf": "Big Ten",
+  "status": "pre",
+  "tip_et": "2026-12-29T22:00:00-05:00"
+ }
+}
