@@ -1,0 +1,3162 @@
+{
+ "392608": {
+  "game_id": "392608",
+  "books": {},
+  "open": {
+   "away_ml": 130,
+   "home_ml": -155,
+   "away_spread": 2.5,
+   "home_spread": -2.5,
+   "total": 135.5
+  },
+  "away": "MVSU",
+  "home": "ALST",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "SWAC",
+  "home_conf": "SWAC",
+  "status": "pre",
+  "tip_et": "2027-01-02T16:00:00-05:00"
+ },
+ "392620": {
+  "game_id": "392620",
+  "books": {},
+  "open": {
+   "away_ml": -218,
+   "home_ml": 180,
+   "away_spread": -4.5,
+   "home_spread": 4.5,
+   "total": 151.5
+  },
+  "away": "JKST",
+  "home": "ALCN",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "SWAC",
+  "home_conf": "SWAC",
+  "status": "pre",
+  "tip_et": "2027-01-02T16:00:00-05:00"
+ },
+ "395757": {
+  "game_id": "395757",
+  "books": {},
+  "open": {
+   "away_ml": 291,
+   "home_ml": -369,
+   "away_spread": 7.5,
+   "home_spread": -7.5,
+   "total": 136.5
+  },
+  "away": "UMES",
+  "home": "MORG",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "MEAC",
+  "home_conf": "MEAC",
+  "status": "pre",
+  "tip_et": "2027-01-02T16:00:00-05:00"
+ },
+ "385269": {
+  "game_id": "385269",
+  "books": {},
+  "open": {
+   "away_ml": -228,
+   "home_ml": 187,
+   "away_spread": -5.5,
+   "home_spread": 5.5,
+   "total": 132.5
+  },
+  "away": "SIUE",
+  "home": "WIU",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Ohio Valley",
+  "home_conf": "Ohio Valley",
+  "status": "pre",
+  "tip_et": "2027-01-02T16:30:00-05:00"
+ },
+ "385270": {
+  "game_id": "385270",
+  "books": {},
+  "open": {
+   "away_ml": -275,
+   "home_ml": 228,
+   "away_spread": -6.5,
+   "home_spread": 6.5,
+   "total": 145.5
+  },
+  "away": "UTM",
+  "home": "LINW",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Ohio Valley",
+  "home_conf": "Ohio Valley",
+  "status": "pre",
+  "tip_et": "2027-01-02T16:30:00-05:00"
+ },
+ "385272": {
+  "game_id": "385272",
+  "books": {},
+  "open": {
+   "away_ml": 326,
+   "home_ml": -424,
+   "away_spread": 8.5,
+   "home_spread": -8.5,
+   "total": 146.5
+  },
+  "away": "USI",
+  "home": "SEMO",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Ohio Valley",
+  "home_conf": "Ohio Valley",
+  "status": "pre",
+  "tip_et": "2027-01-02T16:30:00-05:00"
+ },
+ "385273": {
+  "game_id": "385273",
+  "books": {},
+  "open": {
+   "away_ml": -833,
+   "home_ml": 563,
+   "away_spread": -11.5,
+   "home_spread": 11.5,
+   "total": 146.5
+  },
+  "away": "TNST",
+  "home": "EIU",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Ohio Valley",
+  "home_conf": "Ohio Valley",
+  "status": "pre",
+  "tip_et": "2027-01-02T16:30:00-05:00"
+ },
+ "389720": {
+  "game_id": "389720",
+  "books": {},
+  "open": {
+   "away_ml": 335,
+   "home_ml": -437,
+   "away_spread": 8.5,
+   "home_spread": -8.5,
+   "total": 138.0
+  },
+  "away": "UNO",
+  "home": "NWST",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Southland",
+  "home_conf": "Southland",
+  "status": "pre",
+  "tip_et": "2027-01-02T16:30:00-05:00"
+ },
+ "389723": {
+  "game_id": "389723",
+  "books": {},
+  "open": {
+   "away_ml": 276,
+   "home_ml": -340,
+   "away_spread": 7.5,
+   "home_spread": -7.5,
+   "total": 142.0
+  },
+  "away": "IW",
+  "home": "HBU",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Southland",
+  "home_conf": "Southland",
+  "status": "pre",
+  "tip_et": "2027-01-02T16:30:00-05:00"
+ },
+ "394520": {
+  "game_id": "394520",
+  "books": {},
+  "open": {
+   "away_ml": 112,
+   "home_ml": -131,
+   "away_spread": 1.5,
+   "home_spread": -1.5,
+   "total": 134.5
+  },
+  "away": "DSU",
+  "home": "COPP",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "MEAC",
+  "home_conf": "MEAC",
+  "status": "pre",
+  "tip_et": "2027-01-02T16:30:00-05:00"
+ },
+ "395120": {
+  "game_id": "395120",
+  "books": {},
+  "open": {
+   "away_ml": -186,
+   "home_ml": 155,
+   "away_spread": -4.5,
+   "home_spread": 4.5,
+   "total": 139.0
+  },
+  "away": "GMU",
+  "home": "URI",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Atlantic 10",
+  "home_conf": "Atlantic 10",
+  "status": "pre",
+  "tip_et": "2027-01-02T16:30:00-05:00"
+ },
+ "395756": {
+  "game_id": "395756",
+  "books": {},
+  "open": {
+   "away_ml": 617,
+   "home_ml": -943,
+   "away_spread": 12.5,
+   "home_spread": -12.5,
+   "total": 146.0
+  },
+  "away": "SCST",
+  "home": "HOW",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "MEAC",
+  "home_conf": "MEAC",
+  "status": "pre",
+  "tip_et": "2027-01-02T16:30:00-05:00"
+ },
+ "383787": {
+  "game_id": "383787",
+  "books": {},
+  "open": {
+   "away_ml": -297,
+   "home_ml": 238,
+   "away_spread": -6.5,
+   "home_spread": 6.5,
+   "total": 145.5
+  },
+  "away": "WKU",
+  "home": "JVST",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Conference USA",
+  "home_conf": "Conference USA",
+  "status": "pre",
+  "tip_et": "2027-01-02T17:00:00-05:00"
+ },
+ "385572": {
+  "game_id": "385572",
+  "books": {},
+  "open": {
+   "away_ml": 100,
+   "home_ml": -119,
+   "away_spread": 1.5,
+   "home_spread": -1.5,
+   "total": 147.0
+  },
+  "away": "ETSU",
+  "home": "SAM",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Southern",
+  "home_conf": "Southern",
+  "status": "pre",
+  "tip_et": "2027-01-02T17:00:00-05:00"
+ },
+ "390223": {
+  "game_id": "390223",
+  "books": {},
+  "open": {
+   "away_ml": 157,
+   "home_ml": -189,
+   "away_spread": 4.5,
+   "home_spread": -4.5,
+   "total": 160.5
+  },
+  "away": "UTECH",
+  "home": "EWU",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Big Sky",
+  "home_conf": "Big Sky",
+  "status": "pre",
+  "tip_et": "2027-01-02T17:00:00-05:00"
+ },
+ "390227": {
+  "game_id": "390227",
+  "books": {},
+  "open": {
+   "away_ml": 318,
+   "home_ml": -412,
+   "away_spread": 8.5,
+   "home_spread": -8.5,
+   "total": 151.0
+  },
+  "away": "SUU",
+  "home": "IDHO",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Big Sky",
+  "home_conf": "Big Sky",
+  "status": "pre",
+  "tip_et": "2027-01-02T17:00:00-05:00"
+ },
+ "390866": {
+  "game_id": "390866",
+  "books": {},
+  "open": {
+   "away_ml": 182,
+   "home_ml": -221,
+   "away_spread": 4.5,
+   "home_spread": -4.5,
+   "total": 160.5
+  },
+  "away": "UNA",
+  "home": "LIP",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "WAC",
+  "home_conf": "Atlantic Sun",
+  "status": "pre",
+  "tip_et": "2027-01-02T17:00:00-05:00"
+ },
+ "392292": {
+  "game_id": "392292",
+  "books": {},
+  "open": {
+   "away_ml": -143,
+   "home_ml": 120,
+   "away_spread": -2.5,
+   "home_spread": 2.5,
+   "total": 139.5
+  },
+  "away": "ARMY",
+  "home": "L-MD",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Patriot League",
+  "home_conf": "Patriot League",
+  "status": "pre",
+  "tip_et": "2027-01-02T17:00:00-05:00"
+ },
+ "392603": {
+  "game_id": "392603",
+  "books": {},
+  "open": {
+   "away_ml": 140,
+   "home_ml": -167,
+   "away_spread": 3.5,
+   "home_spread": -3.5,
+   "total": 158.0
+  },
+  "away": "SOU",
+  "home": "TXSO",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "SWAC",
+  "home_conf": "SWAC",
+  "status": "pre",
+  "tip_et": "2027-01-02T17:00:00-05:00"
+ },
+ "392607": {
+  "game_id": "392607",
+  "books": {},
+  "open": {
+   "away_ml": 116,
+   "home_ml": -138,
+   "away_spread": 2.5,
+   "home_spread": -2.5,
+   "total": 146.0
+  },
+  "away": "HAW",
+  "home": "SJSU",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Mountain West",
+  "home_conf": "Mountain West",
+  "status": "pre",
+  "tip_et": "2027-01-02T17:00:00-05:00"
+ },
+ "392612": {
+  "game_id": "392612",
+  "books": {},
+  "open": {
+   "away_ml": 625,
+   "home_ml": -909,
+   "away_spread": 12.5,
+   "home_spread": -12.5,
+   "total": 140.5
+  },
+  "away": "ARPB",
+  "home": "AAMU",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "SWAC",
+  "home_conf": "SWAC",
+  "status": "pre",
+  "tip_et": "2027-01-02T17:00:00-05:00"
+ },
+ "394010": {
+  "game_id": "394010",
+  "books": {},
+  "open": {
+   "away_ml": 624,
+   "home_ml": -952,
+   "away_spread": 12.5,
+   "home_spread": -12.5,
+   "total": 144.0
+  },
+  "away": "INST",
+  "home": "ILST",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Missouri Valley",
+  "home_conf": "Missouri Valley",
+  "status": "pre",
+  "tip_et": "2027-01-02T17:00:00-05:00"
+ },
+ "394558": {
+  "game_id": "394558",
+  "books": {},
+  "open": {
+   "away_ml": 150,
+   "home_ml": -180,
+   "away_spread": 3.5,
+   "home_spread": -3.5,
+   "total": 159.5
+  },
+  "away": "UNF",
+  "home": "TST",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Atlantic Sun",
+  "home_conf": "WAC",
+  "status": "pre",
+  "tip_et": "2027-01-02T17:00:00-05:00"
+ },
+ "389724": {
+  "game_id": "389724",
+  "books": {},
+  "open": {
+   "away_ml": 128,
+   "home_ml": -152,
+   "away_spread": 2.5,
+   "home_spread": -2.5,
+   "total": 139.5
+  },
+  "away": "AMCC",
+  "home": "UTRGV",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Southland",
+  "home_conf": "Southland",
+  "status": "pre",
+  "tip_et": "2027-01-02T17:30:00-05:00"
+ },
+ "389725": {
+  "game_id": "389725",
+  "books": {},
+  "open": {
+   "away_ml": 531,
+   "home_ml": -769,
+   "away_spread": 11.5,
+   "home_spread": -11.5,
+   "total": 145.5
+  },
+  "away": "SELA",
+  "home": "SFA",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Southland",
+  "home_conf": "Southland",
+  "status": "pre",
+  "tip_et": "2027-01-02T17:30:00-05:00"
+ },
+ "392611": {
+  "game_id": "392611",
+  "books": {},
+  "open": {
+   "away_ml": -170,
+   "home_ml": 141,
+   "away_spread": -3.5,
+   "home_spread": 3.5,
+   "total": 143.5
+  },
+  "away": "GRAM",
+  "home": "PV",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "SWAC",
+  "home_conf": "SWAC",
+  "status": "pre",
+  "tip_et": "2027-01-02T17:30:00-05:00"
+ },
+ "383794": {
+  "game_id": "383794",
+  "books": {},
+  "open": {
+   "away_ml": 426,
+   "home_ml": -581,
+   "away_spread": 10.5,
+   "home_spread": -10.5,
+   "total": 143.0
+  },
+  "away": "DEL",
+  "home": "LIB",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Conference USA",
+  "home_conf": "Conference USA",
+  "status": "pre",
+  "tip_et": "2027-01-02T18:00:00-05:00"
+ },
+ "384438": {
+  "game_id": "384438",
+  "books": {},
+  "open": {
+   "away_ml": -126,
+   "home_ml": 106,
+   "away_spread": -1.5,
+   "home_spread": 1.5,
+   "total": 168.0
+  },
+  "away": "ALA",
+  "home": "MSST",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "SEC",
+  "home_conf": "SEC",
+  "status": "pre",
+  "tip_et": "2027-01-02T18:00:00-05:00"
+ },
+ "384441": {
+  "game_id": "384441",
+  "books": {},
+  "open": {
+   "away_ml": -103,
+   "home_ml": -116,
+   "away_spread": 1.5,
+   "home_spread": -1.5,
+   "total": 153.5
+  },
+  "away": "FLA",
+  "home": "TEX",
+  "away_rank": "8",
+  "home_rank": "2",
+  "away_conf": "SEC",
+  "home_conf": "SEC",
+  "status": "pre",
+  "tip_et": "2027-01-02T18:00:00-05:00"
+ },
+ "389721": {
+  "game_id": "389721",
+  "books": {},
+  "open": {
+   "away_ml": 199,
+   "home_ml": -243,
+   "away_spread": 5.5,
+   "home_spread": -5.5,
+   "total": 147.0
+  },
+  "away": "NICH",
+  "home": "TAMC",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Southland",
+  "home_conf": "Southland",
+  "status": "pre",
+  "tip_et": "2027-01-02T18:00:00-05:00"
+ },
+ "390224": {
+  "game_id": "390224",
+  "books": {},
+  "open": {
+   "away_ml": -125,
+   "home_ml": 105,
+   "away_spread": -1.5,
+   "home_spread": 1.5,
+   "total": 143.5
+  },
+  "away": "NAU",
+  "home": "IDST",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Big Sky",
+  "home_conf": "Big Sky",
+  "status": "pre",
+  "tip_et": "2027-01-02T18:00:00-05:00"
+ },
+ "392614": {
+  "game_id": "392614",
+  "books": {},
+  "open": {
+   "away_ml": 681,
+   "home_ml": -1087,
+   "away_spread": 13.5,
+   "home_spread": -13.5,
+   "total": 149.5
+  },
+  "away": "SMU",
+  "home": "UVA",
+  "away_rank": "-1",
+  "home_rank": "7",
+  "away_conf": "ACC",
+  "home_conf": "ACC",
+  "status": "pre",
+  "tip_et": "2027-01-02T18:00:00-05:00"
+ },
+ "392617": {
+  "game_id": "392617",
+  "books": {},
+  "open": {
+   "away_ml": 573,
+   "home_ml": -855,
+   "away_spread": 12.5,
+   "home_spread": -12.5,
+   "total": 141.0
+  },
+  "away": "STAN",
+  "home": "LOU",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "ACC",
+  "home_conf": "ACC",
+  "status": "pre",
+  "tip_et": "2027-01-02T18:00:00-05:00"
+ },
+ "393716": {
+  "game_id": "393716",
+  "books": {},
+  "open": {
+   "away_ml": -214,
+   "home_ml": 177,
+   "away_spread": -4.5,
+   "home_spread": 4.5,
+   "total": 147.0
+  },
+  "away": "UCLA",
+  "home": "MD",
+  "away_rank": "10",
+  "home_rank": "-1",
+  "away_conf": "Big Ten",
+  "home_conf": "Big Ten",
+  "status": "pre",
+  "tip_et": "2027-01-02T18:00:00-05:00"
+ },
+ "395114": {
+  "game_id": "395114",
+  "books": {},
+  "open": {
+   "away_ml": -115,
+   "home_ml": -104,
+   "away_spread": -1.5,
+   "home_spread": 1.5,
+   "total": 148.0
+  },
+  "away": "L-IL",
+  "home": "RICH",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Atlantic 10",
+  "home_conf": "Atlantic 10",
+  "status": "pre",
+  "tip_et": "2027-01-02T18:00:00-05:00"
+ },
+ "383796": {
+  "game_id": "383796",
+  "books": {},
+  "open": {
+   "away_ml": 558,
+   "home_ml": -820,
+   "away_spread": 12.5,
+   "home_spread": -12.5,
+   "total": 155.5
+  },
+  "away": "NE",
+  "home": "UNCW",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "CAA",
+  "home_conf": "CAA",
+  "status": "pre",
+  "tip_et": "2027-01-02T19:00:00-05:00"
+ },
+ "385469": {
+  "game_id": "385469",
+  "books": {},
+  "open": {
+   "away_ml": 190,
+   "home_ml": -231,
+   "away_spread": 5.5,
+   "home_spread": -5.5,
+   "total": 142.5
+  },
+  "away": "JAC",
+  "home": "AC",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Atlantic Sun",
+  "home_conf": "WAC",
+  "status": "pre",
+  "tip_et": "2027-01-02T19:00:00-05:00"
+ },
+ "391384": {
+  "game_id": "391384",
+  "books": {},
+  "open": {
+   "away_ml": 387,
+   "home_ml": -518,
+   "away_spread": 9.5,
+   "home_spread": -9.5,
+   "total": 138.5
+  },
+  "away": "DEN",
+  "home": "SF",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "WCC",
+  "home_conf": "WCC",
+  "status": "pre",
+  "tip_et": "2027-01-02T19:00:00-05:00"
+ },
+ "391388": {
+  "game_id": "391388",
+  "books": {},
+  "open": {
+   "away_ml": -300,
+   "home_ml": 241,
+   "away_spread": -6.5,
+   "home_spread": 6.5,
+   "total": 152.5
+  },
+  "away": "SCU",
+  "home": "PAC",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "WCC",
+  "home_conf": "WCC",
+  "status": "pre",
+  "tip_et": "2027-01-02T19:00:00-05:00"
+ },
+ "391650": {
+  "game_id": "391650",
+  "books": {},
+  "open": {
+   "away_ml": -165,
+   "home_ml": 138,
+   "away_spread": -3.5,
+   "home_spread": 3.5,
+   "total": 158.0
+  },
+  "away": "UCI",
+  "home": "CSF",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Big West",
+  "home_conf": "Big West",
+  "status": "pre",
+  "tip_et": "2027-01-02T19:00:00-05:00"
+ },
+ "384440": {
+  "game_id": "384440",
+  "books": {},
+  "open": {
+   "away_ml": -149,
+   "home_ml": 125,
+   "away_spread": -2.5,
+   "home_spread": 2.5,
+   "total": 146.5
+  },
+  "away": "VAN",
+  "home": "TENN",
+  "away_rank": "8",
+  "home_rank": "24",
+  "away_conf": "SEC",
+  "home_conf": "SEC",
+  "status": "pre",
+  "tip_et": "2027-01-02T20:00:00-05:00"
+ },
+ "385573": {
+  "game_id": "385573",
+  "books": {},
+  "open": {
+   "away_ml": 966,
+   "home_ml": -1887,
+   "away_spread": 15.5,
+   "home_spread": -15.5,
+   "total": 157.5
+  },
+  "away": "UND",
+  "home": "UNLV",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Summit League",
+  "home_conf": "Mountain West",
+  "status": "pre",
+  "tip_et": "2027-01-02T20:00:00-05:00"
+ },
+ "389722": {
+  "game_id": "389722",
+  "books": {},
+  "open": {
+   "away_ml": 385,
+   "home_ml": -515,
+   "away_spread": 9.5,
+   "home_spread": -9.5,
+   "total": 161.0
+  },
+  "away": "LAM",
+  "home": "MCNS",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Southland",
+  "home_conf": "Southland",
+  "status": "pre",
+  "tip_et": "2027-01-02T20:00:00-05:00"
+ },
+ "390225": {
+  "game_id": "390225",
+  "books": {},
+  "open": {
+   "away_ml": 670,
+   "home_ml": -1000,
+   "away_spread": 13.5,
+   "home_spread": -13.5,
+   "total": 152.5
+  },
+  "away": "UNCO",
+  "home": "MTST",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Big Sky",
+  "home_conf": "Big Sky",
+  "status": "pre",
+  "tip_et": "2027-01-02T20:00:00-05:00"
+ },
+ "390819": {
+  "game_id": "390819",
+  "books": {},
+  "open": {
+   "away_ml": 117,
+   "home_ml": -137,
+   "away_spread": 2.5,
+   "home_spread": -2.5,
+   "total": 153.0
+  },
+  "away": "FGCU",
+  "home": "UALR",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Atlantic Sun",
+  "home_conf": "WAC",
+  "status": "pre",
+  "tip_et": "2027-01-02T20:00:00-05:00"
+ },
+ "391386": {
+  "game_id": "391386",
+  "books": {},
+  "open": {
+   "away_ml": -214,
+   "home_ml": 177,
+   "away_spread": -4.5,
+   "home_spread": 4.5,
+   "total": 154.0
+  },
+  "away": "PEPP",
+  "home": "PORT",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "WCC",
+  "home_conf": "WCC",
+  "status": "pre",
+  "tip_et": "2027-01-02T20:00:00-05:00"
+ },
+ "391651": {
+  "game_id": "391651",
+  "books": {},
+  "open": {
+   "away_ml": -120,
+   "home_ml": 101,
+   "away_spread": -1.5,
+   "home_spread": 1.5,
+   "total": 155.0
+  },
+  "away": "CP",
+  "home": "CBU",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Big West",
+  "home_conf": "Big West",
+  "status": "pre",
+  "tip_et": "2027-01-02T20:00:00-05:00"
+ },
+ "392613": {
+  "game_id": "392613",
+  "books": {},
+  "open": {
+   "away_ml": -730,
+   "home_ml": 528,
+   "away_spread": -11.5,
+   "home_spread": 11.5,
+   "total": 146.5
+  },
+  "away": "UNM",
+  "home": "UTEP",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Mountain West",
+  "home_conf": "Mountain West",
+  "status": "pre",
+  "tip_et": "2027-01-02T20:00:00-05:00"
+ },
+ "392618": {
+  "game_id": "392618",
+  "books": {},
+  "open": {
+   "away_ml": -1087,
+   "home_ml": 684,
+   "away_spread": -12.5,
+   "home_spread": 12.5,
+   "total": 153.0
+  },
+  "away": "GC",
+  "home": "UCD",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Mountain West",
+  "home_conf": "Mountain West",
+  "status": "pre",
+  "tip_et": "2027-01-02T20:00:00-05:00"
+ },
+ "393722": {
+  "game_id": "393722",
+  "books": {},
+  "open": {
+   "away_ml": -1176,
+   "home_ml": 718,
+   "away_spread": -13.5,
+   "home_spread": 13.5,
+   "total": 166.5
+  },
+  "away": "ILL",
+  "home": "WIS",
+  "away_rank": "1",
+  "home_rank": "-1",
+  "away_conf": "Big Ten",
+  "home_conf": "Big Ten",
+  "status": "pre",
+  "tip_et": "2027-01-02T20:00:00-05:00"
+ },
+ "394014": {
+  "game_id": "394014",
+  "books": {},
+  "open": {
+   "away_ml": 586,
+   "home_ml": -877,
+   "away_spread": 12.5,
+   "home_spread": -12.5,
+   "total": 155.0
+  },
+  "away": "COLO",
+  "home": "OKST",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Big 12",
+  "home_conf": "Big 12",
+  "status": "pre",
+  "tip_et": "2027-01-02T20:00:00-05:00"
+ },
+ "394017": {
+  "game_id": "394017",
+  "books": {},
+  "open": {
+   "away_ml": 728,
+   "home_ml": -1190,
+   "away_spread": 13.5,
+   "home_spread": -13.5,
+   "total": 143.0
+  },
+  "away": "TCU",
+  "home": "HOU",
+  "away_rank": "-1",
+  "home_rank": "3",
+  "away_conf": "Big 12",
+  "home_conf": "Big 12",
+  "status": "pre",
+  "tip_et": "2027-01-02T20:00:00-05:00"
+ },
+ "392609": {
+  "game_id": "392609",
+  "books": {},
+  "open": {
+   "away_ml": -107,
+   "home_ml": -111,
+   "away_spread": -1.5,
+   "home_spread": 1.5,
+   "total": 148.0
+  },
+  "away": "NEV",
+  "home": "WYO",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Mountain West",
+  "home_conf": "Mountain West",
+  "status": "pre",
+  "tip_et": "2027-01-02T20:15:00-05:00"
+ },
+ "384435": {
+  "game_id": "384435",
+  "books": {},
+  "open": {
+   "away_ml": 156,
+   "home_ml": -187,
+   "away_spread": 4.5,
+   "home_spread": -4.5,
+   "total": 164.5
+  },
+  "away": "AUB",
+  "home": "TXAM",
+  "away_rank": "-1",
+  "home_rank": "23",
+  "away_conf": "SEC",
+  "home_conf": "SEC",
+  "status": "pre",
+  "tip_et": "2027-01-02T20:30:00-05:00"
+ },
+ "392619": {
+  "game_id": "392619",
+  "books": {},
+  "open": {
+   "away_ml": 101,
+   "home_ml": -120,
+   "away_spread": 1.5,
+   "home_spread": -1.5,
+   "total": 150.5
+  },
+  "away": "VT",
+  "home": "WAKE",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "ACC",
+  "home_conf": "ACC",
+  "status": "pre",
+  "tip_et": "2027-01-02T20:30:00-05:00"
+ },
+ "391649": {
+  "game_id": "391649",
+  "books": {},
+  "open": {
+   "away_ml": -125,
+   "home_ml": 105,
+   "away_spread": -1.5,
+   "home_spread": 1.5,
+   "total": 144.0
+  },
+  "away": "UCSD",
+  "home": "LBSU",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Big West",
+  "home_conf": "Big West",
+  "status": "pre",
+  "tip_et": "2027-01-02T21:00:00-05:00"
+ },
+ "391385": {
+  "game_id": "391385",
+  "books": {},
+  "open": {
+   "away_ml": 468,
+   "home_ml": -654,
+   "away_spread": 10.5,
+   "home_spread": -10.5,
+   "total": 143.0
+  },
+  "away": "LMU",
+  "home": "SEA",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "WCC",
+  "home_conf": "WCC",
+  "status": "pre",
+  "tip_et": "2027-01-02T22:00:00-05:00"
+ },
+ "391387": {
+  "game_id": "391387",
+  "books": {},
+  "open": {
+   "away_ml": 565,
+   "home_ml": -833,
+   "away_spread": 11.5,
+   "home_spread": -11.5,
+   "total": 150.5
+  },
+  "away": "USD",
+  "home": "SMC",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "WCC",
+  "home_conf": "WCC",
+  "status": "pre",
+  "tip_et": "2027-01-02T22:00:00-05:00"
+ },
+ "391652": {
+  "game_id": "391652",
+  "books": {},
+  "open": {
+   "away_ml": 115,
+   "home_ml": -137,
+   "away_spread": 2.5,
+   "home_spread": -2.5,
+   "total": 156.5
+  },
+  "away": "CSB",
+  "home": "SAC",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Big West",
+  "home_conf": "Big West",
+  "status": "pre",
+  "tip_et": "2027-01-02T22:00:00-05:00"
+ },
+ "394012": {
+  "game_id": "394012",
+  "books": {},
+  "open": {
+   "away_ml": -113,
+   "home_ml": -105,
+   "away_spread": -1.5,
+   "home_spread": 1.5,
+   "total": 152.0
+  },
+  "away": "BYU",
+  "home": "ASU",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Big 12",
+  "home_conf": "Big 12",
+  "status": "pre",
+  "tip_et": "2027-01-02T22:00:00-05:00"
+ },
+ "393450": {
+  "game_id": "393450",
+  "books": {},
+  "open": {},
+  "away": "VILL",
+  "home": "GTWN",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Big East",
+  "home_conf": "Big East",
+  "status": "pre",
+  "tip_et": "2027-01-03T12:00:00-05:00"
+ },
+ "390384": {
+  "game_id": "390384",
+  "books": {},
+  "open": {},
+  "away": "QUIN",
+  "home": "MW",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "MAAC",
+  "home_conf": "MAAC",
+  "status": "pre",
+  "tip_et": "2027-01-03T13:00:00-05:00"
+ },
+ "390388": {
+  "game_id": "390388",
+  "books": {},
+  "open": {},
+  "away": "FAIR",
+  "home": "IONA",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "MAAC",
+  "home_conf": "MAAC",
+  "status": "pre",
+  "tip_et": "2027-01-03T13:00:00-05:00"
+ },
+ "393120": {
+  "game_id": "393120",
+  "books": {},
+  "open": {},
+  "away": "GB",
+  "home": "DET",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Horizon",
+  "home_conf": "Horizon",
+  "status": "pre",
+  "tip_et": "2027-01-03T13:00:00-05:00"
+ },
+ "395123": {
+  "game_id": "395123",
+  "books": {},
+  "open": {},
+  "away": "MEM",
+  "home": "USF",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "AAC",
+  "home_conf": "AAC",
+  "status": "pre",
+  "tip_et": "2027-01-03T13:00:00-05:00"
+ },
+ "390383": {
+  "game_id": "390383",
+  "books": {},
+  "open": {},
+  "away": "NIAG",
+  "home": "MRST",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "MAAC",
+  "home_conf": "MAAC",
+  "status": "pre",
+  "tip_et": "2027-01-03T14:00:00-05:00"
+ },
+ "390385": {
+  "game_id": "390385",
+  "books": {},
+  "open": {},
+  "away": "MAN",
+  "home": "MSM",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "MAAC",
+  "home_conf": "MAAC",
+  "status": "pre",
+  "tip_et": "2027-01-03T14:00:00-05:00"
+ },
+ "390386": {
+  "game_id": "390386",
+  "books": {},
+  "open": {},
+  "away": "RID",
+  "home": "SPC",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "MAAC",
+  "home_conf": "MAAC",
+  "status": "pre",
+  "tip_et": "2027-01-03T14:00:00-05:00"
+ },
+ "390387": {
+  "game_id": "390387",
+  "books": {},
+  "open": {},
+  "away": "CAN",
+  "home": "SHU",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "MAAC",
+  "home_conf": "MAAC",
+  "status": "pre",
+  "tip_et": "2027-01-03T14:00:00-05:00"
+ },
+ "393117": {
+  "game_id": "393117",
+  "books": {},
+  "open": {},
+  "away": "NIU",
+  "home": "RMU",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Horizon",
+  "home_conf": "Horizon",
+  "status": "pre",
+  "tip_et": "2027-01-03T14:00:00-05:00"
+ },
+ "393118": {
+  "game_id": "393118",
+  "books": {},
+  "open": {},
+  "away": "CLEV",
+  "home": "NKU",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Horizon",
+  "home_conf": "Horizon",
+  "status": "pre",
+  "tip_et": "2027-01-03T14:00:00-05:00"
+ },
+ "393119": {
+  "game_id": "393119",
+  "books": {},
+  "open": {},
+  "away": "IPFW",
+  "home": "WRST",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Horizon",
+  "home_conf": "Horizon",
+  "status": "pre",
+  "tip_et": "2027-01-03T14:00:00-05:00"
+ },
+ "393448": {
+  "game_id": "393448",
+  "books": {},
+  "open": {},
+  "away": "CONN",
+  "home": "CREI",
+  "away_rank": "21",
+  "home_rank": "-1",
+  "away_conf": "Big East",
+  "home_conf": "Big East",
+  "status": "pre",
+  "tip_et": "2027-01-03T14:00:00-05:00"
+ },
+ "394445": {
+  "game_id": "394445",
+  "books": {},
+  "open": {},
+  "away": "WIN",
+  "home": "UNCA",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Big South",
+  "home_conf": "Big South",
+  "status": "pre",
+  "tip_et": "2027-01-03T14:00:00-05:00"
+ },
+ "394446": {
+  "game_id": "394446",
+  "books": {},
+  "open": {},
+  "away": "SCUS",
+  "home": "HP",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Big South",
+  "home_conf": "Big South",
+  "status": "pre",
+  "tip_et": "2027-01-03T14:00:00-05:00"
+ },
+ "395121": {
+  "game_id": "395121",
+  "books": {},
+  "open": {},
+  "away": "FAU",
+  "home": "TLSA",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "AAC",
+  "home_conf": "AAC",
+  "status": "pre",
+  "tip_et": "2027-01-03T14:00:00-05:00"
+ },
+ "393121": {
+  "game_id": "393121",
+  "books": {},
+  "open": {},
+  "away": "YSU",
+  "home": "IUPU",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Horizon",
+  "home_conf": "Horizon",
+  "status": "pre",
+  "tip_et": "2027-01-03T15:00:00-05:00"
+ },
+ "393122": {
+  "game_id": "393122",
+  "books": {},
+  "open": {},
+  "away": "MILW",
+  "home": "OAK",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Horizon",
+  "home_conf": "Horizon",
+  "status": "pre",
+  "tip_et": "2027-01-03T15:00:00-05:00"
+ },
+ "394444": {
+  "game_id": "394444",
+  "books": {},
+  "open": {},
+  "away": "PRE",
+  "home": "LONG",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Big South",
+  "home_conf": "Big South",
+  "status": "pre",
+  "tip_et": "2027-01-03T15:00:00-05:00"
+ },
+ "395122": {
+  "game_id": "395122",
+  "books": {},
+  "open": {},
+  "away": "WICH",
+  "home": "CHAR",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "AAC",
+  "home_conf": "AAC",
+  "status": "pre",
+  "tip_et": "2027-01-03T15:00:00-05:00"
+ },
+ "394447": {
+  "game_id": "394447",
+  "books": {},
+  "open": {},
+  "away": "CHSO",
+  "home": "RAD",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Big South",
+  "home_conf": "Big South",
+  "status": "pre",
+  "tip_et": "2027-01-03T16:00:00-05:00"
+ },
+ "395125": {
+  "game_id": "395125",
+  "books": {},
+  "open": {},
+  "away": "WSU",
+  "home": "FRES",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Pac-12",
+  "home_conf": "Pac-12",
+  "status": "pre",
+  "tip_et": "2027-01-03T16:00:00-05:00"
+ },
+ "393449": {
+  "game_id": "393449",
+  "books": {},
+  "open": {},
+  "away": "SJU",
+  "home": "BUT",
+  "away_rank": "14",
+  "home_rank": "-1",
+  "away_conf": "Big East",
+  "home_conf": "Big East",
+  "status": "pre",
+  "tip_et": "2027-01-03T17:00:00-05:00"
+ },
+ "395124": {
+  "game_id": "395124",
+  "books": {},
+  "open": {},
+  "away": "RICE",
+  "home": "TULN",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "AAC",
+  "home_conf": "AAC",
+  "status": "pre",
+  "tip_et": "2027-01-03T17:00:00-05:00"
+ },
+ "393723": {
+  "game_id": "393723",
+  "books": {},
+  "open": {},
+  "away": "MINN",
+  "home": "NW",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Big Ten",
+  "home_conf": "Big Ten",
+  "status": "pre",
+  "tip_et": "2027-01-03T19:30:00-05:00"
+ },
+ "393575": {
+  "game_id": "393575",
+  "books": {},
+  "open": {},
+  "away": "PENN",
+  "home": "PRIN",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Ivy",
+  "home_conf": "Ivy",
+  "status": "pre",
+  "tip_et": "2027-01-04T18:00:00-05:00"
+ },
+ "392626": {
+  "game_id": "392626",
+  "books": {},
+  "open": {},
+  "away": "HARV",
+  "home": "DART",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Ivy",
+  "home_conf": "Ivy",
+  "status": "pre",
+  "tip_et": "2027-01-04T18:30:00-05:00"
+ },
+ "384706": {
+  "game_id": "384706",
+  "books": {},
+  "open": {},
+  "away": "WAG",
+  "home": "CCSU",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Northeast",
+  "home_conf": "Northeast",
+  "status": "pre",
+  "tip_et": "2027-01-04T19:00:00-05:00"
+ },
+ "384707": {
+  "game_id": "384707",
+  "books": {},
+  "open": {},
+  "away": "FDU",
+  "home": "STONE",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Northeast",
+  "home_conf": "Northeast",
+  "status": "pre",
+  "tip_et": "2027-01-04T19:00:00-05:00"
+ },
+ "384708": {
+  "game_id": "384708",
+  "books": {},
+  "open": {},
+  "away": "LIU",
+  "home": "NHC",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Northeast",
+  "home_conf": "Northeast",
+  "status": "pre",
+  "tip_et": "2027-01-04T19:00:00-05:00"
+ },
+ "384709": {
+  "game_id": "384709",
+  "books": {},
+  "open": {},
+  "away": "MEHST",
+  "home": "LMC",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Northeast",
+  "home_conf": "Northeast",
+  "status": "pre",
+  "tip_et": "2027-01-04T19:00:00-05:00"
+ },
+ "389726": {
+  "game_id": "389726",
+  "books": {},
+  "open": {},
+  "away": "SELA",
+  "home": "LAM",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Southland",
+  "home_conf": "Southland",
+  "status": "pre",
+  "tip_et": "2027-01-04T19:00:00-05:00"
+ },
+ "389731": {
+  "game_id": "389731",
+  "books": {},
+  "open": {},
+  "away": "UTRGV",
+  "home": "IW",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Southland",
+  "home_conf": "Southland",
+  "status": "pre",
+  "tip_et": "2027-01-04T19:00:00-05:00"
+ },
+ "392627": {
+  "game_id": "392627",
+  "books": {},
+  "open": {},
+  "away": "BRWN",
+  "home": "YALE",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Ivy",
+  "home_conf": "Ivy",
+  "status": "pre",
+  "tip_et": "2027-01-04T19:00:00-05:00"
+ },
+ "389728": {
+  "game_id": "389728",
+  "books": {},
+  "open": {},
+  "away": "NWST",
+  "home": "NICH",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Southland",
+  "home_conf": "Southland",
+  "status": "pre",
+  "tip_et": "2027-01-04T19:30:00-05:00"
+ },
+ "389729": {
+  "game_id": "389729",
+  "books": {},
+  "open": {},
+  "away": "UNO",
+  "home": "TAMC",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Southland",
+  "home_conf": "Southland",
+  "status": "pre",
+  "tip_et": "2027-01-04T19:30:00-05:00"
+ },
+ "394021": {
+  "game_id": "394021",
+  "books": {},
+  "open": {},
+  "away": "MURR",
+  "home": "BRAD",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Missouri Valley",
+  "home_conf": "Missouri Valley",
+  "status": "pre",
+  "tip_et": "2027-01-04T19:30:00-05:00"
+ },
+ "389730": {
+  "game_id": "389730",
+  "books": {},
+  "open": {},
+  "away": "HBU",
+  "home": "AMCC",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Southland",
+  "home_conf": "Southland",
+  "status": "pre",
+  "tip_et": "2027-01-04T20:00:00-05:00"
+ },
+ "392623": {
+  "game_id": "392623",
+  "books": {},
+  "open": {},
+  "away": "SOU",
+  "home": "PV",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "SWAC",
+  "home_conf": "SWAC",
+  "status": "pre",
+  "tip_et": "2027-01-04T20:00:00-05:00"
+ },
+ "392625": {
+  "game_id": "392625",
+  "books": {},
+  "open": {},
+  "away": "ARPB",
+  "home": "ALST",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "SWAC",
+  "home_conf": "SWAC",
+  "status": "pre",
+  "tip_et": "2027-01-04T20:00:00-05:00"
+ },
+ "392622": {
+  "game_id": "392622",
+  "books": {},
+  "open": {},
+  "away": "MVSU",
+  "home": "AAMU",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "SWAC",
+  "home_conf": "SWAC",
+  "status": "pre",
+  "tip_et": "2027-01-04T20:30:00-05:00"
+ },
+ "392624": {
+  "game_id": "392624",
+  "books": {},
+  "open": {},
+  "away": "GRAM",
+  "home": "TXSO",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "SWAC",
+  "home_conf": "SWAC",
+  "status": "pre",
+  "tip_et": "2027-01-04T20:30:00-05:00"
+ },
+ "389727": {
+  "game_id": "389727",
+  "books": {},
+  "open": {},
+  "away": "SFA",
+  "home": "MCNS",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Southland",
+  "home_conf": "Southland",
+  "status": "pre",
+  "tip_et": "2027-01-04T21:30:00-05:00"
+ },
+ "383793": {
+  "game_id": "383793",
+  "books": {},
+  "open": {
+   "away_ml": -116,
+   "home_ml": -103,
+   "away_spread": -1.5,
+   "home_spread": 1.5,
+   "total": 135.0
+  },
+  "away": "DREX",
+  "home": "HAMP",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "CAA",
+  "home_conf": "CAA",
+  "status": "live",
+  "tip_et": null
+ },
+ "384705": {
+  "game_id": "384705",
+  "books": {},
+  "open": {
+   "away_ml": 100,
+   "home_ml": -119,
+   "away_spread": 1.5,
+   "home_spread": -1.5,
+   "total": 125.5
+  },
+  "away": "CCSU",
+  "home": "CHS",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Northeast",
+  "home_conf": "Northeast",
+  "status": "live",
+  "tip_et": null
+ },
+ "385044": {
+  "game_id": "385044",
+  "books": {},
+  "open": {
+   "away_ml": 481,
+   "home_ml": -680,
+   "away_spread": 10.5,
+   "home_spread": -10.5,
+   "total": 145.0
+  },
+  "away": "TROY",
+  "home": "JMU",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Sun Belt",
+  "home_conf": "Sun Belt",
+  "status": "live",
+  "tip_et": null
+ },
+ "385575": {
+  "game_id": "385575",
+  "books": {},
+  "open": {
+   "away_ml": -116,
+   "home_ml": -103,
+   "away_spread": -1.5,
+   "home_spread": 1.5,
+   "total": 150.0
+  },
+  "away": "WOF",
+  "home": "UNCG",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Southern",
+  "home_conf": "Southern",
+  "status": "live",
+  "tip_et": null
+ },
+ "388423": {
+  "game_id": "388423",
+  "books": {},
+  "open": {
+   "away_ml": 251,
+   "home_ml": -314,
+   "away_spread": 7.5,
+   "home_spread": -7.5,
+   "total": 142.5
+  },
+  "away": "BUFF",
+  "home": "KENT",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "MAC",
+  "home_conf": "MAC",
+  "status": "live",
+  "tip_et": null
+ },
+ "392604": {
+  "game_id": "392604",
+  "books": {},
+  "open": {
+   "away_ml": -258,
+   "home_ml": 210,
+   "away_spread": -5.5,
+   "home_spread": 5.5,
+   "total": 151.5
+  },
+  "away": "MIA",
+  "home": "PITT",
+  "away_rank": "18",
+  "home_rank": "-1",
+  "away_conf": "ACC",
+  "home_conf": "ACC",
+  "status": "live",
+  "tip_et": null
+ },
+ "393446": {
+  "game_id": "393446",
+  "books": {},
+  "open": {
+   "away_ml": -101,
+   "home_ml": -118,
+   "away_spread": 1.5,
+   "home_spread": -1.5,
+   "total": 141.0
+  },
+  "away": "PROV",
+  "home": "DEP",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Big East",
+  "home_conf": "Big East",
+  "status": "live",
+  "tip_et": null
+ },
+ "393717": {
+  "game_id": "393717",
+  "books": {},
+  "open": {
+   "away_ml": -139,
+   "home_ml": 116,
+   "away_spread": -2.5,
+   "home_spread": 2.5,
+   "total": 155.0
+  },
+  "away": "ORE",
+  "home": "PSU",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Big Ten",
+  "home_conf": "Big Ten",
+  "status": "live",
+  "tip_et": null
+ },
+ "393718": {
+  "game_id": "393718",
+  "books": {},
+  "open": {
+   "away_ml": 240,
+   "home_ml": -299,
+   "away_spread": 6.5,
+   "home_spread": -6.5,
+   "total": 154.5
+  },
+  "away": "USC",
+  "home": "IND",
+  "away_rank": "15",
+  "home_rank": "13",
+  "away_conf": "Big Ten",
+  "home_conf": "Big Ten",
+  "status": "live",
+  "tip_et": null
+ },
+ "394015": {
+  "game_id": "394015",
+  "books": {},
+  "open": {
+   "away_ml": 191,
+   "home_ml": -233,
+   "away_spread": 5.5,
+   "home_spread": -5.5,
+   "total": 148.0
+  },
+  "away": "EVAN",
+  "home": "UNI",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Missouri Valley",
+  "home_conf": "Missouri Valley",
+  "status": "live",
+  "tip_et": null
+ },
+ "395115": {
+  "game_id": "395115",
+  "books": {},
+  "open": {
+   "away_ml": 247,
+   "home_ml": -309,
+   "away_spread": 6.5,
+   "home_spread": -6.5,
+   "total": 150.5
+  },
+  "away": "ECU",
+  "home": "UAB",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "AAC",
+  "home_conf": "AAC",
+  "status": "live",
+  "tip_et": null
+ },
+ "392615": {
+  "game_id": "392615",
+  "books": {},
+  "open": {
+   "away_spread": 16.5,
+   "home_spread": -16.5,
+   "total": 146.0
+  },
+  "away": "CAL",
+  "home": "DUKE",
+  "away_rank": "-1",
+  "home_rank": "6",
+  "away_conf": "ACC",
+  "home_conf": "ACC",
+  "status": "live",
+  "tip_et": null
+ },
+ "393720": {
+  "game_id": "393720",
+  "books": {},
+  "open": {
+   "away_ml": 528,
+   "home_ml": -763,
+   "away_spread": 11.5,
+   "home_spread": -11.5,
+   "total": 161.5
+  },
+  "away": "WASH",
+  "home": "MICH",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Big Ten",
+  "home_conf": "Big Ten",
+  "status": "live",
+  "tip_et": null
+ },
+ "395111": {
+  "game_id": "395111",
+  "books": {},
+  "open": {
+   "away_ml": 174,
+   "home_ml": -211,
+   "away_spread": 4.5,
+   "home_spread": -4.5,
+   "total": 138.0
+  },
+  "away": "DAY",
+  "home": "DAV",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Atlantic 10",
+  "home_conf": "Atlantic 10",
+  "status": "live",
+  "tip_et": null
+ },
+ "385042": {
+  "game_id": "385042",
+  "books": {},
+  "open": {
+   "away_ml": 132,
+   "home_ml": -158,
+   "away_spread": 3.5,
+   "home_spread": -3.5,
+   "total": 159.5
+  },
+  "away": "USM",
+  "home": "GASO",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Sun Belt",
+  "home_conf": "Sun Belt",
+  "status": "live",
+  "tip_et": null
+ },
+ "388427": {
+  "game_id": "388427",
+  "books": {},
+  "open": {
+   "away_ml": -167,
+   "home_ml": 140,
+   "away_spread": -3.5,
+   "home_spread": 3.5,
+   "total": 155.0
+  },
+  "away": "TOL",
+  "home": "CMU",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "MAC",
+  "home_conf": "MAC",
+  "status": "live",
+  "tip_et": null
+ },
+ "394019": {
+  "game_id": "394019",
+  "books": {},
+  "open": {
+   "away_ml": 192,
+   "home_ml": -234,
+   "away_spread": 5.5,
+   "home_spread": -5.5,
+   "total": 155.5
+  },
+  "away": "SIU",
+  "home": "VALP",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Missouri Valley",
+  "home_conf": "Missouri Valley",
+  "status": "live",
+  "tip_et": null
+ },
+ "383786": {
+  "game_id": "383786",
+  "books": {},
+  "open": {
+   "away_ml": 121,
+   "home_ml": -142,
+   "away_spread": 2.5,
+   "home_spread": -2.5,
+   "total": 163.0
+  },
+  "away": "FIU",
+  "home": "SHSU",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Conference USA",
+  "home_conf": "Conference USA",
+  "status": "live",
+  "tip_et": null
+ },
+ "384439": {
+  "game_id": "384439",
+  "books": {},
+  "open": {
+   "away_ml": 650,
+   "home_ml": -1010,
+   "away_spread": 12.5,
+   "home_spread": -12.5,
+   "total": 150.0
+  },
+  "away": "SCAR",
+  "home": "LSU",
+  "away_rank": "-1",
+  "home_rank": "4",
+  "away_conf": "SEC",
+  "home_conf": "SEC",
+  "status": "live",
+  "tip_et": null
+ },
+ "392605": {
+  "game_id": "392605",
+  "books": {},
+  "open": {
+   "away_ml": -1667,
+   "home_ml": 949,
+   "away_spread": -15.5,
+   "home_spread": 15.5,
+   "total": 142.5
+  },
+  "away": "COOK",
+  "home": "FAMU",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "SWAC",
+  "home_conf": "SWAC",
+  "status": "live",
+  "tip_et": null
+ },
+ "393721": {
+  "game_id": "393721",
+  "books": {},
+  "open": {
+   "away_ml": 141,
+   "home_ml": -169,
+   "away_spread": 3.5,
+   "home_spread": -3.5,
+   "total": 149.0
+  },
+  "away": "MSU",
+  "home": "NEB",
+  "away_rank": "5",
+  "home_rank": "20",
+  "away_conf": "Big Ten",
+  "home_conf": "Big Ten",
+  "status": "live",
+  "tip_et": null
+ },
+ "383789": {
+  "game_id": "383789",
+  "books": {},
+  "open": {
+   "away_ml": 573,
+   "home_ml": -855,
+   "away_spread": 12.5,
+   "home_spread": -12.5,
+   "total": 157.0
+  },
+  "away": "NCAT",
+  "home": "COFC",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "CAA",
+  "home_conf": "CAA",
+  "status": "live",
+  "tip_et": null
+ },
+ "383795": {
+  "game_id": "383795",
+  "books": {},
+  "open": {
+   "away_ml": 409,
+   "home_ml": -556,
+   "away_spread": 9.5,
+   "home_spread": -9.5,
+   "total": 136.0
+  },
+  "away": "MOSU",
+  "home": "NMSU",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Conference USA",
+  "home_conf": "Conference USA",
+  "status": "live",
+  "tip_et": null
+ },
+ "384434": {
+  "game_id": "384434",
+  "books": {},
+  "open": {
+   "away_ml": -114,
+   "home_ml": -104,
+   "away_spread": -1.5,
+   "home_spread": 1.5,
+   "total": 143.5
+  },
+  "away": "UK",
+  "home": "OKLA",
+  "away_rank": "25",
+  "home_rank": "-1",
+  "away_conf": "SEC",
+  "home_conf": "SEC",
+  "status": "live",
+  "tip_et": null
+ },
+ "384437": {
+  "game_id": "384437",
+  "books": {},
+  "open": {
+   "away_ml": 269,
+   "home_ml": -339,
+   "away_spread": 7.5,
+   "home_spread": -7.5,
+   "total": 152.5
+  },
+  "away": "MIZZ",
+  "home": "ARK",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "SEC",
+  "home_conf": "SEC",
+  "status": "live",
+  "tip_et": null
+ },
+ "385041": {
+  "game_id": "385041",
+  "books": {},
+  "open": {
+   "away_ml": -115,
+   "home_ml": -103,
+   "away_spread": -1.5,
+   "home_spread": 1.5,
+   "total": 169.5
+  },
+  "away": "ARST",
+  "home": "MRSH",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Sun Belt",
+  "home_conf": "Sun Belt",
+  "status": "live",
+  "tip_et": null
+ },
+ "385571": {
+  "game_id": "385571",
+  "books": {},
+  "open": {
+   "away_ml": -115,
+   "home_ml": -103,
+   "away_spread": -1.5,
+   "home_spread": 1.5,
+   "total": 172.0
+  },
+  "away": "TNTC",
+  "home": "FUR",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Southern",
+  "home_conf": "Southern",
+  "status": "live",
+  "tip_et": null
+ },
+ "390043": {
+  "game_id": "390043",
+  "books": {},
+  "open": {
+   "away_ml": 271,
+   "home_ml": -341,
+   "away_spread": 7.5,
+   "home_spread": -7.5,
+   "total": 130.5
+  },
+  "away": "ME",
+  "home": "BRY",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "AE",
+  "home_conf": "AE",
+  "status": "live",
+  "tip_et": null
+ },
+ "390226": {
+  "game_id": "390226",
+  "books": {},
+  "open": {
+   "away_ml": -116,
+   "home_ml": -102,
+   "away_spread": -1.5,
+   "home_spread": 1.5,
+   "total": 146.0
+  },
+  "away": "PRST",
+  "home": "MONT",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Big Sky",
+  "home_conf": "Big Sky",
+  "status": "live",
+  "tip_et": null
+ },
+ "391647": {
+  "game_id": "391647",
+  "books": {},
+  "open": {
+   "away_ml": 123,
+   "home_ml": -144,
+   "away_spread": 2.5,
+   "home_spread": -2.5,
+   "total": 159.0
+  },
+  "away": "CSN",
+  "home": "UVU",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Big West",
+  "home_conf": "Big West",
+  "status": "live",
+  "tip_et": null
+ },
+ "391648": {
+  "game_id": "391648",
+  "books": {},
+  "open": {
+   "away_ml": -330,
+   "home_ml": 268,
+   "away_spread": -7.5,
+   "home_spread": 7.5,
+   "total": 142.0
+  },
+  "away": "UCSB",
+  "home": "UCRV",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Big West",
+  "home_conf": "Big West",
+  "status": "live",
+  "tip_et": null
+ },
+ "392610": {
+  "game_id": "392610",
+  "books": {},
+  "open": {
+   "away_ml": -109,
+   "home_ml": -109,
+   "away_spread": 1.5,
+   "home_spread": -1.5,
+   "total": 144.0
+  },
+  "away": "UNC",
+  "home": "BC",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "ACC",
+  "home_conf": "ACC",
+  "status": "live",
+  "tip_et": null
+ },
+ "394018": {
+  "game_id": "394018",
+  "books": {},
+  "open": {
+   "away_ml": 453,
+   "home_ml": -629,
+   "away_spread": 10.5,
+   "home_spread": -10.5,
+   "total": 149.5
+  },
+  "away": "UTAH",
+  "home": "UCF",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Big 12",
+  "home_conf": "Big 12",
+  "status": "live",
+  "tip_et": null
+ },
+ "395112": {
+  "game_id": "395112",
+  "books": {},
+  "open": {
+   "away_ml": 423,
+   "home_ml": -578,
+   "away_spread": 10.5,
+   "home_spread": -10.5,
+   "total": 152.5
+  },
+  "away": "SBON",
+  "home": "SLU",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Atlantic 10",
+  "home_conf": "Atlantic 10",
+  "status": "live",
+  "tip_et": null
+ },
+ "395117": {
+  "game_id": "395117",
+  "books": {},
+  "open": {
+   "away_ml": 301,
+   "home_ml": -376,
+   "away_spread": 8.5,
+   "home_spread": -8.5,
+   "total": 146.5
+  },
+  "away": "JOES",
+  "home": "GW",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Atlantic 10",
+  "home_conf": "Atlantic 10",
+  "status": "live",
+  "tip_et": null
+ },
+ "395119": {
+  "game_id": "395119",
+  "books": {},
+  "open": {
+   "away_ml": -209,
+   "home_ml": 173,
+   "away_spread": -4.5,
+   "home_spread": 4.5,
+   "total": 146.0
+  },
+  "away": "FOR",
+  "home": "LAS",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Atlantic 10",
+  "home_conf": "Atlantic 10",
+  "status": "live",
+  "tip_et": null
+ },
+ "383792": {
+  "game_id": "383792",
+  "books": {},
+  "open": {
+   "away_ml": -102,
+   "home_ml": -116,
+   "away_spread": 1.5,
+   "home_spread": -1.5,
+   "total": 139.0
+  },
+  "away": "TOWS",
+  "home": "CAMP",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "CAA",
+  "home_conf": "CAA",
+  "status": "final",
+  "tip_et": null
+ },
+ "390042": {
+  "game_id": "390042",
+  "books": {},
+  "open": {
+   "away_ml": 180,
+   "home_ml": -218,
+   "away_spread": 4.5,
+   "home_spread": -4.5,
+   "total": 138.5
+  },
+  "away": "UNH",
+  "home": "MASSL",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "AE",
+  "home_conf": "AE",
+  "status": "final",
+  "tip_et": null
+ },
+ "392616": {
+  "game_id": "392616",
+  "books": {},
+  "open": {
+   "away_ml": 1040,
+   "home_ml": -1961,
+   "away_spread": 16.5,
+   "home_spread": -16.5,
+   "total": 149.5
+  },
+  "away": "GT",
+  "home": "SYR",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "ACC",
+  "home_conf": "ACC",
+  "status": "final",
+  "tip_et": null
+ },
+ "393447": {
+  "game_id": "393447",
+  "books": {},
+  "open": {
+   "away_ml": 266,
+   "home_ml": -336,
+   "away_spread": 7.5,
+   "home_spread": -7.5,
+   "total": 141.5
+  },
+  "away": "HALL",
+  "home": "XAV",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Big East",
+  "home_conf": "Big East",
+  "status": "final",
+  "tip_et": null
+ },
+ "393715": {
+  "game_id": "393715",
+  "books": {},
+  "open": {
+   "away_ml": 137,
+   "home_ml": -164,
+   "away_spread": 3.5,
+   "home_spread": -3.5,
+   "total": 141.5
+  },
+  "away": "OSU",
+  "home": "IOWA",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Big Ten",
+  "home_conf": "Big Ten",
+  "status": "final",
+  "tip_et": null
+ },
+ "393719": {
+  "game_id": "393719",
+  "books": {},
+  "open": {
+   "away_ml": 304,
+   "home_ml": -389,
+   "away_spread": 8.5,
+   "home_spread": -8.5,
+   "total": 150.5
+  },
+  "away": "RUTG",
+  "home": "PUR",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Big Ten",
+  "home_conf": "Big Ten",
+  "status": "final",
+  "tip_et": null
+ },
+ "394013": {
+  "game_id": "394013",
+  "books": {},
+  "open": {
+   "away_ml": 965,
+   "home_ml": -1887,
+   "away_spread": 15.5,
+   "home_spread": -15.5,
+   "total": 154.0
+  },
+  "away": "KSU",
+  "home": "BAY",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Big 12",
+  "home_conf": "Big 12",
+  "status": "final",
+  "tip_et": null
+ },
+ "394016": {
+  "game_id": "394016",
+  "books": {},
+  "open": {
+   "away_ml": 139,
+   "home_ml": -166,
+   "away_spread": 3.5,
+   "home_spread": -3.5,
+   "total": 150.5
+  },
+  "away": "ARIZ",
+  "home": "ISU",
+  "away_rank": "11",
+  "home_rank": "-1",
+  "away_conf": "Big 12",
+  "home_conf": "Big 12",
+  "status": "final",
+  "tip_et": null
+ },
+ "394020": {
+  "game_id": "394020",
+  "books": {},
+  "open": {
+   "away_ml": -103,
+   "home_ml": -116,
+   "away_spread": 1.5,
+   "home_spread": -1.5,
+   "total": 138.0
+  },
+  "away": "TTU",
+  "home": "CIN",
+  "away_rank": "16",
+  "home_rank": "-1",
+  "away_conf": "Big 12",
+  "home_conf": "Big 12",
+  "status": "final",
+  "tip_et": null
+ },
+ "395118": {
+  "game_id": "395118",
+  "books": {},
+  "open": {
+   "away_ml": 852,
+   "home_ml": -1408,
+   "away_spread": 14.5,
+   "home_spread": -14.5,
+   "total": 145.0
+  },
+  "away": "DUQ",
+  "home": "VCU",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Atlantic 10",
+  "home_conf": "Atlantic 10",
+  "status": "final",
+  "tip_et": null
+ },
+ "384436": {
+  "game_id": "384436",
+  "books": {},
+  "open": {
+   "away_ml": 342,
+   "home_ml": -448,
+   "away_spread": 9.5,
+   "home_spread": -9.5,
+   "total": 150.5
+  },
+  "away": "UGA",
+  "home": "MISS",
+  "away_rank": "-1",
+  "home_rank": "19",
+  "away_conf": "SEC",
+  "home_conf": "SEC",
+  "status": "final",
+  "tip_et": null
+ },
+ "384703": {
+  "game_id": "384703",
+  "books": {},
+  "open": {
+   "away_ml": 113,
+   "home_ml": -133,
+   "away_spread": 2.5,
+   "home_spread": -2.5,
+   "total": 139.5
+  },
+  "away": "LMC",
+  "home": "LIU",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Northeast",
+  "home_conf": "Northeast",
+  "status": "final",
+  "tip_et": null
+ },
+ "384704": {
+  "game_id": "384704",
+  "books": {},
+  "open": {
+   "away_ml": -173,
+   "home_ml": 144,
+   "away_spread": -3.5,
+   "home_spread": 3.5,
+   "total": 127.5
+  },
+  "away": "MEHST",
+  "home": "NHC",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Northeast",
+  "home_conf": "Northeast",
+  "status": "final",
+  "tip_et": null
+ },
+ "385038": {
+  "game_id": "385038",
+  "books": {},
+  "open": {
+   "away_ml": 215,
+   "home_ml": -265,
+   "away_spread": 6.5,
+   "home_spread": -6.5,
+   "total": 131.0
+  },
+  "away": "ULL",
+  "home": "GAST",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Sun Belt",
+  "home_conf": "Sun Belt",
+  "status": "final",
+  "tip_et": null
+ },
+ "385039": {
+  "game_id": "385039",
+  "books": {},
+  "open": {
+   "away_ml": 357,
+   "home_ml": -469,
+   "away_spread": 9.5,
+   "home_spread": -9.5,
+   "total": 146.5
+  },
+  "away": "ULM",
+  "home": "CCAR",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Sun Belt",
+  "home_conf": "Sun Belt",
+  "status": "final",
+  "tip_et": null
+ },
+ "385043": {
+  "game_id": "385043",
+  "books": {},
+  "open": {
+   "away_ml": 195,
+   "home_ml": -238,
+   "away_spread": 5.5,
+   "home_spread": -5.5,
+   "total": 133.5
+  },
+  "away": "USA",
+  "home": "APP",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Sun Belt",
+  "home_conf": "Sun Belt",
+  "status": "final",
+  "tip_et": null
+ },
+ "385574": {
+  "game_id": "385574",
+  "books": {},
+  "open": {
+   "away_ml": 280,
+   "home_ml": -355,
+   "away_spread": 7.5,
+   "home_spread": -7.5,
+   "total": 148.0
+  },
+  "away": "VMI",
+  "home": "WCU",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Southern",
+  "home_conf": "Southern",
+  "status": "final",
+  "tip_et": null
+ },
+ "385576": {
+  "game_id": "385576",
+  "books": {},
+  "open": {
+   "away_ml": -300,
+   "home_ml": 241,
+   "away_spread": -6.5,
+   "home_spread": 6.5,
+   "total": 145.0
+  },
+  "away": "CHAT",
+  "home": "CIT",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Southern",
+  "home_conf": "Southern",
+  "status": "final",
+  "tip_et": null
+ },
+ "390041": {
+  "game_id": "390041",
+  "books": {},
+  "open": {
+   "away_ml": 158,
+   "home_ml": -187,
+   "away_spread": 4.5,
+   "home_spread": -4.5,
+   "total": 142.5
+  },
+  "away": "NJIT",
+  "home": "UMBC",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "AE",
+  "home_conf": "AE",
+  "status": "final",
+  "tip_et": null
+ },
+ "392602": {
+  "game_id": "392602",
+  "books": {},
+  "open": {
+   "away_ml": 267,
+   "home_ml": -336,
+   "away_spread": 7.5,
+   "home_spread": -7.5,
+   "total": 139.5
+  },
+  "away": "CLEM",
+  "home": "NCST",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "ACC",
+  "home_conf": "ACC",
+  "status": "final",
+  "tip_et": null
+ },
+ "393301": {
+  "game_id": "393301",
+  "books": {},
+  "open": {
+   "away_ml": -173,
+   "home_ml": 145,
+   "away_spread": -3.5,
+   "home_spread": 3.5,
+   "total": 141.5
+  },
+  "away": "COLG",
+  "home": "LAF",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Patriot League",
+  "home_conf": "Patriot League",
+  "status": "final",
+  "tip_et": null
+ },
+ "394011": {
+  "game_id": "394011",
+  "books": {},
+  "open": {
+   "away_ml": 293,
+   "home_ml": -373,
+   "away_spread": 8.5,
+   "home_spread": -8.5,
+   "total": 148.0
+  },
+  "away": "WVU",
+  "home": "KU",
+  "away_rank": "22",
+  "home_rank": "12",
+  "away_conf": "Big 12",
+  "home_conf": "Big 12",
+  "status": "final",
+  "tip_et": null
+ },
+ "383788": {
+  "game_id": "383788",
+  "books": {},
+  "open": {
+   "away_ml": -162,
+   "home_ml": 136,
+   "away_spread": -3.5,
+   "home_spread": 3.5,
+   "total": 130.0
+  },
+  "away": "STON",
+  "home": "HOF",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "CAA",
+  "home_conf": "CAA",
+  "status": "final",
+  "tip_et": null
+ },
+ "383790": {
+  "game_id": "383790",
+  "books": {},
+  "open": {
+   "away_ml": 336,
+   "home_ml": -439,
+   "away_spread": 8.5,
+   "home_spread": -8.5,
+   "total": 160.5
+  },
+  "away": "ELON",
+  "home": "WM",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "CAA",
+  "home_conf": "CAA",
+  "status": "final",
+  "tip_et": null
+ },
+ "383791": {
+  "game_id": "383791",
+  "books": {},
+  "open": {
+   "away_ml": 188,
+   "home_ml": -224,
+   "away_spread": 5.5,
+   "home_spread": -5.5,
+   "total": 148.0
+  },
+  "away": "MTU",
+  "home": "KENN",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Conference USA",
+  "home_conf": "Conference USA",
+  "status": "final",
+  "tip_et": null
+ },
+ "384644": {
+  "game_id": "384644",
+  "books": {},
+  "open": {
+   "away_ml": -143,
+   "home_ml": 120,
+   "away_spread": -2.5,
+   "home_spread": 2.5,
+   "total": 147.0
+  },
+  "away": "PEAY",
+  "home": "WFLO",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "WAC",
+  "home_conf": "Atlantic Sun",
+  "status": "final",
+  "tip_et": null
+ },
+ "384702": {
+  "game_id": "384702",
+  "books": {},
+  "open": {
+   "away_ml": 105,
+   "home_ml": -125,
+   "away_spread": 1.5,
+   "home_spread": -1.5,
+   "total": 127.5
+  },
+  "away": "WAG",
+  "home": "STONE",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Northeast",
+  "home_conf": "Northeast",
+  "status": "final",
+  "tip_et": null
+ },
+ "385040": {
+  "game_id": "385040",
+  "books": {},
+  "open": {
+   "away_ml": 130,
+   "home_ml": -155,
+   "away_spread": 2.5,
+   "home_spread": -2.5,
+   "total": 131.5
+  },
+  "away": "LT",
+  "home": "ODU",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Sun Belt",
+  "home_conf": "Sun Belt",
+  "status": "final",
+  "tip_et": null
+ },
+ "388422": {
+  "game_id": "388422",
+  "books": {},
+  "open": {
+   "away_ml": 292,
+   "home_ml": -373,
+   "away_spread": 7.5,
+   "home_spread": -7.5,
+   "total": 144.0
+  },
+  "away": "EMU",
+  "home": "M-OH",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "MAC",
+  "home_conf": "MAC",
+  "status": "final",
+  "tip_et": null
+ },
+ "388424": {
+  "game_id": "388424",
+  "books": {},
+  "open": {
+   "away_ml": 358,
+   "home_ml": -472,
+   "away_spread": 9.5,
+   "home_spread": -9.5,
+   "total": 147.0
+  },
+  "away": "WMU",
+  "home": "AKR",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "MAC",
+  "home_conf": "MAC",
+  "status": "final",
+  "tip_et": null
+ },
+ "388425": {
+  "game_id": "388425",
+  "books": {},
+  "open": {
+   "away_ml": 340,
+   "home_ml": -444,
+   "away_spread": 8.5,
+   "home_spread": -8.5,
+   "total": 144.5
+  },
+  "away": "BALL",
+  "home": "MASS",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "MAC",
+  "home_conf": "MAC",
+  "status": "final",
+  "tip_et": null
+ },
+ "388426": {
+  "game_id": "388426",
+  "books": {},
+  "open": {
+   "away_ml": -106,
+   "home_ml": -112,
+   "away_spread": 1.5,
+   "home_spread": -1.5,
+   "total": 161.5
+  },
+  "away": "OHIO",
+  "home": "BGSU",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "MAC",
+  "home_conf": "MAC",
+  "status": "final",
+  "tip_et": null
+ },
+ "390044": {
+  "game_id": "390044",
+  "books": {},
+  "open": {
+   "away_ml": -377,
+   "home_ml": 295,
+   "away_spread": -8.5,
+   "home_spread": 8.5,
+   "total": 135.5
+  },
+  "away": "UVM",
+  "home": "BING",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "AE",
+  "home_conf": "AE",
+  "status": "final",
+  "tip_et": null
+ },
+ "390187": {
+  "game_id": "390187",
+  "books": {},
+  "open": {
+   "away_ml": 534,
+   "home_ml": -741,
+   "away_spread": 11.5,
+   "home_spread": -11.5,
+   "total": 166.5
+  },
+  "away": "EKY",
+  "home": "QNC",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "WAC",
+  "home_conf": "Atlantic Sun",
+  "status": "final",
+  "tip_et": null
+ },
+ "392291": {
+  "game_id": "392291",
+  "books": {},
+  "open": {
+   "away_ml": 118,
+   "home_ml": -140,
+   "away_spread": 2.5,
+   "home_spread": -2.5,
+   "total": 131.0
+  },
+  "away": "BUCK",
+  "home": "NAVY",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Patriot League",
+  "home_conf": "Patriot League",
+  "status": "final",
+  "tip_et": null
+ },
+ "392293": {
+  "game_id": "392293",
+  "books": {},
+  "open": {
+   "away_ml": 987,
+   "home_ml": -1961,
+   "away_spread": 15.5,
+   "home_spread": -15.5,
+   "total": 143.5
+  },
+  "away": "HC",
+  "home": "AMER",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Patriot League",
+  "home_conf": "Patriot League",
+  "status": "final",
+  "tip_et": null
+ },
+ "393116": {
+  "game_id": "393116",
+  "books": {},
+  "open": {
+   "away_ml": -102,
+   "home_ml": -116,
+   "away_spread": 1.5,
+   "home_spread": -1.5,
+   "total": 154.5
+  },
+  "away": "UTA",
+  "home": "STET",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "WAC",
+  "home_conf": "Atlantic Sun",
+  "status": "final",
+  "tip_et": null
+ },
+ "393302": {
+  "game_id": "393302",
+  "books": {},
+  "open": {
+   "away_ml": -182,
+   "home_ml": 151,
+   "away_spread": -4.5,
+   "home_spread": 4.5,
+   "total": 145.0
+  },
+  "away": "BU",
+  "home": "LEH",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "Patriot League",
+  "home_conf": "Patriot League",
+  "status": "final",
+  "tip_et": null
+ },
+ "393445": {
+  "game_id": "393445",
+  "books": {},
+  "open": {
+   "away_ml": 153,
+   "home_ml": -180,
+   "away_spread": 4.5,
+   "home_spread": -4.5,
+   "total": 144.5
+  },
+  "away": "UWG",
+  "home": "BELL",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "WAC",
+  "home_conf": "Atlantic Sun",
+  "status": "final",
+  "tip_et": null
+ },
+ "394519": {
+  "game_id": "394519",
+  "books": {},
+  "open": {
+   "away_ml": 263,
+   "home_ml": -330,
+   "away_spread": 7.5,
+   "home_spread": -7.5,
+   "total": 142.0
+  },
+  "away": "NCCU",
+  "home": "NORF",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "MEAC",
+  "home_conf": "MEAC",
+  "status": "final",
+  "tip_et": null
+ },
+ "395116": {
+  "game_id": "395116",
+  "books": {},
+  "open": {
+   "away_ml": 508,
+   "home_ml": -725,
+   "away_spread": 11.5,
+   "home_spread": -11.5,
+   "total": 152.0
+  },
+  "away": "UTSA",
+  "home": "TEM",
+  "away_rank": "-1",
+  "home_rank": "-1",
+  "away_conf": "AAC",
+  "home_conf": "AAC",
+  "status": "final",
+  "tip_et": null
+ }
+}
